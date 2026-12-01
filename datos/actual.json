@@ -1,6 +1,6 @@
 {
- "descargado": "2026-11-29T22:21:40-05:00",
- "totalFound": 7,
+ "descargado": "2026-12-01T05:47:35-05:00",
+ "totalFound": 8,
  "postings": [
   {
    "id": "3743990017066546",
@@ -462,160 +462,6 @@
    }
   },
   {
-   "id": "3743990017074286",
-   "name": "ESPECIALISTA EN SIMULACIÓN DE SISTEMAS ACUÁTICOS ",
-   "uuid": "3611b214-6f37-4d0a-abf7-48a8d4195a2d",
-   "jobId": "79f15f97-125f-4a9f-a144-8122c0213287",
-   "jobAdId": "441261bd-6f28-43ff-a750-e233d38968c4",
-   "defaultJobAd": true,
-   "refNumber": "ESP EN SIMUL DE SIST ACUÁTICOS NM.00.11 HIM-SC 184186",
-   "company": {
-    "name": "Autoridad del Canal de Panamá",
-    "identifier": "AutoridadDelCanalDePanama1"
-   },
-   "location": {
-    "city": "Panama City",
-    "region": "Panamá Province",
-    "country": "pa",
-    "remote": false,
-    "hybrid": false,
-    "latitude": "8.9823792",
-    "longitude": "-79.51986959999999",
-    "fullLocation": "Panama City, Panamá Province, Panama"
-   },
-   "customField": [
-    {
-     "fieldId": "69613cf3df7ab15dc6353885",
-     "fieldLabel": "Cargo del supervisor",
-     "valueId": "320239.SUPV, ESPEC PROTEC AMBIENTAL.00280.001.6",
-     "valueLabel": "320239.SUPV, ESPEC PROTEC AMBIENTAL.00280.001.6"
-    },
-    {
-     "fieldId": "696140a6ac313c4a8eb1c7ab",
-     "fieldLabel": "Grado",
-     "valueId": "NM.00.11",
-     "valueLabel": "NM.00.11"
-    },
-    {
-     "fieldId": "COUNTRY",
-     "fieldLabel": "Country/Region",
-     "valueId": "pa",
-     "valueLabel": "Panama"
-    },
-    {
-     "fieldId": "6961433107d1a3c0c8411e50",
-     "fieldLabel": "Tipo de Contratación del puesto",
-     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
-     "valueLabel": "Temporal"
-    },
-    {
-     "fieldId": "69613ba2ac313c4a8eb1c7a9",
-     "fieldLabel": "Categoría de trabajo",
-     "valueId": "5ea6283b-fa11-4a61-91b3-f5ae56fff344",
-     "valueLabel": "Ciencias ambientales e investigación"
-    },
-    {
-     "fieldId": "6961436a07d1a3c0c8411e51",
-     "fieldLabel": "Área Geográfica",
-     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
-     "valueLabel": "PACÍFICO"
-    },
-    {
-     "fieldId": "696138dddf7ab15dc6353883",
-     "fieldLabel": "Siglas de oficina",
-     "valueId": "268fdde6-c1eb-4dde-8a3d-e4bce560bacd",
-     "valueLabel": "HIM-SC"
-    },
-    {
-     "fieldId": "69456ee8350d3426ea4feebb",
-     "fieldLabel": "Brands",
-     "valueId": "default",
-     "valueLabel": "Autoridad del Canal de Panamá"
-    },
-    {
-     "fieldId": "69613f65ac313c4a8eb1c7aa",
-     "fieldLabel": "IP del Supervisor",
-     "valueId": "2716712",
-     "valueLabel": "2716712"
-    },
-    {
-     "fieldId": "696142ec07d1a3c0c8411e4f",
-     "fieldLabel": "Número de Ticket de IVANTI",
-     "valueLabel": "184186"
-    },
-    {
-     "fieldId": "69613a6cdf7ab15dc6353884",
-     "fieldLabel": "Vicepresidencia",
-     "valueId": "HI",
-     "valueLabel": "HI"
-    },
-    {
-     "fieldId": "69613daf07d1a3c0c8411e4d",
-     "fieldLabel": "Nombre del supervisor",
-     "valueId": "df1c706f-2506-429f-b936-4414bfba2a31",
-     "valueLabel": "DOMINGUEZ ORTIZ, IVAN"
-    }
-   ],
-   "releasedDate": "2026-11-24T20:55:40.587Z",
-   "creator": {
-    "name": "",
-    "avatarUrl": ""
-   },
-   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017074286-especialista-en-simulacion-de-sistemas-acuaticos-",
-   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017074286-especialista-en-simulacion-de-sistemas-acuaticos-?oga=true",
-   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/3611b214-6f37-4d0a-abf7-48a8d4195a2d?dcr_ci=AutoridadDelCanalDePanama1",
-   "jobAd": {
-    "sections": {
-     "companyDescription": {
-      "title": "Descripción de la empresa",
-      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
-     },
-     "jobDescription": {
-      "title": "Descripción del empleo",
-      "text": "<p>El Especialista en Simulación de Sistemas Acuáticos es responsable de realizar simulaciones numéricas y modelaciones de sistemas acuáticos complejos para apoyar la toma de decisiones relacionadas con el manejo sostenible de los recursos hídricos del Canal de Panamá. Su labor se enfoca en el análisis de la intrusión de agua salada, la calidad del agua y la dinámica de los sistemas acuáticos, utilizando herramientas avanzadas de modelación, simulación y análisis de datos ambientales. Además, contribuye a la evaluación de medidas operativas y estructurales para proteger los sistemas acuáticos y garantizar la sostenibilidad ambiental de las operaciones del Canal.</p><p>Funciones principales:</p><ul><li>Realizar simulaciones numéricas y modelaciones de sistemas acuáticos para evaluar la intrusión de agua salada, la dinámica hídrica y los procesos ambientales asociados.</li><li>Utilizar, modificar y optimizar modelos de calidad del agua y herramientas especializadas para apoyar la gestión sostenible del recurso hídrico.</li><li>Desarrollar, coordinar y analizar programas de monitoreo, vigilancia y seguimiento de la calidad del agua, incluyendo la recopilación, procesamiento e interpretación de datos ambientales.</li><li>Evaluar y recomendar medidas operativas y estructurales para el control de la intrusión salina y la protección de los sistemas acuáticos.</li><li>Preparar informes técnicos, análisis especializados y presentaciones para apoyar la toma de decisiones y el cumplimiento de los programas ambientales.</li></ul><p><strong>Tipo de contratación: Temporal.</strong></p>"
-     },
-     "qualifications": {
-      "title": "Requisitos",
-      "text": "<ul><li>Nacionalidad panameña.</li><li>Licencia de conducir vigente.</li><li>Dominio del idioma inglés a nivel intermedio&#xa0;(Hablar, leer y escribir).</li><li>Saber nadar.</li></ul><p><em>Educación:</em></p><p>Título universitario en una de estas disciplinas: Biología, Ciencias Ambientales, Ecología, Hidroinformática, Ingeniería Civil, Ingeniería Hidráulica, Ingeniería de Costas, Oceánica u otras disciplinas orientadas al estudio y gestión de sistemas acuáticos y manejo sostenible del agua.</p><p>&#xa0;</p><p><em>Experiencia:</em></p><p>Qué necesitas: tres (3) años o más de experiencia profesional especializada en tu disciplina.</p><ul><li>Modelación y simulación de sistemas acuáticos complejos, incluyendo el análisis de procesos hidrodinámicos, calidad del agua, transporte de sedimentos, corrientes de densidad e intrusión salina.</li><li>Desarrollo, implementación, calibración y optimización de modelos numéricos e hidroinformáticos para evaluar el comportamiento de cuerpos de agua continentales, embalses, cuencas hidrográficas y otros sistemas acuáticos.&#xa0;</li><li>Monitoreo, vigilancia, análisis e interpretación de información relacionada con la calidad del agua y los recursos hídricos, incluyendo programas de muestreo, seguimiento ambiental y aseguramiento de la calidad de los datos.&#xa0;</li><li>Procesamiento, análisis e interpretación de datos hidrológicos, ambientales, hidrometeorológicos y de calidad del agua mediante herramientas estadísticas, computacionales y de simulación para apoyar la toma de decisiones.</li><li>Aplicación de herramientas especializadas para modelación y análisis de sistemas acuáticos tales como HEC, Delft-3D, Delft-FEWS, FLOW3D, MATLAB, SIG u otras tecnologías similares orientadas a la gestión sostenible del recurso hídrico.&#xa0;</li><li>Elaboración de informes técnicos, estudios especializados, evaluaciones ambientales y recomendaciones para la planificación, conservación y gestión de recursos hídricos y ecosistemas acuáticos.&#xa0;</li><li>Participación en proyectos interdisciplinarios relacionados con la sostenibilidad ambiental, el manejo de cuencas hidrográficas, la calidad del agua y la protección de los recursos naturales.</li></ul><p><strong>Información adicional</strong></p><p><em>Conocimientos y habilidades</em></p><ul><li><em>Conocimiento en m</em>ecánica de fluidos e hidrodinámica, hidroinformática y modelación de sistemas acuáticos.</li><li>Conocimiento en procesos costeros y transporte de sedimentos.</li><li>Conocimiento en estadística, análisis probabilístico y métodos numéricos.</li><li>Conocimiento en muestreo y análisis de calidad del agua, química, hidrología y biología aplicadas a recursos hídricos.</li><li>Conocimiento en dinámica de sistemas acuáticos y fenómenos asociados a la intrusión salina.</li><li>Conocimiento en el uso de herramientas especializadas como HEC, FLOW3D, Delft-3D, Delft-FEWS, WANDALocks, COSUMO, MATLAB y MS Excel.</li><li>Conocimiento en Sistemas de Información Geográfica (SIG) y herramientas de visualización de datos y programas de diseño asistido por computadora (CAD).</li><li>Manejo de legislación, reglamentos y estándares ambientales aplicables a la gestión de recursos hídricos y calidad del agua.</li><li>Conocimiento en el análisis multivariable de datos ambientales y preparación de informes técnicos.</li><li>Deseable conocimiento y experiencia en inteligencia artificial (IA), aprendizaje automático (ML), redes neuronales (RNA), minería de datos (DM), sistemas difusos (SD) y modelado basado en agentes (MBA/MSA).</li></ul><p>Competencias:</p><ul><li>Pensamiento analítico.</li><li>Resolución de problemas complejos.</li><li>Innovación y creatividad técnica.</li><li>Planificación y gestión de proyectos.</li><li>Comunicación asertiva.</li></ul><p>&#xa0;</p>"
-     },
-     "additionalInformation": {
-      "title": "Información adicional",
-      "text": "<ul><li>El trabajo se realiza principalmente en oficinas con aire acondicionado.</li><li>Requiere visitas periódicas a sitios de campo para actividades de muestreo e inspección.</li><li>Se requiere caminar, escalar, permanecer de pie y agacharse durante actividades de campo.</li><li>Durante las inspecciones y muestreos, puede existir exposición a condiciones ambientales que requieren el uso de equipo de protección personal.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.<ul><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</li><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul></li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
-     }
-    }
-   },
-   "compensation": {
-    "min": 24.75,
-    "max": 24.75,
-    "currency": "PAB",
-    "period": "HOURLY"
-   },
-   "active": true,
-   "visibility": "PUBLIC",
-   "unpublishOn": "2026-12-01T05:00:00.000Z",
-   "industry": {
-    "id": "maritime",
-    "label": "Maritime"
-   },
-   "function": {
-    "id": "advertising",
-    "label": "Advertising"
-   },
-   "experienceLevel": {
-    "id": "director",
-    "label": "Director"
-   },
-   "typeOfEmployment": {
-    "id": "contract",
-    "label": "Contract"
-   },
-   "language": {
-    "code": "es-MX",
-    "label": "Spanish (LATAM)",
-    "labelNative": "español (LATAM)"
-   }
-  },
-  {
    "id": "3743990017095776",
    "name": "CUSTODIO Y MANIPULADOR DE MATERIALES Y HERRAMIENTAS",
    "uuid": "371569bb-e15c-40f2-b409-dcd96f8853d7",
@@ -1050,6 +896,310 @@
    "active": true,
    "visibility": "PUBLIC",
    "unpublishOn": "2026-12-04T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017126205",
+   "name": "TRABAJADOR AUTOMOTRIZ",
+   "uuid": "361a0fd8-6394-410d-903b-05ffb9664cf2",
+   "jobId": "17b85d70-60a5-49c6-a17a-c9d38126258f",
+   "jobAdId": "276fbd32-87b0-4bdb-a107-207cc4f44ee7",
+   "defaultJobAd": true,
+   "refNumber": "TRABAJ AUTOMOTRIZ MG.00.08 INMT-AT 185777",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama",
+    "country": "pa",
+    "address": "EDIF. 5160, MONTE ESPERANZACristóbal",
+    "remote": false,
+    "hybrid": false,
+    "fullLocation": "Panama, , Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "c7f560c4-d439-46fd-b09b-0277cbbdc34e",
+     "valueLabel": "461020.CPTZ, MANTENIM DE EQUIPO MÓVIL.58010.030.5"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "MG.00.08",
+     "valueLabel": "MG.00.08"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "49244aca-274a-41b0-a5d4-6f2361f2ffa4",
+     "valueLabel": "Permanente"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
+     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "5ceae709-d513-4573-b08a-20711ab6c0d3",
+     "valueLabel": "INMT-AT"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2767236",
+     "valueLabel": "2767236"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "185777"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "6a408474-6e25-49cc-8dbe-3f4cb509cbbc",
+     "valueLabel": "RUIZ TORRES, ISAAC"
+    }
+   ],
+   "releasedDate": "2026-11-30T14:26:01.745Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017126205-trabajador-automotriz",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017126205-trabajador-automotriz?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/361a0fd8-6394-410d-903b-05ffb9664cf2?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El titular es responsable de realizar mantenimiento preventivo y reparaciones a vehículos automotores, equipos de apoyo y equipos móviles, garantizando su funcionamiento seguro y eficiente mediante la inspección, diagnóstico, ajuste, reemplazo de componentes y cumplimiento de los procedimientos establecidos.</p><p>Funciones principales:</p><ul><li>Realizar mantenimiento preventivo a vehículos automotores, compresores de aire, montacargas, tractores de granja y otros equipos.</li><li>Diagnosticar, inspeccionar y reparar sistemas mecánicos, eléctricos, hidráulicos, de combustible, frenos, suspensión y tren de potencia.</li><li>Remover, reemplazar y ajustar componentes y piezas de vehículos y equipos automotrices.</li><li>Realizar mantenimiento y reparación de rampas elevadoras, equipos hidráulicos y equipos de toma de potencia.</li><li>Operar equipos de manipulación de materiales y efectuar servicios de remolque de vehículos cuando sea requerido.</li></ul><p><strong>Tipo de contratación:</strong> Permanente</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Licencia de conducir vigente.</li><li>Leer inglés.</li></ul><p><em>Educación (no excluyente):</em></p><ul><li>Bachiller en Automecánica o;</li><li>Capacitación laboral de 960 horas o más en Automecánica o Mecánica de Equipo Pesado o;</li><li>Técnico o Licenciatura en Mecánica Automotriz&#xa0;o Mecánica de Equipo Pesado.</li></ul><p><em>Experiencia de dos (2) años o más en:</em></p><ul><li><p>Mantenimiento preventivo y correctivo de vehículos automotores de gasolina y diésel, incluyendo inspección, diagnóstico y reparación de fallas mecánicas en motores y sistemas asociados.</p></li><li><p>Diagnóstico y reparación de sistemas de frenos, dirección, suspensión, transmisión, diferencial, tren de potencia y sistemas de combustible de vehículos automotores.</p></li><li><p>Inspección, desmontaje, ajuste, reparación y reemplazo de componentes mecánicos, eléctricos, hidráulicos y electromecánicos, utilizando herramientas y equipos especializados.</p></li><li><p>Diagnóstico y reparación de motores de combustión interna, así como en el mantenimiento y reparación de equipos de taller, tales como compresores de aire, rampas elevadoras, sistemas hidráulicos y neumáticos.</p></li><li><p>Operación de montacargas, grúas automotrices y tractores de granja, así como realizando inspecciones técnicas para evaluar condiciones operativas y recomendar acciones correctivas.</p></li></ul><p><em>Conocimientos en: </em></p><ul><li>Técnicas para el uso de equipos de prueba e instrumentos de diagnóstico automotriz.</li><li>Mantenimiento y reparación de sistemas de frenos, sistemas eléctricos de ignición y cableado.</li><li>Mantenimiento y reparación de sistemas de dirección, combustible, hidráulicos y suspensión.</li><li>Diagnóstico y reparación de componentes del tren de potencia.</li><li>Uso seguro y correcto de herramientas mecánicas para mantenimiento automotriz.</li></ul><p><em>Competencias requeridas:</em></p><ul><li>Atención al detalle.</li><li>Orientación a la calidad.</li><li>Responsabilidad.</li><li>Trabajo en equipo.</li><li>Seguridad en la ejecución del trabajo.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>Podrá ser asignado a trabajar en el Pacífico o Atlántico.</li><li>Disponibilidad para laborar jornadas especiales, fines de semana y días feriados.</li><li>Puede requerir trabajar turnos rotativos.</li><li>Capacidad para leer inglés técnico relacionado con manuales de servicio e interpretación de diagramas.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:<ul><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul></li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 11.21,
+    "max": 11.21,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-07T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017127435",
+   "name": "MECÁNICO AUTOMOTRIZ",
+   "uuid": "553bd81b-e1b8-4e80-a43e-ce0abe6d5bd7",
+   "jobId": "02d42860-53fa-4102-bbfb-57a70925f071",
+   "jobAdId": "230fb230-90b8-4de0-ab8a-9c64d8c17e18",
+   "defaultJobAd": true,
+   "refNumber": "MEC AUTOMOTRIZ MG.00.10 INMT-PA 185784",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama",
+    "country": "pa",
+    "address": "EDIF. 561, COROZALBalboa",
+    "remote": false,
+    "hybrid": false,
+    "fullLocation": "Panama, , Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "c6a7784e-9a33-4121-af8c-462f2816659d",
+     "valueLabel": "461084.CPTZ, MANTENIM DE EQUIPO MÓVIL.58010.030.6"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "MG.00.10",
+     "valueLabel": "MG.00.10"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "49244aca-274a-41b0-a5d4-6f2361f2ffa4",
+     "valueLabel": "Permanente"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
+     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "9bb15e49-582c-459e-8412-effd13197fb8",
+     "valueLabel": "INMT-PA"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "1775138",
+     "valueLabel": "1775138"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "185784"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "6976c30c-31e7-471d-8613-724f30016622",
+     "valueLabel": "DA SILVA BONILLA, ANTONIO DE JESUS"
+    }
+   ],
+   "releasedDate": "2026-11-30T15:01:39.409Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017127435-mecanico-automotriz",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017127435-mecanico-automotriz?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/553bd81b-e1b8-4e80-a43e-ce0abe6d5bd7?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El titular es responsable de diagnosticar, desarmar, reconstruir, reparar, instalar y reacondicionar componentes mecánicos, eléctricos, hidráulicos y electrónicos de vehículos automotores y equipos terrestres, asegurando su funcionamiento eficiente y seguro mediante el uso de equipos de diagnóstico, herramientas especializadas y procedimientos establecidos.</p><p>Funciones principales:</p><ul><li>Desarmar, reconstruir y reparar transmisiones, motores diésel y gasolina, diferenciales y otros componentes mayores de vehículos automotores.</li><li>Diagnosticar fallas y determinar las reparaciones requeridas mediante inspección visual, auditiva y equipos de diagnóstico especializados.</li><li>Reacondicionar, reparar e instalar componentes de los sistemas de combustible, hidráulicos, eléctricos, suspensión, frenos y tren de potencia.</li><li>Realizar trabajos de mecánica de aire acondicionado, sistemas de arranque, carga eléctrica y reconstrucción de alternadores y motores de arranque.</li><li>Utilizar equipos de diagnóstico y ensayo, fabricar mangueras hidráulicas e investigar piezas necesarias para efectuar las reparaciones.</li></ul><p><strong>Tipo de contratación:</strong> Permanente</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Licencia de conducir vigente.</li><li>Leer inglés.</li></ul><p><em>Educación (no excluyente):</em></p><ul><li>Bachiller en Automecánica o;</li><li>Capacitación laboral de 960 horas o más en Automecánica o Mecánica de Equipo Pesado o;</li><li>Técnico o Licenciatura en Mecánica Automotriz&#xa0;o Mecánica de Equipo Pesado.</li></ul><p><em>Experiencia de cuatro (4) años o más en:</em></p><ul><li><p>Diagnóstico avanzado, mantenimiento y reparación de vehículos automotores de gasolina y diésel, incluyendo la identificación y corrección de fallas complejas en motores y sistemas asociados.</p></li><li><p>Reparación, reconstrucción e instalación de transmisiones manuales y automáticas, diferenciales, ejes motrices, sistemas de frenos, suspensión y tren de potencia.</p></li><li><p>Diagnóstico, mantenimiento y reparación de sistemas hidráulicos, eléctricos y electrónicos automotrices, incluyendo la localización de averías mediante el análisis de diagramas, circuitos y especificaciones técnicas.</p></li><li><p>Utilización de equipos computarizados de diagnóstico, instrumentos de precisión, equipos de ensayo electrónico y herramientas especializadas para evaluar, calibrar y verificar el funcionamiento de componentes y sistemas automotrices.</p></li><li><p>Reconstrucción, ajuste, calibración y puesta en servicio de componentes mayores de vehículos y equipos terrestres, tales como motores, transmisiones, diferenciales, sistemas hidráulicos y otros conjuntos mecánicos principales.</p></li></ul><p><em>Conocimientos en: </em></p><ul><li>Técnicas para el uso de equipos de prueba, diagnóstico e instrumentos especializados.</li><li>Reparación e instalación de motores, transmisiones, sistemas hidráulicos, eléctricos y de frenos.</li><li>Diagnóstico de sistemas electrónicos, sensores, módulos de control y sistemas de ignición electrónica.</li><li>Uso de instrumentos de mecánica de precisión.</li></ul><p><em>Competencias requeridas:</em></p><ul><li>Análisis y solución de problemas técnicos.</li><li>Atención al detalle.</li><li>Orientación a la calidad.</li><li>Trabajo en equipo.</li><li>Responsabilidad y cumplimiento de procedimientos.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>Capacidad para interpretar diagramas y leer manuales de servicio en inglés.</li><li>Podrá ser asignado a trabajar en el Pacífico o Atlántico. También puede ser asignado a trabajos fuera del taller y en áreas operacionales del Canal de Panamá.</li><li>Disponibilidad para laborar jornadas especiales, fines de semana y días feriados.</li><li>Puede requerir trabajar turnos rotativos.</li><li>Ocasionalmente realiza servicios de remolque para el rescate de vehículos de la flota varados y/o accidentados.</li><li>Labora principalmente en un taller, expuesto a ruido, gases, tierra, polvo, grasa y condiciones propias del entorno de mantenimiento mecánico.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:<ul><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul></li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 20.56,
+    "max": 20.56,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-07T05:00:00.000Z",
    "industry": {
     "id": "maritime",
     "label": "Maritime"
