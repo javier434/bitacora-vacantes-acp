@@ -1,6 +1,6 @@
 {
- "descargado": "2026-12-02T12:25:02-05:00",
- "totalFound": 7,
+ "descargado": "2026-12-03T16:30:14-05:00",
+ "totalFound": 10,
  "postings": [
   {
    "id": "3743990017066546",
@@ -1067,6 +1067,466 @@
     "code": "es-MX",
     "label": "Spanish (LATAM)",
     "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017216194",
+   "name": "INSTALADOR DE TUBERÍAS DE ALTA PRESIÓN",
+   "uuid": "9e0115d3-87bf-4045-9e76-bcc25b88fd9d",
+   "jobId": "811ccb48-0bb9-4bb2-9d70-75951fb85d8e",
+   "jobAdId": "9b476fea-fe2e-49cc-8d3b-e136452acd79",
+   "defaultJobAd": true,
+   "refNumber": "INSTAL DE TUBERIAS ALTA PRES MG.00.08 INMF-SM 185568",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama",
+    "country": "pa",
+    "address": "EDIF. 5103, MONTE ESPERANZACristóbal",
+    "remote": false,
+    "hybrid": false,
+    "fullLocation": "Panama, , Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "460074.CPTZ, INST DE TUBERIAS ALT PRE.42040.018.5",
+     "valueLabel": "460074.CPTZ, INST DE TUBERIAS ALT PRE.42040.018.5"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "MG.00.08",
+     "valueLabel": "MG.00.08"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "49244aca-274a-41b0-a5d4-6f2361f2ffa4",
+     "valueLabel": "Permanente"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
+     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "b27dbfd8-0b92-4318-925f-61a293a2c616",
+     "valueLabel": "INMF-SM"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2261006",
+     "valueLabel": "2261006"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "185568"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "3dc50854-fb60-4cad-9507-4af6ddb419b0",
+     "valueLabel": "CAMARGO HERRERA, DOMINGO"
+    }
+   ],
+   "releasedDate": "2026-12-03T14:54:20.612Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017216194-instalador-de-tuberias-de-alta-presion",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017216194-instalador-de-tuberias-de-alta-presion?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/9e0115d3-87bf-4045-9e76-bcc25b88fd9d?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El titular es responsable de realizar trabajos semi-especializados de fabricación, instalación, reparación y mantenimiento de sistemas de tuberías de alta presión para equipos flotantes, maquinaria industrial e instalaciones de equipos, cumpliendo con los estándares de seguridad, calidad y precisión del oficio.</p><p>Funciones principales:</p><ul><li>Fabricar e instalar sistemas de tuberías con presiones de hasta 10,000 PSI, realizando mediciones, cortes, roscados y doblado de tuberías.</li><li>Instalar y trabajar con tuberías galvanizadas, bronce, hierro, cobre, acero inoxidable y PVC.</li><li>Reparar y mantener sistemas de tuberías, incluyendo drenaje, llenado, limpieza y destape de sistemas.</li><li>Armar, desarmar y probar sistemas de tuberías a bordo de embarcaciones, verificando que no existan fugas e identificándolos mediante colores, códigos y símbolos establecidos.</li><li>Realizar trabajos relacionados con sistemas de escape, permutadores térmicos y otras labores de instalación de tuberías y trabajo pesado.</li></ul><p><strong>Tipo de contratación:</strong> Permanente</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Disponibilidad para laborar turnos rotativos, jornadas especiales, fines de semana y días feriados.</li><li>Disponibilidad para laborar tanto en el sector&#xa0;Pacífico como en el sector Atlántico.</li></ul><p><em>Educación (no excluyente):</em></p><ul><li>Bachiller en Fontanería o Plomería; o</li><li>Capacitación laboral de 960 horas o más en Fontanería, Plomería o Instalación de Tuberías de Alta Presión; o</li><li>Técnico en Instalación de Tuberías de Alta Presión.</li></ul><p><em>Experiencia práctica progresiva de dos (2) años o más en:</em></p><ul><li>Fabricación, instalación, reparación y mantenimiento de sistemas de tuberías de aire, combustible, hidráulicos y de agua.</li><li>Medición, corte, roscado y doblado de tuberías utilizando herramientas manuales, eléctricas e hidráulicas.</li><li>Fabricación e instalación de sistemas de tuberías sometidos a presiones de hasta 10,000 PSI.</li><li>Armado, desarmado y pruebas de sistemas de tuberías para verificar fugas.</li><li>Reparación, mantenimiento, drenaje, llenado, limpieza y destape de sistemas de tuberías.</li></ul><p><em>Conocimientos en: </em></p><ul><li>Uso y mantenimiento del equipo de protección personal y protección del área de trabajo.</li><li>Procedimientos y equipos utilizados para trabajar en espacios confinados.</li></ul><p><em>Competencias requeridas:</em></p><ul><li>Seguridad en el trabajo y prevención de riesgos.</li><li>Precisión y atención al detalle.</li><li>Capacidad para seguir instrucciones, planos, dibujos y bosquejos.</li><li>Responsabilidad en el mantenimiento del área y los equipos de trabajo.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>El titular podrá ser asignado en cualquier área geográfica donde haya un equipo flotante del Canal de Panamá, ya sea en el Atlántico o el Pacífico.</li><li>Capacidad para levantar pesos de hasta 40 libras sin asistencia y manipular cargas más pesadas con apoyo de equipos mecánicos u otros trabajadores.</li><li>Capacidad para realizar trabajos de pie, agachado o en posiciones estiradas e incómodas, incluyendo espacios estrechos y confinados.</li><li>Capacidad para trabajar en andamios portátiles en alturas de hasta 90 pies y en ambientes calientes, húmedos y ruidosos.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:<ul><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul></li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 11.21,
+    "max": 11.21,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-11T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017217355",
+   "name": "INGENIERO ELECTROMECÁNICO",
+   "uuid": "22abf746-0868-46db-9704-d5340edaefc5",
+   "jobId": "b98b07f7-1ee3-4dcf-b05c-f5cab2106e1c",
+   "jobAdId": "593bc99b-b64a-4a28-b8b5-929b89104166",
+   "defaultJobAd": true,
+   "refNumber": "INGENIERO ELECTROMECÁNICO NM.03.09 INOA 187796",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "580682.GRTE ADMIN ACTIVOS DE INFRAEST.08010.103.1",
+     "valueLabel": "580682.GRTE ADMIN ACTIVOS DE INFRAEST.08010.103.1"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.03.09",
+     "valueLabel": "NM.03.09"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
+     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
+     "valueLabel": "PACÍFICO"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "aebfcbfc-ec6a-4245-8851-1da8226de88d",
+     "valueLabel": "INOA"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2757508",
+     "valueLabel": "2757508"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "187796"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "cac1438f-3c57-4d26-aed7-2742bc2dcade",
+     "valueLabel": "LICONA DIAZ, LUIS ENRIQUE"
+    }
+   ],
+   "releasedDate": "2026-12-03T15:08:20.254Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017217355-ingeniero-electromecanico",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017217355-ingeniero-electromecanico?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/22abf746-0868-46db-9704-d5340edaefc5?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El titular es responsable de preparar los estudios, diseños, estimados y especificaciones de ingeniería electromecánica para el proyecto de estandarización de las áreas comunes que utilizan los colaboradores de la Autoridad del Canal de Panamá<strong> </strong>y proyectos de refrigeración incluido planta de agua fría y equipos de expansión directa e indirecta. Su trabajo abarca sistemas de distribución eléctrica, iluminación, telecomunicaciones, refrigeración, climatización, plomería y servicios para la construcción, remodelación y mantenimiento de edificios e instalaciones. Se trata de proyectos complejos y de alto valor, ejecutados por cuadrillas propias o por contratistas, que exigen trabajar en coordinación con otras secciones y con grupos interdisciplinarios, con amplia libertad para decidir cómo abordar y resolver cada proyecto.</p><p>Funciones principales:</p><ul><li>Planificar y diseñar los sistemas electromecánicos de proyectos (distribución eléctrica, subestaciones, iluminación interior y exterior, aire acondicionado, refrigeración, elevadores, bombeo y plomería), y preparar y firmar los planos de diseño.</li><li>Realizar los cálculos de ingeniería necesarios, como capacidades de cortocircuito, caídas de tensión y coordinación de protecciones, para asegurar un uso óptimo de la energía en condiciones presentes y futuras.</li><li>Elaborar estudios técnicos y económicos que permitan elegir las mejores alternativas para ampliar o reemplazar equipos y sistemas eléctricos y mecánicos.</li><li>Preparar estimados de costos y tiempos para fines de presupuesto, planificación y justificación de fondos.</li><li>Redactar especificaciones técnicas que permitan una licitación justa y competitiva, revisar ofertas y recomendar la adjudicación de contratos de compra, construcción e instalación de equipos.</li><li>Inspeccionar los proyectos en campo y realizar pruebas de instalación y ajuste de equipos nuevos, verificando que cumplan con las especificaciones.</li><li>Asesorar a ingenieros y personal de otras áreas sobre problemas de energía eléctrica, y coordinar con contratistas, proveedores y fabricantes los aspectos técnicos, las entregas y el cumplimiento de los contratos.</li><li>Brindar seguimiento al proceso de formulación de proyectos de inversión y operaciones relacionados a proyectos de estandarización de áreas y refrigeración.</li></ul><p><em>Tipo de contratación: Temporal.</em></p><p>&#xa0;</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<p>Para este puesto se requiere, sin excepción:</p><ul><li>Nacionalidad panameña.</li><li>Idoneidad profesional. Certificado de idoneidad para ejercer la profesión de Ingeniero Electromecánico o de Ingeniero Mecánico-Electricista, expedido por la Junta Técnica de Ingeniería y Arquitectura de Panamá.</li><li>Natación. Saber nadar y aprobar un examen de natación.</li><li>Licencia de conducir. Licencia vigente, necesaria para trasladarse a inspeccionar proyectos y sitios de obra.</li><li>Idioma inglés. Capacidad para hablar, leer y escribir inglés a nivel intermedio, para interpretar información técnica y comunicarse con contratistas y proveedores.</li></ul><p>Su verificación se realiza por separado durante el proceso de selección.</p><p><em>Educación</em></p><ul><li>Requisito básico: licenciatura en Ingeniería Electromecánica o en Ingeniería Mecánica-Eléctrica, con la idoneidad profesional indicada en Requisitos.</li><li>Vía por estudios: una maestría en Ingeniería Electromecánica te permite calificar a este puesto. La maestría es una de las vías para calificar, no un requisito obligatorio.</li></ul><p><em>Experiencia</em></p><p>Qué necesitas</p><p>Dos (2) años o más de experiencia profesional como ingeniero electromecánico.&#xa0; Esta experiencia debe haberse adquirido después de obtener tu licenciatura.</p><p>Cómo puedes completarla</p><ul><li>Cuenta la experiencia profesional ejerciendo funciones propias de la ingeniería electromecánica, como el diseño de sistemas eléctricos y mecánicos, la elaboración de planos, especificaciones y estimados, los estudios técnicos y económicos y la inspección de obras e instalaciones.</li><li>La experiencia de mayor nivel, incluida la de supervisión de ingenieros electromecánicos, cubre la de menor nivel.</li><li>Cuenta también la experiencia equivalente adquirida fuera de la Autoridad del Canal de Panamá, siempre que corresponda al ejercicio de la ingeniería electromecánica en un nivel de responsabilidad similar.</li><li>La experiencia en otras ramas de la ingeniería, sin relación con la ingeniería electromecánica, no se acredita para este puesto.</li></ul><p>Vía directa</p><ul><li>Si tienes una maestría en Ingeniería Electromecánica, calificas por esta vía sin necesidad de la experiencia descrita arriba (siempre que cumplas los requisitos de idoneidad, natación, licencia de conducir e inglés).</li></ul><p>&#xa0;</p>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<p><em>Conocimientos y habilidades</em></p><ul><li>Teorías, principios y prácticas de la ingeniería eléctrica y mecánica aplicadas al diseño y a la especificación de proyectos especializados.</li><li>Diseño de sistemas de distribución eléctrica, subestaciones, iluminación, telecomunicaciones y cableado de redes, refrigeración<strong> </strong>para plantas de agua fría, enfriadores, equipo de expansión directa e indirecta, climatización, elevadores, bombeo y plomería.</li><li>Cálculos de cortocircuito, caídas de tensión, coordinación de protecciones y eficiencia energética.</li><li>Elaboración de estudios técnicos y económicos, y de estimados de costos y tiempos.</li><li>Redacción de especificaciones técnicas, revisión de licitaciones y administración de aspectos técnicos de contratos.</li><li>Pruebas de campo con equipos y técnicas especializadas para verificar la instalación y el desempeño de los equipos.</li><li>Aplicación de códigos y normas técnicas reconocidas, como el Código Eléctrico Nacional, el Código Nacional de Seguridad Eléctrica, las normas de la Asociación Nacional para la Protección contra Incendios, las del Instituto de Ingenieros Eléctricos y Electrónicos y las de seguridad y salud ocupacional.</li></ul><p><em>Competencias</em></p><ul><li>Creatividad e innovación.</li><li>Toma de decisiones.</li><li>Comunicación efectiva.</li><li>Trabajo en equipo y relaciones interpersonales.</li><li>Adaptabilidad al cambio.</li></ul><p><em>Otras condiciones</em></p><ul><li>La mayor parte del trabajo se realiza en oficinas con aire acondicionado y es principalmente sedentario.</li><li>Las inspecciones en campo exigen subir y bajar escaleras e inclinarse para revisar áreas cercanas al suelo.</li><li>En los sitios de obra hay exposición al sol, la lluvia, el polvo, el ruido, el lodo y lugares concurridos, y es obligatorio usar equipo de protección personal (casco, lentes de seguridad, protección auditiva, botas y vestimenta de seguridad).</li><li>Debe conducir vehículos para recorrer los sitios de proyectos y de obra, que pueden abarcar grandes extensiones.</li></ul><p>&#xa0;</p><p><em>Documentación</em></p><ul><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</li><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 20.58,
+    "max": 20.58,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-11T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017220566",
+   "name": "OFICIAL DE MÁQUINA",
+   "uuid": "a9172e4c-faca-4849-a814-56414937941a",
+   "jobId": "50e40f92-2851-4579-b038-da88ab7196de",
+   "jobAdId": "62f6994c-60ff-47f5-8f85-c77b2bf1c7c5",
+   "defaultJobAd": true,
+   "refNumber": "PRIMER OFICIAL DE MÁQUINA ME.00.11 INCD-RE 177335",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "501471.JEFE DE OPER DE REMOLCADORES.57010.017.6",
+     "valueLabel": "501471.JEFE DE OPER DE REMOLCADORES.57010.017.6"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "ME.00.11",
+     "valueLabel": "ME.00.11"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "49244aca-274a-41b0-a5d4-6f2361f2ffa4",
+     "valueLabel": "Permanente"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "949ca64a-78cb-44d1-908d-d87061fbd725",
+     "valueLabel": "Operaciones Marítimas y de Tránsito"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "75024b66-def9-4e25-bca3-11c8216ea5f4",
+     "valueLabel": "INCD-RE"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2279801",
+     "valueLabel": "2279801"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "177335"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "16e71ccb-fcdc-4332-bf2e-9c899ce9b906",
+     "valueLabel": "CID AYALA, RICARDO"
+    }
+   ],
+   "releasedDate": "2026-12-03T16:14:31.518Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017220566-oficial-de-maquina",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017220566-oficial-de-maquina?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/a9172e4c-faca-4849-a814-56414937941a?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>Responsable de garantizar el funcionamiento seguro, eficiente y continuo de las maquinarias, sistemas operativos y equipos auxiliares a bordo de remolcadores y otros equipos flotantes. Ejecuta labores de operación, mantenimiento, diagnóstico y reparación de equipos, asegurando el cumplimiento de las normas de seguridad marítima y la confiabilidad de las operaciones.</p><p><strong>Funciones principales:</strong></p><ul><li>Operar, supervisar y mantener las maquinarias, sistemas de propulsión y equipos auxiliares de remolcadores, dragas, grúas y otras embarcaciones.</li><li>Realizar inspecciones, mantenimiento preventivo y correctivo, diagnóstico de fallas y reparaciones de sistemas mecánicos, eléctricos, hidráulicos y neumáticos.</li><li>Ejecutar operaciones de transferencia de combustible, lubricantes y agua, así como verificar los parámetros de funcionamiento de los equipos y sistemas.</li><li>Registrar las actividades operativas, inspecciones, reparaciones y mantenimientos en las bitácoras y sistemas correspondientes, además de gestionar repuestos, suministros e inventarios.</li><li>Coordinar y supervisar actividades del personal asignado, aplicando las normas de seguridad marítima y preparando los equipos para las inspecciones y certificaciones correspondientes.</li></ul><p><strong>Tipo de contratación:</strong> Permanente.</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Inglés intermedio (hablar, leer y escribir).</li><li>Licencia válida de Oficial de Máquina de buques a motor de 3,000 kilowatts o más, otorgada por una entidad distinta a la Autoridad del Canal de Panamá (ACP) y reconocida por la Comisión Examinadora.</li><li>Obtener la licencia de Oficial de Máquina para Buques a Motor de la ACP dentro de los ciento veinte (120) días posteriores al nombramiento.</li><li>Licencia de conducir vigente.</li><li>Saber nadar (aprobar prueba avanzada de natación).</li></ul><p><em>Educación:</em></p><ul><li>Ser egresado de un programa de Oficial de Máquinas de una escuela náutica o academia marítima reconocida por la ACP, cuyo programa académico cumpla con el Convenio Internacional sobre Normas de Formación, Titulación y Guardia para la Gente de Mar (STCW), de la Organización Marítima Internacional (OMI).</li></ul><p><em>Experiencia mínima de dos (2) años como Oficial de Máquina o superior, o haber completado un mínimo de 520 turnos de guardia de ocho (8) horas como Oficial de Máquina en buques a motor de 750 kilowatts o más, en tareas como:</em></p><ul><li>Operación y supervisión de maquinaria principal y auxiliar de embarcaciones.</li><li>Mantenimiento preventivo y correctivo de motores marinos, sistemas de propulsión y equipos auxiliares.</li><li>Diagnóstico y reparación de fallas en sistemas mecánicos, hidráulicos, neumáticos y eléctricos de embarcaciones.</li><li>Ejecución de guardias de máquinas y monitoreo de parámetros operativos de los equipos.</li><li>Aplicación de procedimientos de seguridad marítima y mantenimiento de equipos flotantes.</li></ul><p>Conocimientos en:</p><ul><li>Funcionamiento, operación y mantenimiento de motores marinos, sistemas de propulsión y maquinaria auxiliar de embarcaciones.</li><li>Diagnóstico de fallas y técnicas de reparación de equipos y sistemas mecánicos, eléctricos, hidráulicos y neumáticos.</li><li>Sistemas de combustible, lubricación, enfriamiento, ventilación, generación eléctrica y control automatizado de embarcaciones.</li><li>Normas y procedimientos de seguridad marítima, prevención y extinción de incendios, primeros auxilios y resucitación cardiopulmonar.</li><li>Manejo básico de programas informáticos y sistemas de registro de mantenimiento y bitácoras operativas.</li></ul><p>Competencias requeridas:</p><ul><li>Capacidad de análisis y resolución de problemas técnicos.</li><li>Atención al detalle y orientación a la seguridad.</li><li>Trabajo en equipo y coordinación de personal.</li><li>Organización y responsabilidad en la ejecución de tareas.</li><li>Orientación a la seguridad y capacidad de respuesta ante situaciones de emergencia.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li><strong>Tras completar su aplicación, recibirá un correo de confirmación con un enlace para descargar el formulario para registrar su experiencia&#xa0;marítima. Este documento deberá ser completado y adjuntado a su solicitud o postulación.</strong></li><li>Disponibilidad para trabajar en turnos rotativos o diurnos, sujetos a cambios según las necesidades operativas, incluyendo situaciones imprevistas o emergencias.</li><li>Disponibilidad para trabajar a bordo de remolcadores, dragas, grúas flotantes y otros equipos flotantes de la División de Mantenimiento de Cauces de Navegación.</li><li>Capacidad para desempeñar funciones en ambientes marítimos, espacios confinados, áreas con exposición a ruido, calor, vibraciones, superficies resbalosas y maquinaria en movimiento.</li><li>Disponibilidad para embarcar y desembarcar de equipos flotantes estacionarios o en movimiento, según las necesidades operativas.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</li><li><em>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer. </em></li><li><em>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</em></li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 26.95,
+    "max": 26.95,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-11T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "mid_senior_level",
+    "label": "Mid-Senior Level"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es",
+    "label": "Spanish",
+    "labelNative": "español"
    }
   }
  ]
