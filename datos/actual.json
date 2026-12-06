@@ -1,6 +1,6 @@
 {
- "descargado": "2026-12-04T22:36:58-05:00",
- "totalFound": 12,
+ "descargado": "2026-12-05T22:11:14-05:00",
+ "totalFound": 15,
  "postings": [
   {
    "id": "3743990017072610",
@@ -1826,6 +1826,468 @@
     "code": "es-MX",
     "label": "Spanish (LATAM)",
     "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017267395",
+   "name": "TÉCNICO DE INGENIERIA INTERDISCIPLINARIO",
+   "uuid": "b779c00f-3456-462d-9a96-3d13ceb84e5c",
+   "jobId": "11ca3bff-3630-4a87-af1f-a19bc3e6a819",
+   "jobAdId": "65f2edf8-1fb1-4daf-b628-8497aa540d83",
+   "defaultJobAd": true,
+   "refNumber": "TEC EN ING INTERDISCIPLINARIO NM.00.08 INI 185626",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "530497.INGEN INTERDISCIPLINARIO.08010.054.6",
+     "valueLabel": "530497.INGEN INTERDISCIPLINARIO.08010.054.6"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.00.08",
+     "valueLabel": "NM.00.08"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
+     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "1d4de892-bdeb-464d-907f-4f735629b507",
+     "valueLabel": "INI"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2715546",
+     "valueLabel": "2715546"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "185626"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "f53bdd05-fe71-4bdb-8acf-0cf69d6cf68c",
+     "valueLabel": "GUARDIA ALVARENGA, RICARDO ALBERTO"
+    }
+   ],
+   "releasedDate": "2026-12-05T17:34:39.827Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017267395-tecnico-de-ingenieria-interdisciplinario",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017267395-tecnico-de-ingenieria-interdisciplinario?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/b779c00f-3456-462d-9a96-3d13ceb84e5c?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p><p>&#xa0;</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El técnico de ingeniería interdisciplinario brinda apoyo técnico en la implementación, aplicación y seguimiento de metodologías, estándares, procesos y herramientas de diseño colaborativo en la División de Ingeniería, contribuyendo a la gestión de información técnica, integración de modelos digitales y control de calidad de los entregables de ingeniería, conforme a los procedimientos y lineamientos establecidos.</p><p>Funciones principales:</p><p>&#xa0;</p><p>&#xa0;</p><p>Apoyar la implementación y aplicación de la metodología BIM y otras herramientas de diseño colaborativo.</p><p>• Configurar y administrar proyectos digitales, modelos, bibliotecas BIM y documentación técnica.</p><p>• Revisar modelos, planos y documentos técnicos para verificar el cumplimiento de estándares e identificar inconsistencias.</p><p>• Brindar apoyo técnico y orientación a los equipos de diseño en el uso de herramientas y plataformas digitales.</p><p>• Participar en la evaluación de nuevas tecnologías y en iniciativas de mejora continua de los procesos de diseño.</p><p><strong>Tipo de Contratación: Temporal</strong></p><p>&#xa0;</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<p>&#xa0;</p><p>• Nacionalidad panameña.</p><p>• Leer, escribir y hablar inglés a nivel intermedio.</p><p>• Contar con idoneidad a nivel técnico en alguna de las disciplinas de Arquitectura, Ingeniería Civil, Ingeniería Eléctrica, Ingeniería Mecánica o Ingeniería Electromecánica.</p><p><em>Educación</em></p><ul><li>Técnico o licenciatura completa en Arquitectura, Ingeniería Civil, Ingeniería Eléctrica, Ingeniería Mecánica o Ingeniería Electromecánica.</li><li>Estudios de posgrado en carreras afines a las disciplinas mencionadas.</li></ul><p>&#xa0;</p><p><em>Experiencia de 1 año o más en:</em></p><p>• Diseño, desarrollo o coordinación de proyectos de ingeniería o arquitectura mediante metodologías y herramientas de diseño colaborativo.</p><p>• Aplicación de metodologías BIM para la elaboración, integración, revisión y coordinación de modelos digitales de proyectos de ingeniería y construcción.</p><p>• Revisión y control de calidad de modelos, planos y documentación técnica, incluyendo la identificación de inconsistencias y verificación del cumplimiento de estándares y procedimientos establecidos.</p><p>• Administración, configuración o mantenimiento de plataformas de diseño colaborativo, bases de datos, bibliotecas BIM y repositorios digitales de información técnica.</p><p>• Aplicación de estándares, procesos y herramientas tecnológicas para la gestión de información técnica, documentación y entregables de proyectos de ingeniería o arquitectura.</p><p><em>Conocimientos:</em></p><p>• Metodología BIM (Building Information Modeling), estándares, procesos y herramientas de diseño colaborativo.</p><p>• Plataformas y aplicaciones digitales utilizadas para la elaboración, integración, revisión y administración de modelos de ingeniería y arquitectura.</p><p>• Gestión de bases de datos electrónicas, bibliotecas BIM, familias, componentes, plantillas y repositorios de documentación técnica.</p><p>• Métodos, materiales y prácticas de construcción aplicables a las disciplinas civil, eléctrica, mecánica, estructural y arquitectónica.</p><p>• Procedimientos de revisión, coordinación y control de calidad de modelos, planos y documentación técnica de proyectos de ingeniería.</p><p>• Estándares, manuales, códigos, normas y procedimientos técnicos aplicables al diseño de proyectos de ingeniería y arquitectura.</p><p>• Herramientas tecnológicas relacionadas con la automatización, integración de información y gestión digital de proyectos.</p><p>• Procedimientos para el control, revisión, emisión, actualización y administración de planos y documentos técnicos.</p><p>• Procesos de identificación, documentación y seguimiento de incidencias técnicas relacionadas con aplicaciones, modelos y plataformas de diseño colaborativo.</p><p><em>Competencias requeridas</em></p><p>• Pensamiento analítico y resolución de problemas.</p><p>• Trabajo en equipo y colaboración.</p><p>• Comunicación efectiva.</p><p>• Organización y orientación a la calidad.</p><p>• Adaptabilidad y mejora continua</p><p>&#xa0;</p>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<p><em>Información adicional:</em></p><p>• El trabajo se desarrolla principalmente en un ambiente de oficina y requiere el uso prolongado de computadoras y herramientas digitales.</p><p>• El puesto requiere movilización principalmente dentro de las instalaciones de la División de Ingeniería.</p><p>• Las funciones se desarrollan bajo prioridades y fechas de entrega establecidas, por lo que se requiere capacidad para trabajar bajo presión y atender distintas asignaciones técnicas.</p><p>• Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</p><p>• Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</p><p>• Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</p><p>• Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya: • Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer. • Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 18.85,
+    "max": 18.85,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-12T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017267495",
+   "name": "REPARADOR DE EQUIPO PESADO",
+   "uuid": "8a464643-6178-4849-b7bd-6799ddc4ec2f",
+   "jobId": "0a959a38-3709-49fd-8fcb-c362f4c0e2ca",
+   "jobAdId": "614b9867-bee2-4a00-b217-f10c9964d36d",
+   "defaultJobAd": true,
+   "refNumber": "REP DE EQUIPO PESADO MG.00.08 INMT-AT 185775",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "461508.CPTZ, MEC DE EQUIPO PESADO.58030.011.6",
+     "valueLabel": "461508.CPTZ, MEC DE EQUIPO PESADO.58030.011.6"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "MG.00.08",
+     "valueLabel": "MG.00.08"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "49244aca-274a-41b0-a5d4-6f2361f2ffa4",
+     "valueLabel": "Permanente"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
+     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "5ceae709-d513-4573-b08a-20711ab6c0d3",
+     "valueLabel": "INMT-AT"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2240327",
+     "valueLabel": "2240327"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "185775"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "a0d829c5-031d-4d32-8d9a-ef6ce088816a",
+     "valueLabel": "BARSALLO MARTINEZ, FERNANDO ALBERTO"
+    }
+   ],
+   "releasedDate": "2026-12-05T19:03:39.042Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017267495-reparador-de-equipo-pesado",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017267495-reparador-de-equipo-pesado?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/8a464643-6178-4849-b7bd-6799ddc4ec2f?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El Reparador de Equipo Pesado ejecuta trabajos de mantenimiento preventivo y correctivo en equipos pesados, maquinaria de construcción móvil, grúas y equipos auxiliares, mediante la inspección, diagnóstico, ajuste, reparación y reemplazo de componentes mecánicos, hidráulicos y eléctricos, conforme a las especificaciones técnicas y procedimientos establecidos.</p><p><strong>Funciones principales:</strong></p><p>• Realizar mantenimiento preventivo y correctivo de equipos pesados, maquinaria de construcción, grúas y equipos auxiliares.</p><p>• Inspeccionar, diagnosticar y reparar fallas en sistemas mecánicos, hidráulicos y eléctricos, mediante el uso de herramientas y equipos de prueba.</p><p>• Revisar, ajustar y reemplazar componentes, filtros, lubricantes, fluidos, correas, mangueras y otras piezas necesarias para el funcionamiento de los equipos.</p><p>• Ejecutar ajustes, configuraciones y reparaciones de motores, transmisiones, frenos y sistemas hidráulicos, siguiendo las especificaciones del fabricante.</p><p>• Apoyar en el traslado de materiales, movilización de equipos pesados y servicios de remolque mediante la operación de vehículos y grúas, según las necesidades del servicio.</p><p><strong>Tipo de contratación:</strong>&#xa0;Permanente.</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<p>•Nacionalidad panameña.</p><p>• Licencia de conducir tipo I, vigente.</p><p>• Saber nadar.</p><p>• Requiere trabajar turnos rotativos.</p><p><em>Educación</em></p><ul><li>Bachiller en Automecánica, o</li><li>Capacitación laboral en Automecánica o Mecánica de Equipo Pesado, o</li><li>Estudios técnicos superiores en Mecánica de Automóviles, Mecánica de Equipo Pesado o Mecánica Industrial.</li></ul><p><em>Experiencia de 2 años o más en:</em></p><p>• Mantenimiento preventivo y correctivo de equipos pesados, maquinaria de construcción, grúas o equipos móviles.</p><p>• Diagnóstico y reparación de fallas en motores de gasolina o diésel, sistemas mecánicos, hidráulicos y eléctricos de equipos pesados.</p><p>• Inspección, ajuste, reparación o reemplazo de componentes como bombas, cilindros hidráulicos, mangueras, correas, frenos, transmisiones y sistemas de combustible.</p><p>• Ejecución de servicios de mantenimiento, incluyendo revisión y reemplazo de filtros, aceites, lubricantes, fluidos, baterías y otros componentes de equipos pesados.</p><p>• Utilización de herramientas mecánicas y equipos de diagnóstico para identificar averías y efectuar reparaciones conforme a las especificaciones del fabricante.</p><p><em>Conocimientos</em></p><p>• Funcionamiento y mantenimiento de motores de gasolina y diésel utilizados en equipos pesados y maquinaria de construcción.</p><p>• Sistemas mecánicos, hidráulicos, eléctricos y electrónicos de equipos pesados, grúas y equipos auxiliares.</p><p>• Procedimientos de inspección, diagnóstico, ajuste y reparación de motores, transmisiones, frenos y sistemas hidráulicos.</p><p>• Técnicas de mantenimiento preventivo y correctivo, lubricación y reemplazo de componentes mecánicos.</p><p>• Manejo de herramientas manuales, equipos de prueba y diagnóstico utilizados en la reparación de maquinaria pesada.</p><p>• Interpretación y aplicación de manuales técnicos, especificaciones del fabricante y procedimientos de mantenimiento.</p><p>• Circuitos eléctricos básicos y componentes electrónicos de grúas y equipos auxiliares de las esclusas.</p><p><em>Competencias requeridas</em></p><ul><li>&#xa0;Diagnóstico y resolución de problemas</li><li>Atención al detalle y orientación a la calidad</li><li>Trabajo en equipo</li><li>Adaptabilidad</li><li>Organización y responsabilidad</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<p>• El puesto requiere disponibilidad para trabajar turnos rotativos, jornadas especiales, fines de semana y días feriados.</p><p>• Las funciones podrán desarrollarse en diferentes instalaciones y áreas operativas del Canal de Panamá, tanto en el Atlántico como en el Pacífico.</p><p>• El trabajo se realiza principalmente en exteriores, con exposición a ruido, lluvia, lodo, polvo, grasa y otras condiciones propias del mantenimiento de equipos pesados.</p><p>• Las actividades requieren esfuerzo físico, incluyendo permanecer de pie, agacharse, inclinarse y trabajar en posiciones de difícil acceso.</p><p>• El puesto requiere levantar y manipular componentes y herramientas de hasta 40 libras. Para cargas superiores, se utiliza asistencia de otros trabajadores o equipos de levantamiento.</p><p>• Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</p><p>• Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</p><p>• Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</p><p>• Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya: • Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer. • Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 11.21,
+    "max": 11.21,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-12T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es",
+    "label": "Spanish",
+    "labelNative": "español"
+   }
+  },
+  {
+   "id": "3743990017267635",
+   "name": "MECANICO DE EQUIPO PESADO",
+   "uuid": "147cb768-e105-44d3-ab8e-7156938f1530",
+   "jobId": "249d500e-d231-44e6-9ed1-37f64c383f01",
+   "jobAdId": "31b9724f-8f10-40b7-aaaa-e1b03ee10491",
+   "defaultJobAd": true,
+   "refNumber": "MEC DE EQUIPO PESADO MG.00.10 INMT-PA 186182",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "461061.CPTZ, MEC DE EQUIPO PESADO.58030.011.6",
+     "valueLabel": "461061.CPTZ, MEC DE EQUIPO PESADO.58030.011.6"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "MG.00.10",
+     "valueLabel": "MG.00.10"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "49244aca-274a-41b0-a5d4-6f2361f2ffa4",
+     "valueLabel": "Permanente"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
+     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "9bb15e49-582c-459e-8412-effd13197fb8",
+     "valueLabel": "INMT-PA"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2234513",
+     "valueLabel": "2234513"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "186182"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "941e4ab9-40c7-4be0-a461-7bbf86ad0773",
+     "valueLabel": "VON CHONG VELIZ, RIGOBERTO"
+    }
+   ],
+   "releasedDate": "2026-12-05T19:33:37.581Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017267635-mecanico-de-equipo-pesado",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017267635-mecanico-de-equipo-pesado?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/147cb768-e105-44d3-ab8e-7156938f1530?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El Mecánico de Equipo Pesado ejecuta trabajos especializados de diagnóstico, mantenimiento, reparación y reacondicionamiento de equipos y vehículos pesados, mediante la identificación y corrección de fallas en sistemas mecánicos, hidráulicos, neumáticos y eléctricos, asegurando su funcionamiento conforme a las especificaciones técnicas y procedimientos establecidos.</p><p><strong>Funciones principales:</strong></p><p>• Diagnosticar fallas y determinar las causas de problemas mecánicos y operativos en equipos y vehículos pesados, utilizando herramientas y equipos especializados de diagnóstico.</p><p>• Ejecutar reparaciones complejas, modificaciones y reacondicionamientos de motores de gasolina y diésel, transmisiones, diferenciales y otros componentes principales.</p><p>• Inspeccionar y reparar sistemas mecánicos, hidráulicos, neumáticos y eléctricos de equipos pesados, verificando su funcionamiento conforme a las especificaciones del fabricante.</p><p>• Realizar ajustes, alineamientos, calibraciones y reconstrucción de componentes y ensamblajes mecánicos, asegurando el cumplimiento de las tolerancias y especificaciones técnicas.</p><p>• Ejecutar trabajos de mantenimiento y reparación en maquinaria pesada, incluyendo tractores, niveladoras, camiones, grúas, generadores y otros equipos utilizados en las operaciones del Canal de Panamá.</p><p><strong>Tipo de contratación:</strong> Permanente.</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<p>• Nacionalidad panameña.</p><p>•&#xa0; Licencia de conducir tipo I vigente.</p><p>• Saber nadar.</p><p>• Capacidad para leer y comprender documentación técnica en inglés.</p><p><em>Experiencia de 4 años o más en:</em></p><p>• Diagnóstico y reparación de fallas complejas en motores de gasolina y diésel, sistemas mecánicos, hidráulicos, neumáticos y eléctricos de equipos y vehículos pesados.</p><p>• Reparación, modificación, reconstrucción y reacondicionamiento de componentes principales de maquinaria pesada, incluyendo motores, transmisiones automáticas, diferenciales y sistemas de reducción de engranajes.</p><p>• Identificación y corrección de fallas en sistemas hidráulicos y componentes mecánicos mediante la utilización de equipos especializados de diagnóstico y pruebas de funcionamiento.</p><p>• Ejecución de ajustes, alineamientos, calibraciones y reparaciones de componentes mecánicos, incluyendo pistones, válvulas, engranajes, cilindros y sistemas de transmisión.</p><p>• Mantenimiento y reparación especializada de equipos pesados, tales como tractores, niveladoras, camiones de acarreo, grúas, generadores, equipos con cargadores frontales y maquinaria de construcción.</p><p><em>Conocimientos</em></p><p>• Funcionamiento, diagnóstico y reparación de motores de gasolina y diésel utilizados en equipos y vehículos pesados.</p><p>• Sistemas mecánicos, hidráulicos, neumáticos y eléctricos de maquinaria pesada y equipos de construcción.</p><p>• Funcionamiento y reparación de transmisiones automáticas, diferenciales, convertidores de torsión, engranajes planetarios y sistemas de reducción de engranajes.</p><p>• Técnicas de diagnóstico de fallas mediante el uso de equipos especializados, tales como tacómetros, amperímetros, multímetros, medidores de presión, escáneres y herramientas electrónicas de diagnóstico.</p><p>• Procedimientos de reparación, reconstrucción, modificación y reacondicionamiento de componentes mecánicos principales.</p><p>• Técnicas de alineamiento, ajuste y calibración de motores, transmisiones, sistemas de propulsión y otros ensamblajes mecánicos.</p><p>• Interpretación de manuales técnicos, diagramas esquemáticos, especificaciones del fabricante y procedimientos de reparación.</p><p>• Normas y prácticas de seguridad aplicables al mantenimiento y reparación de equipos pesados.</p><p><em>Competencias requeridas</em></p><ul><li>Diagnóstico y resolución de problemas</li><li>Pensamiento analítico</li><li>Atención al detalle y orientación a la calidad</li><li>Organización y responsabilidad</li><li>Trabajo en equipo y adaptabilidad</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<p>• El puesto requiere disponibilidad para trabajar turnos rotativos, jornadas especiales, fines de semana y días feriados.</p><p>• Las funciones podrán desarrollarse en diferentes instalaciones y áreas operativas del Canal de Panamá, tanto en el Atlántico como en el Pacífico.</p><p>• El trabajo se realiza en instalaciones interiores y exteriores, con exposición a polvo, humo, calor, humedad, grasa, lubricantes y otras condiciones propias del mantenimiento de maquinaria pesada.</p><p>• Las actividades requieren esfuerzo físico, incluyendo permanecer de pie, agacharse, inclinarse, estirarse y trabajar en posiciones de difícil acceso.</p><p>• El puesto requiere levantar y manipular componentes, herramientas y equipos de hasta 50 libras. Para cargas superiores, se utiliza asistencia de otros trabajadores o equipos de levantamiento.</p><p>• Ocasionalmente, podrá realizar trabajos de mantenimiento preventivo y reparaciones menores de equipos pesados en áreas de rellenos sanitarios.</p><p>• Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</p><p>• Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</p><p>• Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</p><p>• Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya: • Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer. • Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</p><p>&#xa0;</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 20.56,
+    "max": 20.56,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-12T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es",
+    "label": "Spanish",
+    "labelNative": "español"
    }
   }
  ]
