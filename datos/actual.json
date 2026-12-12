@@ -1,6 +1,6 @@
 {
- "descargado": "2026-12-11T06:31:56-05:00",
- "totalFound": 9,
+ "descargado": "2026-12-12T06:49:52-05:00",
+ "totalFound": 7,
  "postings": [
   {
    "id": "3743990017072610",
@@ -154,930 +154,6 @@
     "code": "es-MX",
     "label": "Spanish (LATAM)",
     "labelNative": "español (LATAM)"
-   }
-  },
-  {
-   "id": "3743990017252895",
-   "name": "INGENIERO CIVIL (GEOTÉCNICO)",
-   "uuid": "548e9222-3f9d-495d-8934-a58fd6cf8f94",
-   "jobId": "bd1a28af-6334-4be3-98fb-343a8832d8d4",
-   "jobAdId": "31a02aaf-292e-4d54-9df3-7ba96d51d21f",
-   "defaultJobAd": true,
-   "refNumber": "INGENIERO CIVIL NM.03.11 INIG-IG 184650",
-   "company": {
-    "name": "Autoridad del Canal de Panamá",
-    "identifier": "AutoridadDelCanalDePanama1"
-   },
-   "location": {
-    "city": "Panama City",
-    "region": "Panamá Province",
-    "country": "pa",
-    "remote": false,
-    "hybrid": false,
-    "latitude": "8.9823792",
-    "longitude": "-79.51986959999999",
-    "fullLocation": "Panama City, Panamá Province, Panama"
-   },
-   "customField": [
-    {
-     "fieldId": "69613cf3df7ab15dc6353885",
-     "fieldLabel": "Cargo del supervisor",
-     "valueId": "530408.SUPV, INGENIERO CIVIL.08100.004.6",
-     "valueLabel": "530408.SUPV, INGENIERO CIVIL.08100.004.6"
-    },
-    {
-     "fieldId": "696140a6ac313c4a8eb1c7ab",
-     "fieldLabel": "Grado",
-     "valueId": "NM.03.11",
-     "valueLabel": "NM.03.11"
-    },
-    {
-     "fieldId": "COUNTRY",
-     "fieldLabel": "Country/Region",
-     "valueId": "pa",
-     "valueLabel": "Panama"
-    },
-    {
-     "fieldId": "6961433107d1a3c0c8411e50",
-     "fieldLabel": "Tipo de Contratación del puesto",
-     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
-     "valueLabel": "Temporal"
-    },
-    {
-     "fieldId": "69613ba2ac313c4a8eb1c7a9",
-     "fieldLabel": "Categoría de trabajo",
-     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
-     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
-    },
-    {
-     "fieldId": "6961436a07d1a3c0c8411e51",
-     "fieldLabel": "Área Geográfica",
-     "valueId": "AMBAS ÁREAS",
-     "valueLabel": "AMBAS ÁREAS"
-    },
-    {
-     "fieldId": "696138dddf7ab15dc6353883",
-     "fieldLabel": "Siglas de oficina",
-     "valueId": "b1f0a0f3-06fc-4b9c-9055-a666cb697919",
-     "valueLabel": "INIG-IG"
-    },
-    {
-     "fieldId": "69456ee8350d3426ea4feebb",
-     "fieldLabel": "Brands",
-     "valueId": "default",
-     "valueLabel": "Autoridad del Canal de Panamá"
-    },
-    {
-     "fieldId": "69613f65ac313c4a8eb1c7aa",
-     "fieldLabel": "IP del Supervisor",
-     "valueId": "2747375",
-     "valueLabel": "2747375"
-    },
-    {
-     "fieldId": "696142ec07d1a3c0c8411e4f",
-     "fieldLabel": "Número de Ticket de IVANTI",
-     "valueLabel": "184650"
-    },
-    {
-     "fieldId": "69613a6cdf7ab15dc6353884",
-     "fieldLabel": "Vicepresidencia",
-     "valueId": "IN",
-     "valueLabel": "IN"
-    },
-    {
-     "fieldId": "69613daf07d1a3c0c8411e4d",
-     "fieldLabel": "Nombre del supervisor",
-     "valueId": "319d78af-be83-4725-8048-ce0748114720",
-     "valueLabel": "DE LEON CEREZO, GONZALO ALONSO"
-    }
-   ],
-   "releasedDate": "2026-12-04T17:45:38.710Z",
-   "creator": {
-    "name": "",
-    "avatarUrl": ""
-   },
-   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017252895-ingeniero-civil-geotecnico-",
-   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017252895-ingeniero-civil-geotecnico-?oga=true",
-   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/548e9222-3f9d-495d-8934-a58fd6cf8f94?dcr_ci=AutoridadDelCanalDePanama1",
-   "jobAd": {
-    "sections": {
-     "companyDescription": {
-      "title": "Descripción de la empresa",
-      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
-     },
-     "jobDescription": {
-      "title": "Descripción del empleo",
-      "text": "<p>El titular es responsable de diseñar, investigar y coordinar proyectos de ingeniería geotécnica para la Autoridad del Canal de Panamá, como excavaciones, terraplenes, diques, cimientos, estructuras de retención, sistemas de drenaje y de control de erosión, y vías de acceso. Su trabajo contribuye directamente a la eficiencia y a la seguridad ininterrumpida del Canal. Trabaja con amplia independencia, con orientación general de su supervisor, en situaciones a menudo únicas en las que debe aplicar criterio profesional para adaptar métodos existentes o crear soluciones nuevas.</p><p><strong>Funciones principales:</strong></p><ul><li>Preparar diseños definitivos y detallados para proyectos de carácter geotécnico, evaluando productos y alternativas para lograr la mejor solución en función del costo.</li><li>Planificar, ejecutar e interpretar investigaciones de campo, y elaborar modelos geológicos y análisis de ingeniería geotécnica.</li><li>Apoyar la implementación y actualización de la base de datos geotécnica de la sección. Recopilar, validar e integrar registros de sondeos, ensayos de laboratorio e instrumentación, identificando la ubicación, la fecha y la fuente de cada registro.</li><li>Participar en los programas de control de derrumbes, de mejoras a los cauces de navegación y de seguridad de represas mediante inspecciones, análisis de estabilidad de taludes, diseño de nuevas pendientes e interpretación de datos de instrumentación y vigilancia, identificar tendencias o lecturas anómalas y preparar informes de seguimiento.</li><li>Participar en programas de investigaciones geológicas y geotécnicas, laboratorio de suelos y materiales, y vulnerabilidad sísmica.</li><li>Mantener en operación las estaciones sísmicas y de referencia de la sección mediante monitoreo continuo de su estado, control de calidad y procesamiento de los datos con aplicaciones especializadas.</li><li>Planificar, programar y coordinar proyectos geotécnicos con ingenieros de otras áreas, y dirigir y revisar el trabajo técnico de técnicos y dibujantes.</li><li>Administrar la ejecución de proyectos y contratos: actas, cronogramas, revisión y aprobación de documentos técnicos, solicitudes de cambio, reportes de avance y de valor ganado, y cierre; apoyar a inspectores y contratistas en campo y, cuando se requiera, actuar como representante del oficial de contratos.</li></ul><p><em>Tipo de contratación: temporal.</em></p>"
-     },
-     "qualifications": {
-      "title": "Requisitos",
-      "text": "<p><em>Requisitos</em></p><p>Para este puesto se requiere, sin excepción:</p><ul><li>Nacionalidad panameña.</li><li>Idoneidad profesional. Certificado de idoneidad vigente para ejercer como Ingeniero Civil, expedido por la Junta Técnica de Ingeniería y Arquitectura.</li><li>Licencia de conducir vigente.</li><li>Natación. Aprobar un examen de natación, porque las inspecciones de campo se realizan cerca del agua.</li><li>Idioma inglés. Hablar, leer y escribir inglés.&#xa0; Nivel avanzado.</li></ul><p>Su verificación se realiza por separado durante el proceso de selección.</p><p><em>Educación</em></p><ul><li>Requisito básico: título universitario en Ingeniería Civil que te permita contar con la idoneidad profesional indicada en requisitos.</li><li>Para este grado, los estudios no sustituyen la experiencia: se califica por experiencia profesional.</li></ul><p><em>Experiencia</em></p><p>Qué necesitas</p><p>Tres (3) años o más de experiencia profesional especializada en ingeniería civil. Además, necesitas conocimientos o experiencias en ingeniería geotécnica.</p><p>Cómo puedes completarla</p><ul><li>Cuenta la experiencia profesional que te haya permitido desarrollar los conocimientos y habilidades del puesto al ejercer funciones de ingeniería civil, como el diseño, la investigación o la coordinación de proyectos geotécnicos.</li><li>Puedes acreditar tus conocimientos o experiencia en geotecnia, por ejemplo, mediante estudios de especialización en el área o participación profesional en proyectos geotécnicos.</li><li>Para el cómputo de los tres años, solo cuenta la experiencia adquirida después de obtener tu título universitario.</li></ul>"
-     },
-     "additionalInformation": {
-      "title": "Información adicional",
-      "text": "<p><em>Conocimientos y habilidades</em></p><ul><li>Principios, conceptos y teorías de la ingeniería civil, con conocimiento avanzado de ingeniería geotécnica para desarrollar modelos de análisis.</li><li>Conocimiento práctico de geología y conocimiento básico de sismología, incluido el uso de equipos para detectar movimientos sísmicos.</li><li>Cimientos, estructuras de retención, geosintéticos, sistemas de control de erosión y de drenaje, y su tecnología más actual.</li><li>Diseño asistido por computadora (CAD) y programas de análisis e ingeniería para elaborar diseños e informes de calidad.</li><li>Se valorarán conocimientos en una o más de las siguientes áreas: manejo de bases de datos geotécnicos, uso de sistemas de información geográfica (SIG), análisis de series de tiempo de instrumentación geotécnica o uso de aplicaciones para el monitoreo sísmico.</li><li>Evaluación de planos, especificaciones y criterios de factibilidad para administrar y monitorear contratos y proyectos.</li><li>Comunicación oral y escrita efectiva en español e inglés, incluidas presentaciones y reuniones de carácter profesional.</li><li>Creatividad, iniciativa y criterio para anticipar problemas y proponer soluciones bien fundamentadas, y capacidad para mantener relaciones de trabajo cooperativas con colegas, contratistas y otras partes interesadas.</li></ul><p><em>Competencias</em></p><ul><li>Creatividad</li><li>Iniciativa</li><li>Comunicación efectiva</li><li>Trabajo colaborativo</li><li>Adaptabilidad</li></ul><p><em>Otras condiciones</em></p><ul><li>Alrededor del 30 % del trabajo se realiza en el campo y el 70 % en la oficina.</li><li>En el campo debe caminar, subir y conducir vehículos de doble tracción sobre terreno accidentado, lo que requiere destreza, agilidad y buena condición física.</li><li>Exposición a las condiciones del clima y a terreno irregular, con estricto cumplimiento de las normas de seguridad.</li><li>Algunas estaciones sísmicas a su cargo se encuentran en áreas remotas y operan las 24 horas.</li><li>Trabajo de oficina en ambiente con aire acondicionado, con el ruido normal de computadoras e impresoras.</li></ul><p><em>Documentación</em></p><ul><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</li><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
-     }
-    }
-   },
-   "compensation": {
-    "min": 24.63,
-    "max": 24.63,
-    "currency": "PAB",
-    "period": "HOURLY"
-   },
-   "active": true,
-   "visibility": "PUBLIC",
-   "unpublishOn": "2026-12-12T05:00:00.000Z",
-   "industry": {
-    "id": "maritime",
-    "label": "Maritime"
-   },
-   "function": {
-    "id": "advertising",
-    "label": "Advertising"
-   },
-   "experienceLevel": {
-    "id": "director",
-    "label": "Director"
-   },
-   "typeOfEmployment": {
-    "id": "contract",
-    "label": "Contract"
-   },
-   "language": {
-    "code": "es-MX",
-    "label": "Spanish (LATAM)",
-    "labelNative": "español (LATAM)"
-   }
-  },
-  {
-   "id": "3743990017255645",
-   "name": "TRANSCRIPTOR",
-   "uuid": "9f2526bf-7d16-485e-8d07-dff75ac83836",
-   "jobId": "8be4fde8-b2d6-4ad3-92a8-410352bdb314",
-   "jobAdId": "46ccb0ee-6426-43ac-91e7-8b983e769a6d",
-   "defaultJobAd": true,
-   "refNumber": "TRANSCRIPT NM.00.09 OP-I 187840",
-   "company": {
-    "name": "Autoridad del Canal de Panamá",
-    "identifier": "AutoridadDelCanalDePanama1"
-   },
-   "location": {
-    "city": "Panama City",
-    "region": "Panamá Province",
-    "country": "pa",
-    "remote": false,
-    "hybrid": false,
-    "latitude": "8.9823792",
-    "longitude": "-79.51986959999999",
-    "fullLocation": "Panama City, Panamá Province, Panama"
-   },
-   "customField": [
-    {
-     "fieldId": "69613cf3df7ab15dc6353885",
-     "fieldLabel": "Cargo del supervisor",
-     "valueId": "360096.PRES, JUNTA DE INSPECTORES.57820.012.4",
-     "valueLabel": "360096.PRES, JUNTA DE INSPECTORES.57820.012.4"
-    },
-    {
-     "fieldId": "696140a6ac313c4a8eb1c7ab",
-     "fieldLabel": "Grado",
-     "valueId": "NM.00.09",
-     "valueLabel": "NM.00.09"
-    },
-    {
-     "fieldId": "COUNTRY",
-     "fieldLabel": "Country/Region",
-     "valueId": "pa",
-     "valueLabel": "Panama"
-    },
-    {
-     "fieldId": "6961433107d1a3c0c8411e50",
-     "fieldLabel": "Tipo de Contratación del puesto",
-     "valueId": "Temporal que podrá convertirse a Permanente",
-     "valueLabel": "Temporal que podrá convertirse a Permanente"
-    },
-    {
-     "fieldId": "69613ba2ac313c4a8eb1c7a9",
-     "fieldLabel": "Categoría de trabajo",
-     "valueId": "949ca64a-78cb-44d1-908d-d87061fbd725",
-     "valueLabel": "Operaciones Marítimas y de Tránsito"
-    },
-    {
-     "fieldId": "6961436a07d1a3c0c8411e51",
-     "fieldLabel": "Área Geográfica",
-     "valueId": "AMBAS ÁREAS",
-     "valueLabel": "AMBAS ÁREAS"
-    },
-    {
-     "fieldId": "696138dddf7ab15dc6353883",
-     "fieldLabel": "Siglas de oficina",
-     "valueId": "607a23e0-c64f-48a0-a2a2-45bddd9b3a17",
-     "valueLabel": "OP-I"
-    },
-    {
-     "fieldId": "69456ee8350d3426ea4feebb",
-     "fieldLabel": "Brands",
-     "valueId": "default",
-     "valueLabel": "Autoridad del Canal de Panamá"
-    },
-    {
-     "fieldId": "69613f65ac313c4a8eb1c7aa",
-     "fieldLabel": "IP del Supervisor",
-     "valueId": "2320215",
-     "valueLabel": "2320215"
-    },
-    {
-     "fieldId": "696142ec07d1a3c0c8411e4f",
-     "fieldLabel": "Número de Ticket de IVANTI",
-     "valueLabel": "187840"
-    },
-    {
-     "fieldId": "69613a6cdf7ab15dc6353884",
-     "fieldLabel": "Vicepresidencia",
-     "valueId": "OP",
-     "valueLabel": "OP"
-    },
-    {
-     "fieldId": "69613daf07d1a3c0c8411e4d",
-     "fieldLabel": "Nombre del supervisor",
-     "valueId": "7a01e2b2-d9e9-4b40-95a6-fcb0924d3834",
-     "valueLabel": "MIRANDA QUINTERO, JOSE NILO"
-    }
-   ],
-   "releasedDate": "2026-12-04T19:12:05.891Z",
-   "creator": {
-    "name": "",
-    "avatarUrl": ""
-   },
-   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017255645-transcriptor",
-   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017255645-transcriptor?oga=true",
-   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/9f2526bf-7d16-485e-8d07-dff75ac83836?dcr_ci=AutoridadDelCanalDePanama1",
-   "jobAd": {
-    "sections": {
-     "companyDescription": {
-      "title": "Descripción de la empresa",
-      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
-     },
-     "jobDescription": {
-      "title": "Descripción del empleo",
-      "text": "<p>El titular es responsable de grabar y transcribir al pie de la letra las audiencias de las investigaciones de accidentes marítimos y de las investigaciones internas de daños o lesiones que conduce la Junta de Inspectores, y de custodiar y organizar las pruebas y documentos que forman el expediente de cada caso. Como estas transcripciones se usan como evidencia en procesos legales dentro y fuera de los tribunales, su exactitud es crítica. Trabaja con amplia independencia bajo la supervisión general del presidente de la Junta, en audiencias que pueden durar desde unas horas hasta dos o tres días, con varios participantes e idiomas, y debe estar disponible fuera del horario regular cuando una investigación lo requiera.</p><p><em>Funciones principales:</em></p><ul><li>Preparar el acta previa a cada audiencia, con una breve descripción del caso y la lista de partes interesadas, observadores, intérpretes y testigos, y coordinar la impresión y distribución de copias de las pruebas.</li><li>Grabar y transcribir al pie de la letra testimonios, declaraciones y objeciones durante las audiencias, releyéndolos cuando se solicite y asumiendo la responsabilidad por la precisión del registro final.</li><li>Asegurar que las pruebas y apéndices se introduzcan, marquen y ordenen correctamente, dar seguimiento a los documentos que se agregan después de la audiencia y mantener la custodia de toda la evidencia original.</li><li>Coordinar la traducción de pruebas y la participación de intérpretes, e instruir a intérpretes no profesionales en los procedimientos de la Junta cuando no haya intérpretes oficiales disponibles.</li><li>Transcribir grabaciones de comunicaciones por radio entre el personal del Canal relacionadas con accidentes.</li><li>Recopilar y analizar datos históricos y estadísticos de accidentes marítimos para elaborar reportes, gráficas y el informe trimestral de la Junta, detectando duplicaciones, variaciones y tendencias.</li><li>Apoyar al presidente de la Junta en proyectos y reportes formales, colaborar en la revisión de manuales, directrices y avisos a la navegación, y mantener los archivos y la biblioteca de investigaciones de la unidad.</li></ul><p>Tipo de contratación: Temporal que podrá convertirse a permanente.</p>"
-     },
-     "qualifications": {
-      "title": "Requisitos",
-      "text": "<p>Para este puesto se requiere, sin excepción:</p><ul><li>Nacionalidad panameña.</li><li>Idioma inglés. Dominio completo de los idiomas inglés y español (hablar, leer y escribir).</li><li>Herramientas de oficina. Manejo de aplicaciones de Microsoft Office: Excel, PowerPoint, Word.</li></ul><p>Su verificación se realiza por separado durante el proceso de selección.</p><p><em>Educación</em></p><ul><li>Requisito básico: diploma de educación media (segundo ciclo de secundaria).</li><li>Estudios: <em>Licenciatura y maestría (no excluyente).</em></li></ul><p><em>Experiencia</em></p><p>Qué necesitas</p><p>Dos (2) años o más de experiencia especializada transcribiendo al pie de la letra audiencias, declaraciones, testimonios o reuniones formales, y manejando actas, pruebas y expedientes de investigación o de procesos legales.</p><p>Cómo puedes completarla</p><p>Cuenta la experiencia adquirida en un puesto igual o relacionado que te haya dado los conocimientos y habilidades de este puesto, por ejemplo:</p><ul><li>Transcripción literal de audiencias, juicios, declaraciones, entrevistas o reuniones formales, como reportero judicial, taquígrafo, estenógrafo o transcriptor.</li><li>Grabación y transcripción de testimonios o de comunicaciones de radio y audio para expedientes de investigación o procesos legales.</li><li>Preparación de actas y expedientes, y manejo de pruebas y documentos presentados como evidencia: recepción, marcado, orden y custodia.</li><li>Apoyo administrativo a juntas, comités, tribunales, despachos legales u oficinas de investigación, incluida la coordinación con partes, testigos e intérpretes.</li><li>Transcripción o traducción de documentos en español e inglés con terminología legal, marítima, médica o técnica.</li><li>Recopilación de datos y elaboración de reportes estadísticos o gráficas sobre casos, incidentes o investigaciones.</li><li>Funciones de oficina y apoyo administrativo en general (archivo, correspondencia, reportes), al nivel requerido.</li></ul>"
-     },
-     "additionalInformation": {
-      "title": "Información adicional",
-      "text": "<p><em>Conocimientos y habilidades</em></p><ul><li>Dominio avanzado del inglés hablado, leído y escrito, con amplio conocimiento de gramática, ortografía y puntuación.</li><li>Transcripción literal de testimonios, incluidos los de testigos expertos u hostiles, distinguiendo el coloquio del formato de preguntas y respuestas según las reglas de evidencia.</li><li>Terminología marítima, legal, médica y técnica, y conocimiento de la operación del Canal de Panamá y de las prácticas de trabajo de su personal y de las tripulaciones.</li><li>Análisis y extracción de datos de documentos oficiales de las embarcaciones, como bitácoras y registros de órdenes de máquina.</li><li>Elaboración y análisis de material estadístico para producir reportes precisos e identificar tendencias.</li><li>Manejo de computadoras y de equipos de grabación de audio y video, y de Word, PowerPoint, Access y Excel.</li><li>Organización y custodia de expedientes y evidencias con exactitud y atención al detalle.</li><li>Dominio de gramática, reglas de puntuaciones en ambos idiomas (español e</li><li>inglés) para la realización de transcripciones y la edición de documentos.</li><li>Capacidad para trabajar de forma autónoma, ejercer buen juicio, orientar a otras personas y comunicarse con personal interno, autoridades nacionales y extranjeras, agencias navieras, dueños de barcos y el público.</li></ul><p><em>Competencias</em></p><ul><li>Atención al detalle</li><li>Análisis e interpretación de datos</li><li>Comunicación efectiva</li><li>Trabajo bajo presión</li><li>Orientación al servicio</li></ul><p><em>Otras condiciones</em></p><ul><li>Disponibilidad para trabajar fuera del horario regular cuando se programe una investigación o haya plazos para entregar transcripciones.</li><li>Turnos de espera para asignaciones no programadas, un fin de semana de por medio y en días feriados alternos, durante los cuales debe permanecer dentro del área del Canal.</li><li>Asignaciones de grabación que pueden extenderse desde unas horas hasta dos o tres días.</li><li>Trabajo de oficina, mayormente sentado, con largos periodos de concentración intensa; ocasionalmente requiere caminar e inclinarse para trasladarse entre oficinas.</li></ul><p><em>Documentación</em></p><ul><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</li><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><p>&#xa0;</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
-     }
-    }
-   },
-   "compensation": {
-    "min": 20.68,
-    "max": 20.68,
-    "currency": "PAB",
-    "period": "HOURLY"
-   },
-   "active": true,
-   "visibility": "PUBLIC",
-   "unpublishOn": "2026-12-12T05:00:00.000Z",
-   "industry": {
-    "id": "maritime",
-    "label": "Maritime"
-   },
-   "function": {
-    "id": "advertising",
-    "label": "Advertising"
-   },
-   "experienceLevel": {
-    "id": "director",
-    "label": "Director"
-   },
-   "typeOfEmployment": {
-    "id": "contract",
-    "label": "Contract"
-   },
-   "language": {
-    "code": "es-MX",
-    "label": "Spanish (LATAM)",
-    "labelNative": "español (LATAM)"
-   }
-  },
-  {
-   "id": "3743990017260385",
-   "name": "TÉCNICO EN CIENCIAS FÍSICAS ",
-   "uuid": "edba05a0-dc94-492e-8e73-ffa4fd820764",
-   "jobId": "1d3f46e7-44f6-4573-915a-068affde7299",
-   "jobAdId": "620a03ed-83f9-4f92-9212-2acd26b82a07",
-   "defaultJobAd": true,
-   "refNumber": "TÉCNICO EN CIENCIAS FÍSICAS NM.00.07 HI-CA 186702",
-   "company": {
-    "name": "Autoridad del Canal de Panamá",
-    "identifier": "AutoridadDelCanalDePanama1"
-   },
-   "location": {
-    "city": "Panama City",
-    "region": "Panamá Province",
-    "country": "pa",
-    "remote": false,
-    "hybrid": false,
-    "latitude": "8.9823792",
-    "longitude": "-79.51986959999999",
-    "fullLocation": "Panama City, Panamá Province, Panama"
-   },
-   "customField": [
-    {
-     "fieldId": "69613cf3df7ab15dc6353885",
-     "fieldLabel": "Cargo del supervisor",
-     "valueId": "320766.SUPV, ESPEC PROTEC AMBIENTAL.00280.001.8",
-     "valueLabel": "320766.SUPV, ESPEC PROTEC AMBIENTAL.00280.001.8"
-    },
-    {
-     "fieldId": "696140a6ac313c4a8eb1c7ab",
-     "fieldLabel": "Grado",
-     "valueId": "NM.00.07",
-     "valueLabel": "NM.00.07"
-    },
-    {
-     "fieldId": "COUNTRY",
-     "fieldLabel": "Country/Region",
-     "valueId": "pa",
-     "valueLabel": "Panama"
-    },
-    {
-     "fieldId": "6961433107d1a3c0c8411e50",
-     "fieldLabel": "Tipo de Contratación del puesto",
-     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
-     "valueLabel": "Temporal"
-    },
-    {
-     "fieldId": "69613ba2ac313c4a8eb1c7a9",
-     "fieldLabel": "Categoría de trabajo",
-     "valueId": "5ea6283b-fa11-4a61-91b3-f5ae56fff344",
-     "valueLabel": "Ciencias ambientales e investigación"
-    },
-    {
-     "fieldId": "6961436a07d1a3c0c8411e51",
-     "fieldLabel": "Área Geográfica",
-     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
-     "valueLabel": "PACÍFICO"
-    },
-    {
-     "fieldId": "696138dddf7ab15dc6353883",
-     "fieldLabel": "Siglas de oficina",
-     "valueId": "47d2f744-41fd-4e89-b7b5-6adb0e07ddc2",
-     "valueLabel": "HI-CA"
-    },
-    {
-     "fieldId": "69456ee8350d3426ea4feebb",
-     "fieldLabel": "Brands",
-     "valueId": "default",
-     "valueLabel": "Autoridad del Canal de Panamá"
-    },
-    {
-     "fieldId": "69613f65ac313c4a8eb1c7aa",
-     "fieldLabel": "IP del Supervisor",
-     "valueId": "2356996",
-     "valueLabel": "2356996"
-    },
-    {
-     "fieldId": "696142ec07d1a3c0c8411e4f",
-     "fieldLabel": "Número de Ticket de IVANTI",
-     "valueLabel": "186702"
-    },
-    {
-     "fieldId": "69613a6cdf7ab15dc6353884",
-     "fieldLabel": "Vicepresidencia",
-     "valueId": "HI",
-     "valueLabel": "HI"
-    },
-    {
-     "fieldId": "69613daf07d1a3c0c8411e4d",
-     "fieldLabel": "Nombre del supervisor",
-     "valueId": "1eaaec6a-6fcf-4c75-bdbe-eab964e9cc9c",
-     "valueLabel": "DIEGUEZ PINTO, MARILYN"
-    }
-   ],
-   "releasedDate": "2026-12-04T21:11:46.701Z",
-   "creator": {
-    "name": "",
-    "avatarUrl": ""
-   },
-   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017260385-tecnico-en-ciencias-fisicas-",
-   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017260385-tecnico-en-ciencias-fisicas-?oga=true",
-   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/edba05a0-dc94-492e-8e73-ffa4fd820764?dcr_ci=AutoridadDelCanalDePanama1",
-   "jobAd": {
-    "sections": {
-     "companyDescription": {
-      "title": "Descripción de la empresa",
-      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
-     },
-     "jobDescription": {
-      "title": "Descripción del empleo",
-      "text": "<p>El titular es responsable de realizar muestreos, mediciones de campo y análisis de laboratorio que permiten vigilar la calidad del agua en la Cuenca Hidrográfica del Canal de Panamá y en las plantas potabilizadoras operadas por la Autoridad del Canal. Forma parte de un programa permanente de monitoreo con estaciones distribuidas en embalses, ríos principales y subcuencas prioritarias, donde cada mes se recolectan decenas de muestras y se realizan cientos de mediciones en campo. Su trabajo combina giras de campo, incluso en bote y en zonas de difícil acceso, con labores de laboratorio realizadas conforme a métodos normalizados de análisis de agua y a procedimientos de aseguramiento y control de calidad, y se organiza por rotación que incluye fines de semana y días feriados.</p><p><em>Funciones principales:</em></p><ul><li>Preparar los materiales y equipos de campo y recolectar muestras de agua en ríos, embalses y proyectos especiales (aguas subterráneas, marinas o de procesos de tratamiento), aplicando las técnicas correctas de toma, preservación y transporte al laboratorio.</li><li>Medir parámetros fisicoquímicos y biológicos en los sitios de muestreo con sondas multiparamétricas y otros equipos electrónicos de campo, y verificar que sus lecturas sean confiables.</li><li>Realizar análisis físicos, químicos y microbiológicos del agua, sedimentos y otras sustancias relacionadas, operando instrumentos de laboratorio como autoanalizadores, espectrofotómetros y cromatógrafos.</li><li>Registrar los resultados en los formularios y en la base de datos de calidad del agua, asegurando su exactitud y trazabilidad.</li><li>Participar en la calibración y verificación de equipos y en la validación de procedimientos mediante pruebas analíticas, estándares de referencia y técnicas estadísticas conforme a los procedimientos de aseguramiento y control de calidad del laboratorio.</li><li>Analizar e interpretar datos sobre calidad del agua y sedimentos y preparar informes técnicos en español.</li><li>Elaborar requisiciones y compras de reactivos, insumos y equipos de laboratorio con sus especificaciones técnicas y, cuando se le asigne, evaluar las propuestas técnicas de proveedores.</li></ul><p>Tipo de contratación: temporal.</p>"
-     },
-     "qualifications": {
-      "title": "Requisitos",
-      "text": "<p>Para este puesto se requiere, sin excepción:</p><ul><li>Nacionalidad panameña.</li><li>Idioma inglés. Capacidad para leer inglés.</li><li>Licencia de conducir. Licencia de conducir válida y vigente para vehículos de motor.</li><li>Natación. Saber nadar y aprobar un examen de natación.</li></ul><p>Su verificación se realiza por separado durante el proceso de selección.</p><p>Educación</p><ul><li>Requisito básico: diploma de educación media (segundo ciclo de secundaria).</li><li>Estudios relacionados: para este puesto se toman en cuenta los estudios superiores en ciencias medioambientales o en campos relacionados, como química, biología, física, geografía, geología, oceanografía, ecología, silvicultura, agronomía y meteorología.</li></ul><p>Experiencia</p><p>Qué necesitas</p><p>Un (1) año o más de experiencia especializada realizando trabajo técnico en ciencias físicas o ambientales —como muestreo, mediciones de campo o análisis de laboratorio— con un nivel de responsabilidad acorde con las funciones del puesto.</p><p>Cómo puedes completarla</p><ul><li>Cuenta la experiencia técnica o profesional en áreas afines, como: protección ambiental, química, ingeniería química, ingeniería ambiental, ciencias físicas, ciencias biológicas, microbiología, entomología, salud ambiental, agronomía, geografía, geología, ingeniería geológica, hidrología, ingeniería hidrotécnica y meteorología.</li><li>La experiencia de mayor nivel en estas áreas también cubre la de menor nivel.</li></ul>"
-     },
-     "additionalInformation": {
-      "title": "Información adicional",
-      "text": "<p>Conocimientos y habilidades</p><ul><li>Conocimiento de ciencias medioambientales o campos relacionados, y de los procesos químicos y físicos del recurso hídrico y del impacto ambiental de las actividades productivas en una cuenca.</li><li>Principios, teorías y métodos químicos para análisis físicos, químicos y microbiológicos de agua, sedimentos y sustancias relacionadas.</li><li>Métodos de prueba que aseguran la calidad del agua para consumo humano según los estándares establecidos.</li><li>Técnicas de muestreo de agua: selección de puntos, toma de muestras y preservación.</li><li>Operación, inspección y calibración de instrumentos analíticos (autoanalizadores, espectrofotómetros, cromatógrafos) y manejo de los datos que producen.</li><li>Sistemas de gestión de calidad en laboratorios (norma ISO 17025) y normas de seguridad y manejo en el laboratorio.</li><li>Análisis e interpretación estadística de datos de calidad de agua y sedimentos.</li><li>Redacción de informes técnicos con buena gramática y ortografía en español, y lectura de textos técnicos en inglés.</li></ul><p><em>Competencias</em></p><ul><li>Comunicación efectiva.</li><li>Trabajo en equipo</li><li>Responsabilidad y compromiso</li><li>Adaptabilidad y flexibilidad</li><li>Autonomía y organización</li></ul><p><em>Otras condiciones</em></p><ul><li>Disponibilidad para trabajar jornadas especiales, fines de semana y días feriados, en rotación con el resto del equipo.</li><li>Trabajo rotativo en las instalaciones de Miraflores, Monte Esperanza y Mendoza.</li><li>Giras de campo que implican caminar, viajar en bote, escalar, permanecer de pie, arrodillarse y agacharse repetidamente, y conducir vehículos en zonas de difícil acceso y bajo distintas condiciones del tiempo.</li><li>Exposición en campo a ruido, polvo, lluvia y cambios de clima; en el laboratorio, permanencia de pie o sentado por periodos prolongados y uso frecuente de escaleras.</li><li>Exposición regular a sustancias químicas, material orgánico y contaminación microbiológica; el uso del equipo de protección personal es obligatorio.</li></ul><p><em>Documentación</em></p><ul><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</li><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><p>&#xa0;</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
-     }
-    }
-   },
-   "compensation": {
-    "min": 17.14,
-    "max": 17.14,
-    "currency": "PAB",
-    "period": "HOURLY"
-   },
-   "active": true,
-   "visibility": "PUBLIC",
-   "unpublishOn": "2026-12-12T05:00:00.000Z",
-   "industry": {
-    "id": "maritime",
-    "label": "Maritime"
-   },
-   "function": {
-    "id": "advertising",
-    "label": "Advertising"
-   },
-   "experienceLevel": {
-    "id": "director",
-    "label": "Director"
-   },
-   "typeOfEmployment": {
-    "id": "contract",
-    "label": "Contract"
-   },
-   "language": {
-    "code": "es-MX",
-    "label": "Spanish (LATAM)",
-    "labelNative": "español (LATAM)"
-   }
-  },
-  {
-   "id": "3743990017267395",
-   "name": "TÉCNICO DE INGENIERIA INTERDISCIPLINARIO",
-   "uuid": "b779c00f-3456-462d-9a96-3d13ceb84e5c",
-   "jobId": "11ca3bff-3630-4a87-af1f-a19bc3e6a819",
-   "jobAdId": "65f2edf8-1fb1-4daf-b628-8497aa540d83",
-   "defaultJobAd": true,
-   "refNumber": "TEC EN ING INTERDISCIPLINARIO NM.00.08 INI 185626",
-   "company": {
-    "name": "Autoridad del Canal de Panamá",
-    "identifier": "AutoridadDelCanalDePanama1"
-   },
-   "location": {
-    "city": "Panama City",
-    "region": "Panamá Province",
-    "country": "pa",
-    "remote": false,
-    "hybrid": false,
-    "latitude": "8.9823792",
-    "longitude": "-79.51986959999999",
-    "fullLocation": "Panama City, Panamá Province, Panama"
-   },
-   "customField": [
-    {
-     "fieldId": "69613cf3df7ab15dc6353885",
-     "fieldLabel": "Cargo del supervisor",
-     "valueId": "530497.INGEN INTERDISCIPLINARIO.08010.054.6",
-     "valueLabel": "530497.INGEN INTERDISCIPLINARIO.08010.054.6"
-    },
-    {
-     "fieldId": "696140a6ac313c4a8eb1c7ab",
-     "fieldLabel": "Grado",
-     "valueId": "NM.00.08",
-     "valueLabel": "NM.00.08"
-    },
-    {
-     "fieldId": "COUNTRY",
-     "fieldLabel": "Country/Region",
-     "valueId": "pa",
-     "valueLabel": "Panama"
-    },
-    {
-     "fieldId": "6961433107d1a3c0c8411e50",
-     "fieldLabel": "Tipo de Contratación del puesto",
-     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
-     "valueLabel": "Temporal"
-    },
-    {
-     "fieldId": "69613ba2ac313c4a8eb1c7a9",
-     "fieldLabel": "Categoría de trabajo",
-     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
-     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
-    },
-    {
-     "fieldId": "6961436a07d1a3c0c8411e51",
-     "fieldLabel": "Área Geográfica",
-     "valueId": "AMBAS ÁREAS",
-     "valueLabel": "AMBAS ÁREAS"
-    },
-    {
-     "fieldId": "696138dddf7ab15dc6353883",
-     "fieldLabel": "Siglas de oficina",
-     "valueId": "1d4de892-bdeb-464d-907f-4f735629b507",
-     "valueLabel": "INI"
-    },
-    {
-     "fieldId": "69456ee8350d3426ea4feebb",
-     "fieldLabel": "Brands",
-     "valueId": "default",
-     "valueLabel": "Autoridad del Canal de Panamá"
-    },
-    {
-     "fieldId": "69613f65ac313c4a8eb1c7aa",
-     "fieldLabel": "IP del Supervisor",
-     "valueId": "2715546",
-     "valueLabel": "2715546"
-    },
-    {
-     "fieldId": "696142ec07d1a3c0c8411e4f",
-     "fieldLabel": "Número de Ticket de IVANTI",
-     "valueLabel": "185626"
-    },
-    {
-     "fieldId": "69613a6cdf7ab15dc6353884",
-     "fieldLabel": "Vicepresidencia",
-     "valueId": "IN",
-     "valueLabel": "IN"
-    },
-    {
-     "fieldId": "69613daf07d1a3c0c8411e4d",
-     "fieldLabel": "Nombre del supervisor",
-     "valueId": "f53bdd05-fe71-4bdb-8acf-0cf69d6cf68c",
-     "valueLabel": "GUARDIA ALVARENGA, RICARDO ALBERTO"
-    }
-   ],
-   "releasedDate": "2026-12-05T17:34:39.827Z",
-   "creator": {
-    "name": "",
-    "avatarUrl": ""
-   },
-   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017267395-tecnico-de-ingenieria-interdisciplinario",
-   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017267395-tecnico-de-ingenieria-interdisciplinario?oga=true",
-   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/b779c00f-3456-462d-9a96-3d13ceb84e5c?dcr_ci=AutoridadDelCanalDePanama1",
-   "jobAd": {
-    "sections": {
-     "companyDescription": {
-      "title": "Descripción de la empresa",
-      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p><p>&#xa0;</p>"
-     },
-     "jobDescription": {
-      "title": "Descripción del empleo",
-      "text": "<p>El técnico de ingeniería interdisciplinario brinda apoyo técnico en la implementación, aplicación y seguimiento de metodologías, estándares, procesos y herramientas de diseño colaborativo en la División de Ingeniería, contribuyendo a la gestión de información técnica, integración de modelos digitales y control de calidad de los entregables de ingeniería, conforme a los procedimientos y lineamientos establecidos.</p><p>Funciones principales:</p><p>&#xa0;</p><p>&#xa0;</p><p>Apoyar la implementación y aplicación de la metodología BIM y otras herramientas de diseño colaborativo.</p><p>• Configurar y administrar proyectos digitales, modelos, bibliotecas BIM y documentación técnica.</p><p>• Revisar modelos, planos y documentos técnicos para verificar el cumplimiento de estándares e identificar inconsistencias.</p><p>• Brindar apoyo técnico y orientación a los equipos de diseño en el uso de herramientas y plataformas digitales.</p><p>• Participar en la evaluación de nuevas tecnologías y en iniciativas de mejora continua de los procesos de diseño.</p><p><strong>Tipo de Contratación: Temporal</strong></p><p>&#xa0;</p>"
-     },
-     "qualifications": {
-      "title": "Requisitos",
-      "text": "<p>&#xa0;</p><p>• Nacionalidad panameña.</p><p>• Leer, escribir y hablar inglés a nivel intermedio.</p><p>• Contar con idoneidad a nivel técnico en alguna de las disciplinas de Arquitectura, Ingeniería Civil, Ingeniería Eléctrica, Ingeniería Mecánica o Ingeniería Electromecánica.</p><p><em>Educación</em></p><ul><li>Técnico o licenciatura completa en Arquitectura, Ingeniería Civil, Ingeniería Eléctrica, Ingeniería Mecánica o Ingeniería Electromecánica.</li><li>Estudios de posgrado en carreras afines a las disciplinas mencionadas.</li></ul><p>&#xa0;</p><p><em>Experiencia de 1 año o más en:</em></p><p>• Diseño, desarrollo o coordinación de proyectos de ingeniería o arquitectura mediante metodologías y herramientas de diseño colaborativo.</p><p>• Aplicación de metodologías BIM para la elaboración, integración, revisión y coordinación de modelos digitales de proyectos de ingeniería y construcción.</p><p>• Revisión y control de calidad de modelos, planos y documentación técnica, incluyendo la identificación de inconsistencias y verificación del cumplimiento de estándares y procedimientos establecidos.</p><p>• Administración, configuración o mantenimiento de plataformas de diseño colaborativo, bases de datos, bibliotecas BIM y repositorios digitales de información técnica.</p><p>• Aplicación de estándares, procesos y herramientas tecnológicas para la gestión de información técnica, documentación y entregables de proyectos de ingeniería o arquitectura.</p><p><em>Conocimientos:</em></p><p>• Metodología BIM (Building Information Modeling), estándares, procesos y herramientas de diseño colaborativo.</p><p>• Plataformas y aplicaciones digitales utilizadas para la elaboración, integración, revisión y administración de modelos de ingeniería y arquitectura.</p><p>• Gestión de bases de datos electrónicas, bibliotecas BIM, familias, componentes, plantillas y repositorios de documentación técnica.</p><p>• Métodos, materiales y prácticas de construcción aplicables a las disciplinas civil, eléctrica, mecánica, estructural y arquitectónica.</p><p>• Procedimientos de revisión, coordinación y control de calidad de modelos, planos y documentación técnica de proyectos de ingeniería.</p><p>• Estándares, manuales, códigos, normas y procedimientos técnicos aplicables al diseño de proyectos de ingeniería y arquitectura.</p><p>• Herramientas tecnológicas relacionadas con la automatización, integración de información y gestión digital de proyectos.</p><p>• Procedimientos para el control, revisión, emisión, actualización y administración de planos y documentos técnicos.</p><p>• Procesos de identificación, documentación y seguimiento de incidencias técnicas relacionadas con aplicaciones, modelos y plataformas de diseño colaborativo.</p><p><em>Competencias requeridas</em></p><p>• Pensamiento analítico y resolución de problemas.</p><p>• Trabajo en equipo y colaboración.</p><p>• Comunicación efectiva.</p><p>• Organización y orientación a la calidad.</p><p>• Adaptabilidad y mejora continua</p><p>&#xa0;</p>"
-     },
-     "additionalInformation": {
-      "title": "Información adicional",
-      "text": "<p><em>Información adicional:</em></p><p>• El trabajo se desarrolla principalmente en un ambiente de oficina y requiere el uso prolongado de computadoras y herramientas digitales.</p><p>• El puesto requiere movilización principalmente dentro de las instalaciones de la División de Ingeniería.</p><p>• Las funciones se desarrollan bajo prioridades y fechas de entrega establecidas, por lo que se requiere capacidad para trabajar bajo presión y atender distintas asignaciones técnicas.</p><p>• Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</p><p>• Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</p><p>• Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</p><p>• Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya: • Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer. • Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
-     }
-    }
-   },
-   "compensation": {
-    "min": 18.85,
-    "max": 18.85,
-    "currency": "PAB",
-    "period": "HOURLY"
-   },
-   "active": true,
-   "visibility": "PUBLIC",
-   "unpublishOn": "2026-12-12T05:00:00.000Z",
-   "industry": {
-    "id": "maritime",
-    "label": "Maritime"
-   },
-   "function": {
-    "id": "advertising",
-    "label": "Advertising"
-   },
-   "experienceLevel": {
-    "id": "director",
-    "label": "Director"
-   },
-   "typeOfEmployment": {
-    "id": "contract",
-    "label": "Contract"
-   },
-   "language": {
-    "code": "es-MX",
-    "label": "Spanish (LATAM)",
-    "labelNative": "español (LATAM)"
-   }
-  },
-  {
-   "id": "3743990017267495",
-   "name": "REPARADOR DE EQUIPO PESADO",
-   "uuid": "8a464643-6178-4849-b7bd-6799ddc4ec2f",
-   "jobId": "0a959a38-3709-49fd-8fcb-c362f4c0e2ca",
-   "jobAdId": "614b9867-bee2-4a00-b217-f10c9964d36d",
-   "defaultJobAd": true,
-   "refNumber": "REP DE EQUIPO PESADO MG.00.08 INMT-AT 185775",
-   "company": {
-    "name": "Autoridad del Canal de Panamá",
-    "identifier": "AutoridadDelCanalDePanama1"
-   },
-   "location": {
-    "city": "Panama City",
-    "region": "Panamá Province",
-    "country": "pa",
-    "remote": false,
-    "hybrid": false,
-    "latitude": "8.9823792",
-    "longitude": "-79.51986959999999",
-    "fullLocation": "Panama City, Panamá Province, Panama"
-   },
-   "customField": [
-    {
-     "fieldId": "69613cf3df7ab15dc6353885",
-     "fieldLabel": "Cargo del supervisor",
-     "valueId": "461508.CPTZ, MEC DE EQUIPO PESADO.58030.011.6",
-     "valueLabel": "461508.CPTZ, MEC DE EQUIPO PESADO.58030.011.6"
-    },
-    {
-     "fieldId": "696140a6ac313c4a8eb1c7ab",
-     "fieldLabel": "Grado",
-     "valueId": "MG.00.08",
-     "valueLabel": "MG.00.08"
-    },
-    {
-     "fieldId": "COUNTRY",
-     "fieldLabel": "Country/Region",
-     "valueId": "pa",
-     "valueLabel": "Panama"
-    },
-    {
-     "fieldId": "6961433107d1a3c0c8411e50",
-     "fieldLabel": "Tipo de Contratación del puesto",
-     "valueId": "49244aca-274a-41b0-a5d4-6f2361f2ffa4",
-     "valueLabel": "Permanente"
-    },
-    {
-     "fieldId": "69613ba2ac313c4a8eb1c7a9",
-     "fieldLabel": "Categoría de trabajo",
-     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
-     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
-    },
-    {
-     "fieldId": "6961436a07d1a3c0c8411e51",
-     "fieldLabel": "Área Geográfica",
-     "valueId": "AMBAS ÁREAS",
-     "valueLabel": "AMBAS ÁREAS"
-    },
-    {
-     "fieldId": "696138dddf7ab15dc6353883",
-     "fieldLabel": "Siglas de oficina",
-     "valueId": "5ceae709-d513-4573-b08a-20711ab6c0d3",
-     "valueLabel": "INMT-AT"
-    },
-    {
-     "fieldId": "69456ee8350d3426ea4feebb",
-     "fieldLabel": "Brands",
-     "valueId": "default",
-     "valueLabel": "Autoridad del Canal de Panamá"
-    },
-    {
-     "fieldId": "69613f65ac313c4a8eb1c7aa",
-     "fieldLabel": "IP del Supervisor",
-     "valueId": "2240327",
-     "valueLabel": "2240327"
-    },
-    {
-     "fieldId": "696142ec07d1a3c0c8411e4f",
-     "fieldLabel": "Número de Ticket de IVANTI",
-     "valueLabel": "185775"
-    },
-    {
-     "fieldId": "69613a6cdf7ab15dc6353884",
-     "fieldLabel": "Vicepresidencia",
-     "valueId": "IN",
-     "valueLabel": "IN"
-    },
-    {
-     "fieldId": "69613daf07d1a3c0c8411e4d",
-     "fieldLabel": "Nombre del supervisor",
-     "valueId": "a0d829c5-031d-4d32-8d9a-ef6ce088816a",
-     "valueLabel": "BARSALLO MARTINEZ, FERNANDO ALBERTO"
-    }
-   ],
-   "releasedDate": "2026-12-05T19:03:39.042Z",
-   "creator": {
-    "name": "",
-    "avatarUrl": ""
-   },
-   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017267495-reparador-de-equipo-pesado",
-   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017267495-reparador-de-equipo-pesado?oga=true",
-   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/8a464643-6178-4849-b7bd-6799ddc4ec2f?dcr_ci=AutoridadDelCanalDePanama1",
-   "jobAd": {
-    "sections": {
-     "companyDescription": {
-      "title": "Descripción de la empresa",
-      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
-     },
-     "jobDescription": {
-      "title": "Descripción del empleo",
-      "text": "<p>El Reparador de Equipo Pesado ejecuta trabajos de mantenimiento preventivo y correctivo en equipos pesados, maquinaria de construcción móvil, grúas y equipos auxiliares, mediante la inspección, diagnóstico, ajuste, reparación y reemplazo de componentes mecánicos, hidráulicos y eléctricos, conforme a las especificaciones técnicas y procedimientos establecidos.</p><p><strong>Funciones principales:</strong></p><p>• Realizar mantenimiento preventivo y correctivo de equipos pesados, maquinaria de construcción, grúas y equipos auxiliares.</p><p>• Inspeccionar, diagnosticar y reparar fallas en sistemas mecánicos, hidráulicos y eléctricos, mediante el uso de herramientas y equipos de prueba.</p><p>• Revisar, ajustar y reemplazar componentes, filtros, lubricantes, fluidos, correas, mangueras y otras piezas necesarias para el funcionamiento de los equipos.</p><p>• Ejecutar ajustes, configuraciones y reparaciones de motores, transmisiones, frenos y sistemas hidráulicos, siguiendo las especificaciones del fabricante.</p><p>• Apoyar en el traslado de materiales, movilización de equipos pesados y servicios de remolque mediante la operación de vehículos y grúas, según las necesidades del servicio.</p><p><strong>Tipo de contratación:</strong>&#xa0;Permanente.</p>"
-     },
-     "qualifications": {
-      "title": "Requisitos",
-      "text": "<p>•Nacionalidad panameña.</p><p>• Licencia de conducir tipo I, vigente.</p><p>• Saber nadar.</p><p>• Requiere trabajar turnos rotativos.</p><p><em>Educación</em></p><ul><li>Bachiller en Automecánica, o</li><li>Capacitación laboral en Automecánica o Mecánica de Equipo Pesado, o</li><li>Estudios técnicos superiores en Mecánica de Automóviles, Mecánica de Equipo Pesado o Mecánica Industrial.</li></ul><p><em>Experiencia de 2 años o más en:</em></p><p>• Mantenimiento preventivo y correctivo de equipos pesados, maquinaria de construcción, grúas o equipos móviles.</p><p>• Diagnóstico y reparación de fallas en motores de gasolina o diésel, sistemas mecánicos, hidráulicos y eléctricos de equipos pesados.</p><p>• Inspección, ajuste, reparación o reemplazo de componentes como bombas, cilindros hidráulicos, mangueras, correas, frenos, transmisiones y sistemas de combustible.</p><p>• Ejecución de servicios de mantenimiento, incluyendo revisión y reemplazo de filtros, aceites, lubricantes, fluidos, baterías y otros componentes de equipos pesados.</p><p>• Utilización de herramientas mecánicas y equipos de diagnóstico para identificar averías y efectuar reparaciones conforme a las especificaciones del fabricante.</p><p><em>Conocimientos</em></p><p>• Funcionamiento y mantenimiento de motores de gasolina y diésel utilizados en equipos pesados y maquinaria de construcción.</p><p>• Sistemas mecánicos, hidráulicos, eléctricos y electrónicos de equipos pesados, grúas y equipos auxiliares.</p><p>• Procedimientos de inspección, diagnóstico, ajuste y reparación de motores, transmisiones, frenos y sistemas hidráulicos.</p><p>• Técnicas de mantenimiento preventivo y correctivo, lubricación y reemplazo de componentes mecánicos.</p><p>• Manejo de herramientas manuales, equipos de prueba y diagnóstico utilizados en la reparación de maquinaria pesada.</p><p>• Interpretación y aplicación de manuales técnicos, especificaciones del fabricante y procedimientos de mantenimiento.</p><p>• Circuitos eléctricos básicos y componentes electrónicos de grúas y equipos auxiliares de las esclusas.</p><p><em>Competencias requeridas</em></p><ul><li>&#xa0;Diagnóstico y resolución de problemas</li><li>Atención al detalle y orientación a la calidad</li><li>Trabajo en equipo</li><li>Adaptabilidad</li><li>Organización y responsabilidad</li></ul>"
-     },
-     "additionalInformation": {
-      "title": "Información adicional",
-      "text": "<p>• El puesto requiere disponibilidad para trabajar turnos rotativos, jornadas especiales, fines de semana y días feriados.</p><p>• Las funciones podrán desarrollarse en diferentes instalaciones y áreas operativas del Canal de Panamá, tanto en el Atlántico como en el Pacífico.</p><p>• El trabajo se realiza principalmente en exteriores, con exposición a ruido, lluvia, lodo, polvo, grasa y otras condiciones propias del mantenimiento de equipos pesados.</p><p>• Las actividades requieren esfuerzo físico, incluyendo permanecer de pie, agacharse, inclinarse y trabajar en posiciones de difícil acceso.</p><p>• El puesto requiere levantar y manipular componentes y herramientas de hasta 40 libras. Para cargas superiores, se utiliza asistencia de otros trabajadores o equipos de levantamiento.</p><p>• Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</p><p>• Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</p><p>• Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</p><p>• Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya: • Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer. • Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
-     }
-    }
-   },
-   "compensation": {
-    "min": 11.21,
-    "max": 11.21,
-    "currency": "PAB",
-    "period": "HOURLY"
-   },
-   "active": true,
-   "visibility": "PUBLIC",
-   "unpublishOn": "2026-12-12T05:00:00.000Z",
-   "industry": {
-    "id": "maritime",
-    "label": "Maritime"
-   },
-   "function": {
-    "id": "advertising",
-    "label": "Advertising"
-   },
-   "experienceLevel": {
-    "id": "director",
-    "label": "Director"
-   },
-   "typeOfEmployment": {
-    "id": "contract",
-    "label": "Contract"
-   },
-   "language": {
-    "code": "es",
-    "label": "Spanish",
-    "labelNative": "español"
-   }
-  },
-  {
-   "id": "3743990017267635",
-   "name": "MECANICO DE EQUIPO PESADO",
-   "uuid": "147cb768-e105-44d3-ab8e-7156938f1530",
-   "jobId": "249d500e-d231-44e6-9ed1-37f64c383f01",
-   "jobAdId": "31b9724f-8f10-40b7-aaaa-e1b03ee10491",
-   "defaultJobAd": true,
-   "refNumber": "MEC DE EQUIPO PESADO MG.00.10 INMT-PA 186182",
-   "company": {
-    "name": "Autoridad del Canal de Panamá",
-    "identifier": "AutoridadDelCanalDePanama1"
-   },
-   "location": {
-    "city": "Panama City",
-    "region": "Panamá Province",
-    "country": "pa",
-    "remote": false,
-    "hybrid": false,
-    "latitude": "8.9823792",
-    "longitude": "-79.51986959999999",
-    "fullLocation": "Panama City, Panamá Province, Panama"
-   },
-   "customField": [
-    {
-     "fieldId": "69613cf3df7ab15dc6353885",
-     "fieldLabel": "Cargo del supervisor",
-     "valueId": "461061.CPTZ, MEC DE EQUIPO PESADO.58030.011.6",
-     "valueLabel": "461061.CPTZ, MEC DE EQUIPO PESADO.58030.011.6"
-    },
-    {
-     "fieldId": "696140a6ac313c4a8eb1c7ab",
-     "fieldLabel": "Grado",
-     "valueId": "MG.00.10",
-     "valueLabel": "MG.00.10"
-    },
-    {
-     "fieldId": "COUNTRY",
-     "fieldLabel": "Country/Region",
-     "valueId": "pa",
-     "valueLabel": "Panama"
-    },
-    {
-     "fieldId": "6961433107d1a3c0c8411e50",
-     "fieldLabel": "Tipo de Contratación del puesto",
-     "valueId": "49244aca-274a-41b0-a5d4-6f2361f2ffa4",
-     "valueLabel": "Permanente"
-    },
-    {
-     "fieldId": "69613ba2ac313c4a8eb1c7a9",
-     "fieldLabel": "Categoría de trabajo",
-     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
-     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
-    },
-    {
-     "fieldId": "6961436a07d1a3c0c8411e51",
-     "fieldLabel": "Área Geográfica",
-     "valueId": "AMBAS ÁREAS",
-     "valueLabel": "AMBAS ÁREAS"
-    },
-    {
-     "fieldId": "696138dddf7ab15dc6353883",
-     "fieldLabel": "Siglas de oficina",
-     "valueId": "9bb15e49-582c-459e-8412-effd13197fb8",
-     "valueLabel": "INMT-PA"
-    },
-    {
-     "fieldId": "69456ee8350d3426ea4feebb",
-     "fieldLabel": "Brands",
-     "valueId": "default",
-     "valueLabel": "Autoridad del Canal de Panamá"
-    },
-    {
-     "fieldId": "69613f65ac313c4a8eb1c7aa",
-     "fieldLabel": "IP del Supervisor",
-     "valueId": "2234513",
-     "valueLabel": "2234513"
-    },
-    {
-     "fieldId": "696142ec07d1a3c0c8411e4f",
-     "fieldLabel": "Número de Ticket de IVANTI",
-     "valueLabel": "186182"
-    },
-    {
-     "fieldId": "69613a6cdf7ab15dc6353884",
-     "fieldLabel": "Vicepresidencia",
-     "valueId": "IN",
-     "valueLabel": "IN"
-    },
-    {
-     "fieldId": "69613daf07d1a3c0c8411e4d",
-     "fieldLabel": "Nombre del supervisor",
-     "valueId": "941e4ab9-40c7-4be0-a461-7bbf86ad0773",
-     "valueLabel": "VON CHONG VELIZ, RIGOBERTO"
-    }
-   ],
-   "releasedDate": "2026-12-05T19:33:37.581Z",
-   "creator": {
-    "name": "",
-    "avatarUrl": ""
-   },
-   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017267635-mecanico-de-equipo-pesado",
-   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017267635-mecanico-de-equipo-pesado?oga=true",
-   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/147cb768-e105-44d3-ab8e-7156938f1530?dcr_ci=AutoridadDelCanalDePanama1",
-   "jobAd": {
-    "sections": {
-     "companyDescription": {
-      "title": "Descripción de la empresa",
-      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
-     },
-     "jobDescription": {
-      "title": "Descripción del empleo",
-      "text": "<p>El Mecánico de Equipo Pesado ejecuta trabajos especializados de diagnóstico, mantenimiento, reparación y reacondicionamiento de equipos y vehículos pesados, mediante la identificación y corrección de fallas en sistemas mecánicos, hidráulicos, neumáticos y eléctricos, asegurando su funcionamiento conforme a las especificaciones técnicas y procedimientos establecidos.</p><p><strong>Funciones principales:</strong></p><p>• Diagnosticar fallas y determinar las causas de problemas mecánicos y operativos en equipos y vehículos pesados, utilizando herramientas y equipos especializados de diagnóstico.</p><p>• Ejecutar reparaciones complejas, modificaciones y reacondicionamientos de motores de gasolina y diésel, transmisiones, diferenciales y otros componentes principales.</p><p>• Inspeccionar y reparar sistemas mecánicos, hidráulicos, neumáticos y eléctricos de equipos pesados, verificando su funcionamiento conforme a las especificaciones del fabricante.</p><p>• Realizar ajustes, alineamientos, calibraciones y reconstrucción de componentes y ensamblajes mecánicos, asegurando el cumplimiento de las tolerancias y especificaciones técnicas.</p><p>• Ejecutar trabajos de mantenimiento y reparación en maquinaria pesada, incluyendo tractores, niveladoras, camiones, grúas, generadores y otros equipos utilizados en las operaciones del Canal de Panamá.</p><p><strong>Tipo de contratación:</strong> Permanente.</p>"
-     },
-     "qualifications": {
-      "title": "Requisitos",
-      "text": "<p>• Nacionalidad panameña.</p><p>•&#xa0; Licencia de conducir tipo I vigente.</p><p>• Saber nadar.</p><p>• Capacidad para leer y comprender documentación técnica en inglés.</p><p><em>Experiencia de 4 años o más en:</em></p><p>• Diagnóstico y reparación de fallas complejas en motores de gasolina y diésel, sistemas mecánicos, hidráulicos, neumáticos y eléctricos de equipos y vehículos pesados.</p><p>• Reparación, modificación, reconstrucción y reacondicionamiento de componentes principales de maquinaria pesada, incluyendo motores, transmisiones automáticas, diferenciales y sistemas de reducción de engranajes.</p><p>• Identificación y corrección de fallas en sistemas hidráulicos y componentes mecánicos mediante la utilización de equipos especializados de diagnóstico y pruebas de funcionamiento.</p><p>• Ejecución de ajustes, alineamientos, calibraciones y reparaciones de componentes mecánicos, incluyendo pistones, válvulas, engranajes, cilindros y sistemas de transmisión.</p><p>• Mantenimiento y reparación especializada de equipos pesados, tales como tractores, niveladoras, camiones de acarreo, grúas, generadores, equipos con cargadores frontales y maquinaria de construcción.</p><p><em>Conocimientos</em></p><p>• Funcionamiento, diagnóstico y reparación de motores de gasolina y diésel utilizados en equipos y vehículos pesados.</p><p>• Sistemas mecánicos, hidráulicos, neumáticos y eléctricos de maquinaria pesada y equipos de construcción.</p><p>• Funcionamiento y reparación de transmisiones automáticas, diferenciales, convertidores de torsión, engranajes planetarios y sistemas de reducción de engranajes.</p><p>• Técnicas de diagnóstico de fallas mediante el uso de equipos especializados, tales como tacómetros, amperímetros, multímetros, medidores de presión, escáneres y herramientas electrónicas de diagnóstico.</p><p>• Procedimientos de reparación, reconstrucción, modificación y reacondicionamiento de componentes mecánicos principales.</p><p>• Técnicas de alineamiento, ajuste y calibración de motores, transmisiones, sistemas de propulsión y otros ensamblajes mecánicos.</p><p>• Interpretación de manuales técnicos, diagramas esquemáticos, especificaciones del fabricante y procedimientos de reparación.</p><p>• Normas y prácticas de seguridad aplicables al mantenimiento y reparación de equipos pesados.</p><p><em>Competencias requeridas</em></p><ul><li>Diagnóstico y resolución de problemas</li><li>Pensamiento analítico</li><li>Atención al detalle y orientación a la calidad</li><li>Organización y responsabilidad</li><li>Trabajo en equipo y adaptabilidad</li></ul>"
-     },
-     "additionalInformation": {
-      "title": "Información adicional",
-      "text": "<p>• El puesto requiere disponibilidad para trabajar turnos rotativos, jornadas especiales, fines de semana y días feriados.</p><p>• Las funciones podrán desarrollarse en diferentes instalaciones y áreas operativas del Canal de Panamá, tanto en el Atlántico como en el Pacífico.</p><p>• El trabajo se realiza en instalaciones interiores y exteriores, con exposición a polvo, humo, calor, humedad, grasa, lubricantes y otras condiciones propias del mantenimiento de maquinaria pesada.</p><p>• Las actividades requieren esfuerzo físico, incluyendo permanecer de pie, agacharse, inclinarse, estirarse y trabajar en posiciones de difícil acceso.</p><p>• El puesto requiere levantar y manipular componentes, herramientas y equipos de hasta 50 libras. Para cargas superiores, se utiliza asistencia de otros trabajadores o equipos de levantamiento.</p><p>• Ocasionalmente, podrá realizar trabajos de mantenimiento preventivo y reparaciones menores de equipos pesados en áreas de rellenos sanitarios.</p><p>• Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</p><p>• Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</p><p>• Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</p><p>• Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya: • Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer. • Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</p><p>&#xa0;</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
-     }
-    }
-   },
-   "compensation": {
-    "min": 20.56,
-    "max": 20.56,
-    "currency": "PAB",
-    "period": "HOURLY"
-   },
-   "active": true,
-   "visibility": "PUBLIC",
-   "unpublishOn": "2026-12-12T05:00:00.000Z",
-   "industry": {
-    "id": "maritime",
-    "label": "Maritime"
-   },
-   "function": {
-    "id": "advertising",
-    "label": "Advertising"
-   },
-   "experienceLevel": {
-    "id": "director",
-    "label": "Director"
-   },
-   "typeOfEmployment": {
-    "id": "contract",
-    "label": "Contract"
-   },
-   "language": {
-    "code": "es",
-    "label": "Spanish",
-    "labelNative": "español"
    }
   },
   {
@@ -1386,6 +462,618 @@
     "code": "es",
     "label": "Spanish",
     "labelNative": "español"
+   }
+  },
+  {
+   "id": "3743990017396855",
+   "name": "AUDITOR DE PROYECTOS ",
+   "uuid": "12bdd2b0-3e09-4364-b8c5-eaf99f466081",
+   "jobId": "79661a18-754d-4a23-86ea-2b3a2fe16703",
+   "jobAdId": "5a544bb1-7d55-4b8e-9f1e-70c77624ca37",
+   "defaultJobAd": true,
+   "refNumber": "AUDITOR DE PROYECTOS NM.00.09 FGPP 189024",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "e6154483-926e-4819-b3f9-0eecb941fb8f",
+     "valueLabel": "070008.GRTE DE AUDITORÍAS DE PROY.05110.017.6"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.00.09",
+     "valueLabel": "NM.00.09"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "f0abe381-bd2b-4932-b8a4-35a4a8a26601",
+     "valueLabel": "Administración y gestión de proyectos"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
+     "valueLabel": "PACÍFICO"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "3c65cb77-0308-4af2-a6a0-ecd686f249d8",
+     "valueLabel": "FGPP"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2754649",
+     "valueLabel": "2754649"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "189024"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "FG",
+     "valueLabel": "FG"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "29907f75-a2a0-4368-946c-4bb7ee613062",
+     "valueLabel": "CASTRO GALVEZ, MABEL YARITZA"
+    }
+   ],
+   "releasedDate": "2026-12-11T15:55:39.021Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017396855-auditor-de-proyectos-",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017396855-auditor-de-proyectos-?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/12bdd2b0-3e09-4364-b8c5-eaf99f466081?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>&#xa0;</p><p>El auditor de proyectos es el responsable de apoyar la ejecución de auditorías de proyectos e iniciativas de nuevos negocios del Canal de Panamá, mediante la revisión y evaluación de procesos técnicos, administrativos y contractuales, con el propósito de verificar el cumplimiento de las normativas aplicables, identificar riesgos y contribuir al uso eficiente de los recursos.</p><p>Funciones principales:</p><p>• Participar en la planificación y ejecución de auditorías de proyectos, aplicando técnicas de análisis de datos, evaluación de riesgos y revisión documental.</p><p>• Revisar y evaluar diseños, planos, especificaciones técnicas, presupuestos, estimaciones de costos y cronogramas de ejecución de proyectos.</p><p>• Realizar inspecciones de campo para verificar el cumplimiento de los requisitos contractuales, estándares de calidad y normativas de seguridad.</p><p>• Analizar los procesos de gestión de proyectos, identificando riesgos, deficiencias de control y oportunidades de mejora.</p><p>• Colaborar en la documentación de hallazgos, elaboración de informes de auditoría y seguimiento de recomendaciones.</p><p>Tipo de contratación: Temporal.</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<p>&#xa0;</p><p>• Nacionalidad panameña.</p><p>• Licencia de conducir vigente.</p><p>• Dominio avanzado del idioma inglés (hablar, leer y escribir).</p><p>• Es deseable que posea una certificación asociada con la gestión de proyectos, como la de Profesional en Dirección de Proyectos (PMP) u otra equivalente.</p><p><em>Educación</em></p><p>Licenciatura completa en Ingeniería Civil, Ingeniería Industrial, Ingeniería Electromecánica o Ingeniería Ambiental.</p><p>Maestría completa en áreas afines a las disciplinas de ingeniería mencionadas.</p><p>&#xa0;</p><p><em>Experiencia de 2 años o más en:</em></p><p>&#xa0;</p><p>• Planificación, ejecución, supervisión, seguimiento o evaluación de proyectos de ingeniería, incluyendo la revisión de actividades técnicas y administrativas para verificar el cumplimiento de los objetivos establecidos.</p><p>• Análisis y evaluación de presupuestos, estimaciones de costos, cronogramas de trabajo, planos, diseños y especificaciones técnicas, para verificar su cumplimiento durante las diferentes etapas de ejecución de proyectos.</p><p>• Identificación, análisis y evaluación de riesgos asociados con la ejecución de proyectos, incluyendo la revisión de controles internos, procedimientos y medidas para mitigar posibles desviaciones.</p><p>• Inspección y evaluación de proyectos de ingeniería, verificando el cumplimiento de especificaciones técnicas, estándares de calidad, normativas de seguridad y requisitos contractuales.</p><p>• Revisión y análisis de documentación técnica, administrativa y contractual de proyectos, incluyendo la identificación de deficiencias, elaboración de informes técnicos y formulación de recomendaciones para mejorar los procesos.</p><p><em>Conocimientos</em></p><p>• Técnicas y metodologías de auditoría de proyectos, incluyendo planificación, recopilación de información, análisis de datos y documentación de hallazgos.</p><p>• Normas Globales de Auditoría Interna del Instituto de Auditores Internos (IIA) y Marco de Control Interno COSO.</p><p>• Gestión de riesgos de proyectos, evaluación de controles internos y análisis de procesos.</p><p>• Interpretación de planos, especificaciones técnicas, presupuestos, estimaciones de costos y cronogramas de proyectos.</p><p>• Normativas, estándares y procedimientos aplicables a proyectos de ingeniería, aseguramiento de calidad y seguridad ocupacional.</p><p>• Herramientas tecnológicas, hojas de cálculo avanzadas, programas de auditoría y aplicaciones para el análisis de datos.</p><p>• Principios y buenas prácticas de gestión de proyectos, incluyendo la guía PMBOK.</p><p><em>Competencias requeridas</em></p><p>• Pensamiento crítico y analítico.</p><p>• Comunicación efectiva y asertiva.</p><p>• Trabajo en equipo y colaboración.</p><p>• Resolución de problemas.</p><p>• Adaptabilidad y aprendizaje continuo.</p>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<p>&#xa0;</p><p>• El puesto requiere disponibilidad para realizar visitas e inspecciones en oficinas, instalaciones operativas, áreas industriales y sitios de ejecución de proyectos dentro y fuera de las instalaciones del Canal de Panamá.</p><p>• Algunas actividades pueden requerir desplazamientos a áreas remotas, espacios confinados, zonas acuáticas o trabajos en altura, cumpliendo con las normas de seguridad correspondientes.</p><p>• Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</p><p>• Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</p><p>• Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</p><p>• Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya: • Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer. • Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 20.68,
+    "max": 20.68,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-18T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es",
+    "label": "Spanish",
+    "labelNative": "español"
+   }
+  },
+  {
+   "id": "3743990017402765",
+   "name": "ESPECIALISTA EN CONTROL DE DOCUMENTOS",
+   "uuid": "3fcc63db-0362-4996-9f1c-6b75b4ba0386",
+   "jobId": "82a664f5-e654-46df-9de4-cb8e9328e9b6",
+   "jobAdId": "92d82d6a-82fa-44ee-8ba1-9f8e51726f5b",
+   "defaultJobAd": true,
+   "refNumber": "ESP EN CONTROL DE DOCUMENTOS NM.00.09 PH-PF 187628",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "080011.SUP ES EN CON Y SEG DE PROY.03010.552.2",
+     "valueLabel": "080011.SUP ES EN CON Y SEG DE PROY.03010.552.2"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.00.09",
+     "valueLabel": "NM.00.09"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "5ea6283b-fa11-4a61-91b3-f5ae56fff344",
+     "valueLabel": "Ciencias ambientales e investigación"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
+     "valueLabel": "PACÍFICO"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "6fcd263c-64a2-4616-ac6a-fb306e7a0ca6",
+     "valueLabel": "PH-PF"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2740460",
+     "valueLabel": "2740460"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "187628"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "PH",
+     "valueLabel": "PH"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "45acfa36-2432-48a0-8fc7-eb568acd5698",
+     "valueLabel": "MORAL MIRANDA, LUIS ALBERTO"
+    }
+   ],
+   "releasedDate": "2026-12-11T18:33:20.069Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017402765-especialista-en-control-de-documentos",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017402765-especialista-en-control-de-documentos?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/3fcc63db-0362-4996-9f1c-6b75b4ba0386?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>&#xa0;</p><p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p><p>&#xa0;</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El especialista en control de documentos es responsable de administrar, coordinar y mantener los sistemas de control documental de los proyectos de la organización, garantizando la clasificación, organización, actualización, seguridad y disponibilidad oportuna de la información. Contribuye al manejo eficiente de la documentación física y electrónica, asegurando el cumplimiento de los procedimientos establecidos y facilitando el acceso a la información necesaria para la administración y ejecución de proyectos.</p><p>Funciones principales:</p><p>• Administrar y mantener los sistemas de control documental, asegurando la correcta organización, clasificación, actualización y conservación de archivos físicos y electrónicos relacionados con proyectos.</p><p>• Coordinar la recepción, registro, distribución, almacenamiento y recuperación de documentos técnicos, administrativos y contractuales, incluyendo informes, planos, diseños, contratos, correspondencia y otros registros de proyectos.</p><p>• Implementar y mantener procedimientos para el control de versiones, acceso a la información y protección de documentos confidenciales, garantizando su integridad, trazabilidad y disponibilidad.</p><p>• Realizar revisiones y auditorías periódicas de los sistemas de archivo para verificar el cumplimiento de políticas, procedimientos y estándares de administración documental, identificando desviaciones y proponiendo acciones correctivas.</p><p>• Brindar orientación y apoyo a los equipos de proyectos en el uso de herramientas de control documental, elaboración de plantillas, organización de archivos y aplicación de procedimientos para el manejo adecuado de la información.</p><p>Tipo de Contratación: Temporal</p><p>&#xa0;</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<p>&#xa0;</p><p>Nacionalidad panameña.</p><p>• Licencia de conducir vigente.</p><p>• Dominio del idioma inglés para hablar, leer y escribir nivel avanzado.</p><p>• Experiencia en el uso de programas de administración y control de documentos, tales como Microsoft SharePoint y Primavera Contract Manager.</p><p>&#xa0;</p><p><em>Educación</em></p><p>• Licenciatura completa en cualquier área.</p><p><em>Experiencia en dos años o más:&#xa0;</em></p><p>• Administración, organización y control de documentación física y electrónica, incluyendo la clasificación, registro, almacenamiento, actualización y recuperación de información relacionada con proyectos.</p><p>• Manejo de sistemas y herramientas tecnológicas para la administración y control documental, incluyendo Microsoft SharePoint, Primavera Contract Manager u otras aplicaciones utilizadas para gestionar archivos, registros y documentación de proyectos.</p><p>• Gestión y seguimiento de documentación técnica, administrativa y contractual, incluyendo contratos, informes, planos, diseños, correspondencia, solicitudes de información, órdenes de cambio y otros documentos relacionados con la ejecución de proyectos.</p><p>• Implementación y seguimiento de procedimientos de control documental, incluyendo la administración de versiones, permisos de acceso, seguridad de la información y mantenimiento de registros actualizados.</p><p>• Revisión y evaluación de sistemas de archivo y procedimientos de gestión documental, identificando inconsistencias, verificando el cumplimiento de las políticas establecidas y proponiendo mejoras para optimizar el manejo y la disponibilidad de la información.</p><p><em>Conocimientos</em></p><p>• Técnicas y procedimientos de administración documental, incluyendo clasificación, organización, archivo, conservación y recuperación de documentos físicos y electrónicos.</p><p>• Herramientas y sistemas tecnológicos para la administración y control de documentos, tales como Microsoft SharePoint y Primavera Contract Manager.</p><p>• Procesos de administración de proyectos, incluyendo sus etapas de inicio, planificación, ejecución, seguimiento, control y cierre.</p><p>• Procedimientos para el control de versiones, manejo de documentos confidenciales, administración de permisos de acceso y protección de la integridad de la información.</p><p>• Leyes, reglamentos, políticas y procedimientos relacionados con la administración de archivos y recursos de información.</p><p>• Manejo de aplicaciones informáticas como Microsoft Access, Word, PowerPoint, Project, Oracle y otras herramientas de oficina.</p><p>• Elaboración, redacción y edición de informes, presentaciones, plantillas y documentos administrativos.</p><p>• Principios y buenas prácticas de administración de proyectos, incluyendo las guías del Project Management Institute (PMBOK).</p><p><em>Competencias requeridas</em></p><p>• Organización y atención al detalle.</p><p>• Pensamiento analítico.</p><p>• Comunicación efectiva.</p><p>• Trabajo en equipo y colaboración.</p><p>• Resolución de problemas e iniciativa.</p><p>&#xa0;</p>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<p>&#xa0;</p><p>El puesto requiere disponibilidad para trasladarse a diferentes oficinas e interactuar con equipos de trabajo de distintas unidades de la organización.</p><p>• Ocasionalmente, podrá requerir visitas a sitios de trabajo asociados con los proyectos asignados, incluyendo áreas con condiciones ambientales variables.</p><p>• Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</p><p>• Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</p><p>• Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</p><p>• Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya: • Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer. • Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 20.68,
+    "max": 20.68,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-18T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es",
+    "label": "Spanish",
+    "labelNative": "español"
+   }
+  },
+  {
+   "id": "3743990017406111",
+   "name": "MECÁNICO DE EQUIPO DE AIRE ACONDICIONADO",
+   "uuid": "d4b419fe-7250-4bb7-b80c-ea23a90c9aa5",
+   "jobId": "3cce03f5-7cb8-47d2-80cc-21b1ae8e1786",
+   "jobAdId": "f557177c-754f-4af7-86eb-9c834c579d4c",
+   "defaultJobAd": true,
+   "refNumber": "MEC DE EQUIPO DE A/A MG.00.10 INOM-MA 188797",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama",
+    "country": "pa",
+    "address": "EDIF. 9, BALBOABalboa",
+    "remote": false,
+    "hybrid": false,
+    "fullLocation": "Panama, , Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "580012.SUPV, INGEN INTERDISCIPLINARIO.08010.053.6",
+     "valueLabel": "580012.SUPV, INGEN INTERDISCIPLINARIO.08010.053.6"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "MG.00.10",
+     "valueLabel": "MG.00.10"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "49244aca-274a-41b0-a5d4-6f2361f2ffa4",
+     "valueLabel": "Permanente"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
+     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
+     "valueLabel": "PACÍFICO"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "39ad1589-6d1e-48eb-96d5-73523f46ab14",
+     "valueLabel": "INOM-MA"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2766159",
+     "valueLabel": "2766159"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "188797"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "9ac7df3e-f3bd-4bc2-8376-6df45e52ac75",
+     "valueLabel": "ADMADE GAUDIANO, ERIC ULISES"
+    }
+   ],
+   "releasedDate": "2026-12-11T20:15:51.861Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017406111-mecanico-de-equipo-de-aire-acondicionado",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017406111-mecanico-de-equipo-de-aire-acondicionado?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/d4b419fe-7250-4bb7-b80c-ea23a90c9aa5?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El Mecánico de Equipo de Aire Acondicionado tiene como objetivo realizar el mantenimiento, diagnóstico, reparación y mejora de los sistemas y equipos de aire acondicionado y refrigeración del Canal de Panamá, garantizando su adecuado funcionamiento en edificios, instalaciones y plantas de agua fría.</p><p><strong>Funciones principales:</strong></p><ul><li>Instalar, mantener, diagnosticar, reparar y ajustar sistemas de aire acondicionado y refrigeración, incluyendo unidades centrales de enfriamiento, torres de enfriamiento, condensadores y equipos auxiliares.</li><li>Inspeccionar, reparar y reemplazar componentes mecánicos, eléctricos, electrónicos y neumáticos, tales como compresores, bombas, válvulas, motores y dispositivos de control.</li><li>Identificar y solucionar problemas de climatización mediante el análisis de temperatura, humedad, presión, distribución de aire y transferencia de calor.</li><li>Operar equipos de medición, diagnóstico y sistemas automatizados de control y monitoreo, incluyendo SCADA, para verificar el funcionamiento de los equipos y corregir fallas.</li><li>Realizar mantenimiento y reparación de equipos industriales, así como supervisar trabajos de campo y brindar orientación técnica a aprendices y trabajadores de niveles inferiores.</li></ul><p>&#xa0;</p><p>Tipo de contratación: Permanente</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Licencia de conducir vigente.</li><li>Saber nadar.</li><li>Leer inglés</li><li>Disponibilidad las 24 horas del día.</li><li>Trabajar turnos.</li></ul><p>&#xa0;</p><p><em>Educación (No excluyente):&#xa0;</em></p><ul><li>Título de bachiller o Capacitación laboral para adultos de 960 horas o más en&#xa0;Refrigeración y Aire Acondicionado.</li><li>Técnico de educación superior en&#xa0;Refrigeración y Aire Acondicionado.</li></ul><p>&#xa0;</p><p><em>Experiencia de cuatro (4) años o más en:</em></p><ul><li>Instalación, mantenimiento, diagnóstico y reparación de sistemas de aire acondicionado y refrigeración, tanto individuales como centrales.</li><li>Mantenimiento y reparación de equipos de climatización industrial, incluyendo enfriadores de agua (<em>chillers</em>), torres de enfriamiento, condensadores, unidades manejadoras de aire y bombas de agua.</li><li>Diagnóstico, reparación y reemplazo de componentes mecánicos, eléctricos, electrónicos y neumáticos de sistemas de refrigeración.</li><li>Identificación y solución de fallas en sistemas de climatización mediante instrumentos de medición y diagnóstico.</li><li>Operación y monitoreo de sistemas automatizados de control, incluyendo SCADA, y corrección de fallas en componentes de control digital.</li></ul><p>&#xa0;</p><p><em>Conocimientos:&#xa0;</em></p><ul><li>Principios de refrigeración y aire acondicionado, ciclos de refrigeración, transferencia de calor y relaciones de temperatura y presión.</li><li>Sistemas de climatización centralizados, plantas de agua fría, equipos de refrigeración industrial y sus componentes mecánicos.</li><li>Interpretación de planos, diagramas técnicos, tablas de refrigeración y psicrometría.</li><li>Manejo de instrumentos de medición y diagnóstico, incluyendo amperímetros, voltímetros, manómetros, anemómetros, bombas de vacío y equipos de recuperación de refrigerantes.</li><li>Sistemas automatizados de control y monitoreo SCADA, así como controles eléctricos, electrónicos y neumáticos.</li><li>Técnicas de distribución de aire, cálculo de flujos, análisis de humedad y temperatura y conservación de energía.</li><li>Manejo de aplicaciones de Microsoft Office (Word, Excel, Outlook y SharePoint) y navegadores de Internet para elaborar informes técnicos y cotizar materiales y repuestos.</li><li>Inglés técnico para leer y comprender manuales, instrucciones e información especializada.</li></ul><p>&#xa0;</p><p><em>Competencias requeridas:</em></p><ul><li><strong>Diagnóstico y solución de problemas:</strong> Capacidad para identificar fallas y determinar las reparaciones necesarias en sistemas de climatización y refrigeración.</li><li><strong>Habilidad técnica:</strong> Destreza para instalar, mantener, reparar y ajustar equipos mecánicos y sistemas de aire acondicionado.</li><li><strong>Interpretación de información técnica:</strong> Capacidad para analizar planos, manuales, mediciones y datos de funcionamiento de los equipos.</li><li><strong>Autonomía en el trabajo:</strong> Capacidad para ejecutar tareas técnicas sin supervisión directa, aplicando los procedimientos establecidos.</li><li><strong>Supervisión y orientación técnica:</strong> Capacidad para supervisar trabajos de campo y brindar adiestramiento a aprendices y trabajadores de niveles inferiores.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>•Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya: Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer. • Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 20.56,
+    "max": 20.56,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-19T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017407106",
+   "name": "ABOGADO (DERECHO MARÍTIMO) ",
+   "uuid": "71595f93-7ce3-40e9-ad63-f54778a70995",
+   "jobId": "c5a17529-fd4f-418d-8a76-077d939a7c4b",
+   "jobAdId": "39d3ff82-6ccd-4a36-bf8e-a7fabed7c8de",
+   "defaultJobAd": true,
+   "refNumber": "ABOGADO (DERECHO MARÍTIMO) NM.00.13 AJ-ML 187246",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama",
+    "country": "pa",
+    "address": "EDIF. 101 TERCER PISO ALA NORTE, BALBOABalboa",
+    "remote": false,
+    "hybrid": false,
+    "fullLocation": "Panama, , Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "e15ae55e-307f-4889-ba8c-1931997da388",
+     "valueLabel": "023164.GRTE (JURÍDICO) MARÍ Y LABORAL.09050.020.8"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.00.13",
+     "valueLabel": "NM.00.13"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "19c3c6e3-dc57-40a5-9fd0-144435534101",
+     "valueLabel": "Legal, cumplimiento y asuntos corporativos"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
+     "valueLabel": "PACÍFICO"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "8a6d3306-dc38-485f-af57-5a9e5a07e02e",
+     "valueLabel": "AJ-ML"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2799251",
+     "valueLabel": "2799251"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "187246"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "AJ",
+     "valueLabel": "AJ"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "ba6b117d-b293-40f5-951e-6d2779f594d5",
+     "valueLabel": "SALAZAR BULLEN, RAMON ELIAS"
+    }
+   ],
+   "releasedDate": "2026-12-11T20:30:23.731Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017407106-abogado-derecho-maritimo-",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017407106-abogado-derecho-maritimo-?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/71595f93-7ce3-40e9-ad63-f54778a70995?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p><p>&#xa0;</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El titular ejecuta funciones de asesoría y orientación legal especializada en derecho marítimo para apoyar la interpretación, aplicación y cumplimiento de la normativa marítima relacionada con la operación del Canal de Panamá. Participa en la representación de la Autoridad del Canal de Panamá en asuntos legales, reclamaciones marítimas, litigios y procesos administrativos, así como en la preparación de opiniones jurídicas, instrumentos legales y documentos regulatorios.</p><p>Funciones principales:</p><ul><li>Representar a la Autoridad del Canal de Panamá ante la Junta de Inspectores, Tribunales Marítimos, Tribunal de Apelaciones Marítimas, Corte Suprema de Justicia y otras instancias competentes, asumiendo la defensa de la institución en reclamaciones, apelaciones y litigios relacionados con accidentes de buques y otros asuntos de derecho marítimo.</li><li>Emitir opiniones jurídicas especializadas sobre la interpretación y aplicación de reglamentos marítimos, convenios internacionales, tratados, requisitos regulatorios, cumplimiento normativo y demás disposiciones legales relacionadas con la navegación y operación del Canal de Panamá.</li><li>Brindar asesoría y orientación legal a funcionarios, gerentes y unidades organizacionales de la ACP en asuntos vinculados al derecho marítimo, reclamaciones por accidentes de buques, procedimientos sancionadores, registros marítimos y otros temas jurídicos especializados.</li><li>Participar en la negociación, análisis y resolución de reclamaciones marítimas, incluyendo la evaluación de responsabilidades, la preparación de propuestas de transacción, la redacción de ofertas y contraofertas, y la representación de la ACP en procesos de conciliación y acuerdos con terceros.</li><li>Elaborar y revisar reglamentos, instrumentos legales, acuerdos, directrices, proyectos de legislación, documentos administrativos y correspondencia jurídica relacionada con la operación, administración y regulación marítima del Canal de Panamá.</li></ul><p><strong>Tipo de contratación: Temporal.</strong></p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad: Panameña</li><li>Idoneidad profesional para ejercer la profesión de abogado en la República de Panamá.</li><li>Dominio del idioma inglés a nivel avanzado (hablar, leer y escribir).</li></ul><p><em>Educación:</em></p><ul><li>Estudios en Licenciatura en Derecho y Ciencias Políticas.</li><li>Maestría en Derecho Marítimo.</li></ul><p><em>Experiencia de tres (3) años o más en:</em></p><ul><li>Asesoría legal especializada en derecho marítimo, incluyendo la interpretación y aplicación de leyes, reglamentos, convenios internacionales, tratados y demás disposiciones jurídicas relacionadas con la navegación y la actividad marítima.</li><li>Atención, análisis y manejo de litigios, reclamaciones, apelaciones y procesos administrativos derivados de accidentes marítimos, daños a terceros y otros asuntos relacionados con la operación marítima.</li><li>Representación legal ante tribunales, organismos jurisdiccionales, entidades gubernamentales u otras instancias competentes, incluyendo la preparación de alegatos, escritos, recursos y demás actuaciones procesales.</li><li>Elaboración y revisión de opiniones jurídicas, reglamentos, acuerdos, contratos, instrumentos legales, documentos administrativos y correspondencia jurídica de alta complejidad.</li><li>Negociación, mediación, conciliación y resolución de controversias, incluyendo la evaluación y gestión de reclamaciones marítimas, propuestas de transacción y acuerdos para la defensa de los intereses institucionales.</li></ul><p><em>Conocimiento en:</em></p><ul><li>Leyes, reglamentos, estatutos, convenios internacionales, principios y prácticas aplicables al derecho marítimo y a la navegación.</li><li>Investigación jurídica, redacción legal y elaboración de opiniones jurídicas, instrumentos legales, reglamentos y otros documentos de carácter legal.</li><li>Técnicas legales de defensa, negociación, mediación y conciliación para la representación y defensa de intereses institucionales.</li><li>Litigios y procedimientos legales, incluyendo la preparación de alegatos, recursos, defensas, investigaciones jurídicas y actuaciones ante tribunales y organismos administrativos.</li></ul><p><em>Competencias&#xa0; requeridas:</em></p><ul><li>Comunicación asertiva</li><li>Negociación y manejo de conflictos</li><li>Relaciones interpersonales y trabajo colaborativo.&#xa0;</li><li>Planificación y organización del trabajo.</li></ul><p>&#xa0;</p>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>Disponibilidad para trabajar días feriados, fiestas nacionales y fuera del horario regular de trabajo.&#xa0;</li><li>Disponibilidad para viajar al Sector Atlántico y al extranjero cuando las necesidades del servicio así lo requieran.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.<ul><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</li><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul></li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 23.79,
+    "max": 23.79,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-17T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
    }
   }
  ]
