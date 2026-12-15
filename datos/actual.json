@@ -1,6 +1,6 @@
 {
- "descargado": "2026-12-14T04:58:26-05:00",
- "totalFound": 6,
+ "descargado": "2026-12-15T09:52:05-05:00",
+ "totalFound": 12,
  "postings": [
   {
    "id": "3743990017352125",
@@ -24,7 +24,79 @@
     "longitude": "-79.51986959999999",
     "fullLocation": "Panama City, Panamá Province, Panama"
    },
-   "customField": [],
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "501386.SUPV, INGEN INTERDISCIPLINARIO.08010.053.3",
+     "valueLabel": "501386.SUPV, INGEN INTERDISCIPLINARIO.08010.053.3"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.03.11",
+     "valueLabel": "NM.03.11"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
+     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "7e73fc67-b2ff-4a70-bbb5-e17c5b12d79a",
+     "valueLabel": "INCR-AR"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2245698",
+     "valueLabel": "2245698"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "186373"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "8548c360-1976-4a01-9f2e-b2a498106d5f",
+     "valueLabel": "FIGUEROA BROCE, RAUL ERNESTO"
+    }
+   ],
    "releasedDate": "2026-12-09T21:20:33.151Z",
    "creator": {
     "name": "",
@@ -828,6 +900,815 @@
    "active": true,
    "visibility": "PUBLIC",
    "unpublishOn": "2026-12-17T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017419867",
+   "name": "REGISTROS ABIERTOS - OPERADOR DE EQUIPO DE PERFORACIÓN",
+   "uuid": "59cf32e7-1937-49d5-9042-4145c85e6cef",
+   "jobId": "a0154c3d-cb08-4d54-8df8-b2a8dc8f08b5",
+   "jobAdId": "054ce2d4-bbff-4e8b-8e63-c0096cec7e7b",
+   "defaultJobAd": true,
+   "refNumber": "REF65V",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "MG.00.10",
+     "valueLabel": "MG.00.10"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "null",
+     "valueLabel": "null"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "1ed9c8d0-2ffe-42c4-91d9-656ed43e5bef",
+     "valueLabel": "Registros Abiertos y Continuos"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "5ef87a50-5030-4182-8b1c-ddc629c19fef",
+     "valueLabel": "INC"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    }
+   ],
+   "releasedDate": "2026-12-14T14:33:33.896Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017419867-registros-abiertos-operador-de-equipo-de-perforacion",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017419867-registros-abiertos-operador-de-equipo-de-perforacion?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/59cf32e7-1937-49d5-9042-4145c85e6cef?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El Operador de Equipo de Perforación&#xa0;es responsable de operar equipos de perforación para la realización de perforaciones de núcleo, huecos de voladura y pozos, así como de garantizar la operación segura y eficiente de los equipos asignados en distintas condiciones de terreno y sobre equipos flotantes.</p><p>Funciones principales:</p><ul><li>Operar y posicionar equipos de perforación en diferentes áreas de trabajo, incluyendo laderas, riberas, bancos de arena, terrenos planos y barcazas.</li><li>Seleccionar e instalar brocas de perforación, extractores de núcleo, forros y equipos asociados para obtener muestras y realizar perforaciones.</li><li>Operar maquinaria de perforación controlando la velocidad del taladro, presión de aire de compresores, flujo de agua y profundidad requerida.</li><li>Realizar el mantenimiento operacional e inspección de los equipos asignados, asegurando su correcto funcionamiento.</li><li>Operar de manera segura y eficiente las torres de perforación cuando trabaje a bordo de la Barcaza de Perforación.</li><li>Operar de manera segura y eficiente las perforadoras terrestres.</li></ul><p><strong>Nota:&#xa0;Este anuncio no corresponde a una vacante abierta en este momento. Cuando surja una oportunidad, será notificado para que pueda competir. El registro tendrá una vigencia de un (1) año.</strong></p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Saber nadar.</li><li>Licencia de conducir tipo H y/o I.</li><li>Trabajar turnos rotativos.</li></ul><p><em>Educación (no excluyente):</em></p><ul><li>Bachiller o Perito Industrial en Automecánica o,</li><li>Capacitación Laboral (960 horas o más) en Automecánica u Operación de Equipo de Perforación.</li><li>Técnico en&#xa0;Operación de Equipo de Perforación.</li></ul><p><em>Experiencia de dos (2) años o más en:</em></p><ul><li>Operación o asistencia en la operación de equipos de perforación para la ejecución de perforaciones en distintas formaciones geológicas, realizando actividades relacionadas con perforaciones para voladuras, barrenos y pozos en diferentes tipos de terreno y condiciones de trabajo utilizando brocas retráctiles, tricono y martillo.</li><li>Manejo de maquinaria de perforación, incluyendo el control de velocidad de perforación, presión sobre la roca, flujo de agua y profundidad, asegurando la obtención de muestras y resultados de acuerdo con los requerimientos operativos.</li><li>Operación de torres de perforación, taladros de núcleo, equipos rotatorios, bombas, motores de potencia y demás equipos auxiliares utilizados en actividades de perforación.</li><li>Recuperación de núcleos, toma de muestras de suelo y ejecución de perforaciones terrestres y subacuáticas.</li><li>Inspección, mantenimiento operacional y verificación del estado de funcionamiento de equipos de perforación, incluyendo la revisión de sistemas mecánicos, lubricación, niveles de fluidos y lectura de manómetros e instrumentos de medición antes y durante su operación.</li><li>Trabajo en operaciones de perforación en suelo y sobre equipos flotantes, tales como barcazas, realizando actividades de cubierta, labores de marinería y trabajos en áreas cercanas al agua, cumpliendo con los requisitos de seguridad industrial y marítima.</li><li>Manejo de cargas pesadas y aplicación de técnicas, procedimientos y herramientas de seguridad para la protección del personal, las embarcaciones y los equipos utilizados en las operaciones de perforación.</li></ul><p><em>Conocimiento en:</em></p><ul><li>Operación de maquinaria y equipos de perforación.</li><li>Manejo y control de velocidad de perforación, presión y flujo de agua.</li><li>Instalación de forros y bombas de pozo.</li><li>Inspección y mantenimiento operacional de equipos de perforación.</li><li>Operación segura de equipos en ambientes terrestres y flotantes.</li></ul><p><em>Competencias requeridas:</em></p><ul><li>Orientación a la seguridad.</li><li>Responsabilidad en la operación y mantenimiento de equipos.</li><li>Atención al detalle.</li><li>Capacidad para trabajar de forma autónoma con supervisión general.</li><li>Adaptabilidad para trabajar en diferentes condiciones ambientales y operativas.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>Disponibilidad para trabajar turnos rotativos.</li><li>El puesto requiere trabajo frecuente cerca del agua y/o a bordo de equipos flotantes.</li><li>El puesto implica trabajo frecuente en lodo, agua, barcazas flotantes y áreas próximas a explosivos.</li><li>Se requiere realizar esfuerzos físicos frecuentes, incluyendo levantar y mover objetos de hasta 40 libras.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como: títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder&#xa0;y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:<ul><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul></li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 11.21,
+    "max": 11.21,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2027-01-13T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "engineering",
+    "label": "Engineering"
+   },
+   "experienceLevel": {
+    "id": "entry_level",
+    "label": "Entry Level"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017419966",
+   "name": "REGISTROS ABIERTOS - EXPLOSIVISTA",
+   "uuid": "44b9c36b-b707-401c-b068-7210a4234228",
+   "jobId": "a25bdad7-0df8-4a4f-b52e-7ddb63861478",
+   "jobAdId": "db5ddcfa-535c-4ade-82ea-f4457f67028d",
+   "defaultJobAd": true,
+   "refNumber": "REF67R",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "MG.00.10",
+     "valueLabel": "MG.00.10"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "null",
+     "valueLabel": "null"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
+     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "5ef87a50-5030-4182-8b1c-ddc629c19fef",
+     "valueLabel": "INC"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    }
+   ],
+   "releasedDate": "2026-12-14T14:32:05.878Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017419966-registros-abiertos-explosivista",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017419966-registros-abiertos-explosivista?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/44b9c36b-b707-401c-b068-7210a4234228?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El Explosivista es responsable de planificar, coordinar y ejecutar actividades de perforación y voladura terrestre y acuática en los diferentes proyectos requeridos por el Canal de Panamá, garantizando el cumplimiento de los estándares de seguridad, control operativo, manejo de explosivos e inventarios, así como la correcta ejecución de los diseños de voladura.</p><p>Funciones principales:</p><ul><li>Diseñar y desarrollar patrones de perforación y voladura utilizando herramientas computacionales, de acuerdo con los requerimientos del proyecto.</li><li>Dirigir y supervisar las actividades de perforación, carga de explosivos, conexiones y ejecución de voladuras terrestres y acuáticas.</li><li>Administrar, transportar, controlar e inventariar explosivos, detonadores, accesorios y materiales relacionados con las operaciones.</li><li>Elaborar registros, informes, planos de avance y documentación requerida para el seguimiento y control de los proyectos.</li><li>Velar por el cumplimiento de las normas de seguridad, identificar condiciones inseguras y coordinar actividades operativas con personal de perforación y voladura.</li></ul><p><strong>Nota: Este anuncio no corresponde a una vacante abierta en este momento. Cuando surja una oportunidad, será notificado para que pueda competir. El registro tendrá una vigencia de un (1) año.</strong></p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Licencia de explosivista Tipo III emitida por la Dirección Institucional en Asuntos de Seguridad Pública (DIASP).</li><li>Saber nadar.</li><li>Turnos rotativos.</li><li>Licencia de conducir vigente.</li><li>Leer inglés.<br>\n&#xa0;</li></ul><p><em>Educación (no excluyente):</em></p><ul><li>Bachiller en cualquier área.</li><li>Estudios relacionados a Minería, Geología, carreras a fines.<br>\n&#xa0;</li></ul><p><em>Experiencia de cuatro (4) años o más en:</em></p><ul><li>Planificación, diseño y ejecución de voladuras terrestres y/o subacuáticas, determinando cantidades de explosivos, factores de carga y patrones de voladura de acuerdo con las características geológicas del terreno.</li><li>Manipulación, almacenamiento, transporte, custodia y control de inventarios de explosivos comerciales, detonadores, reforzadores y demás accesorios utilizados en operaciones de voladura.</li><li>Perforación, carga y preparación de barrenos, incluyendo la instalación de detonadores, sistemas de iniciación, conexión entre barrenos y verificación de secuencias de detonación.</li><li>Diseño e interpretación de patrones de voladura, estableciendo secuencias de encendido y medidas para controlar la fragmentación de roca y minimizar vibraciones en áreas cercanas a estructuras sensibles.</li><li>Ejecución de voladuras para excavación y fragmentación de roca en proyectos terrestres y/o subacuáticos, verificando los resultados obtenidos y la ausencia de cargas sin detonar.</li><li>Operaciones de perforación y voladura a bordo de barcazas, incluyendo actividades relacionadas con la manipulación de explosivos, trabajos de cubierta y apoyo en maniobras operativas.</li><li>Registro y control de información relacionada con actividades de perforación y voladura, incluyendo consumos de explosivos, detonadores, accesorios y resultados de las operaciones ejecutadas.</li><li>Interpretación y aplicación de especificaciones técnicas, manuales, diagramas y procedimientos relacionados con el uso seguro de explosivos y accesorios de voladura.</li><li>Aplicación de normas de seguridad industrial, prevención de incendios y manejo de materiales peligrosos en actividades de perforación y voladura.</li><li>Levantamiento y manejo de cargas pesadas, así como en la coordinación o apoyo de actividades de mantenimiento, reparación y montaje de equipos utilizados en operaciones de perforación y voladura.</li></ul><p><em>Conocimientos en:</em></p><ul><li>Manejo y utilización de explosivos comerciales, detonadores y accesorios.</li><li>Procedimientos internos para hojas de tiempo, reportes de accidentes y otros relacionados con sus funciones.</li><li>Lectura de normas de seguridad y manuales en inglés.</li><li>Manejo de programas informáticos tales como Microsoft Word, Microsoft Excel y AutoCAD.</li><li>Prácticas y técnicas de marinería (deseable).<br>\n&#xa0;</li></ul><p><em>Competencias requeridas:</em></p><ul><li>Liderazgo y coordinación de equipos de trabajo.</li><li>Orientación a la seguridad y prevención de riesgos.</li><li>Planificación y organización de operaciones de voladura.</li><li>Atención al detalle y control de inventarios.</li><li>Capacidad para capacitar y desarrollar personal.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>Disponibilidad para trabajar en turnos rotativos.</li><li>El puesto desarrolla labores a bordo de equipo flotante y en operaciones terrestres de perforación y voladura.</li><li>Requiere exposición a condiciones ambientales exigentes y estricto cumplimiento de normas de seguridad.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</li><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><p>&#xa0;</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "max": 20.56,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2027-01-13T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "administrative",
+    "label": "Administrative"
+   },
+   "experienceLevel": {
+    "id": "not_applicable",
+    "label": "Not Applicable"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017420097",
+   "name": "REGISTROS ABIERTOS - OPERADOR DE EXPLOSIVOS ",
+   "uuid": "fc02cb79-0730-4667-be8c-4a6c62e3804e",
+   "jobId": "89037609-267b-40aa-8240-ab8b90e2d6a1",
+   "jobAdId": "471f172f-79c7-43e8-9a37-6b14ff2c66b3",
+   "defaultJobAd": true,
+   "refNumber": "REF66B",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "MG.00.07",
+     "valueLabel": "MG.00.07"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "null",
+     "valueLabel": "null"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "1ed9c8d0-2ffe-42c4-91d9-656ed43e5bef",
+     "valueLabel": "Registros Abiertos y Continuos"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "5ef87a50-5030-4182-8b1c-ddc629c19fef",
+     "valueLabel": "INC"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    }
+   ],
+   "releasedDate": "2026-12-14T14:33:58.315Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017420097-registros-abiertos-operador-de-explosivos-",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017420097-registros-abiertos-operador-de-explosivos-?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/fc02cb79-0730-4667-be8c-4a6c62e3804e?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El Operador de Explosivos es responsable de asistir en las actividades relacionadas con la carga, manejo, transporte, almacenamiento y control de explosivos utilizados en operaciones de perforación y voladuras controladas para la fragmentación de formaciones geológicas, contribuyendo al cumplimiento seguro y eficiente de las operaciones.</p><p>Funciones principales:</p><ul><li>Asistir en la carga de explosivos y accesorios en barrenos de voladura, incluyendo la colocación de material para confinamiento del explosivo, detonadores y conexiones de líneas detonantes.</li><li>Participar en el almacenamiento, manipulación, inventario, control, distribución y transporte de explosivos y accesorios explosivos.</li><li>Operar y verificar diariamente vehículos destinados al transporte de explosivos, asegurando el cumplimiento de las normas de seguridad aplicables.</li><li>Apoyar en la recopilación de información de campo y en la revisión de parámetros de voladura para el registro y evaluación de resultados.</li><li>Colaborar en actividades de mantenimiento de equipo de perforación, herramientas y labores generales asociadas a las operaciones en tierra y a bordo de barcazas.</li></ul><p><strong>Nota:&#xa0;Este anuncio no corresponde a una vacante abierta en este momento. Cuando surja una oportunidad, será notificado para que pueda competir. El registro tendrá una vigencia de un (1) año.</strong></p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Licencia de conducir tipo H (vehículo con sustancia peligrosa) o tipo I (vehículo con sustancia peligrosa y equipo pesado).</li><li>Saber nadar</li><li>Licencia de manipulador de explosivo tipo I, II o III emitida por la DIASP</li></ul><p><em>Educación (no excluyente):</em></p><ul><li>Bachiller o Perito Industrial o,</li><li>Capacitación Laboral (960 horas o más) en Explosivista o</li><li>Título universitario completo en Técnico en Minas o&#xa0;Ingeniería en Minas.</li></ul><p><em>Experiencia de un año (1) y seis (6) meses o más en:</em></p><ul><li>Apoyo en operaciones de perforación y voladuras controladas, incluyendo actividades de carga de explosivos y accesorios en barrenos, colocación de detonadores, reforzadores y conexión de sistemas de iniciación bajo procedimientos establecidos.</li><li>Manejo, almacenamiento, control de inventarios, distribución, transporte y custodia de explosivos y accesorios explosivos, aplicando las normas y procedimientos de seguridad correspondientes.</li><li>Manipulación y carga de explosivos comerciales para voladuras, incluyendo emulsión a granel, explosivos encartuchados, cordón detonante, boosters y otros accesorios de iniciación.</li><li>Operación de vehículos para el transporte de materiales peligrosos, incluyendo carga, descarga, movilización y aseguramiento de materiales, suministros y equipos en áreas operativas y de difícil acceso.</li><li>Aplicación de procedimientos de seguridad en actividades relacionadas con explosivos, tales como aseguramiento de áreas de voladura, colocación de barreras y señales de seguridad, control de acceso y verificación de condiciones seguras de trabajo.</li><li>Apoyo en el mantenimiento preventivo y correctivo de equipos y herramientas de perforación, incluyendo sistemas de combustión, fluidos de alta presión y equipos utilizados en operaciones de perforación y voladura.</li><li>Recopilación y registro de información de campo relacionada con patrones de voladura, verificación de profundidades de barrenos, cantidades de explosivos y evaluación de resultados operativos.</li></ul><p><em>Conocimiento en:</em></p><ul><li>Identificación y uso de iniciadores, detonadores (con o sin retardo) y otros dispositivos explosivos.</li><li>Leyes nacionales e internacionales sobre explosivos.</li><li>Reglas y procedimientos de seguridad para el manejo de explosivos.</li><li>Operación de equipos diseñados o modificados para operaciones con explosivos.</li><li>Capacidad para manipular cargas de hasta 40 libras.</li><li>Capacidad para ascender a torres de hasta 110 pies de altura.</li></ul><p><em>Competencias requeridas:</em></p><ul><li>Compromiso con la seguridad</li><li>Trabajo en equipo</li><li>Orientación al cumplimiento de procedimientos</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>El puesto requiere trabajo frecuente cerca del agua y/o a bordo de equipos flotantes.</li><li>El puesto implica trabajo frecuente en lodo, agua, barcazas flotantes y áreas próximas a explosivos.</li><li>Se requiere realizar esfuerzos físicos frecuentes, incluyendo levantar y mover objetos de hasta 40 libras.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder&#xa0;y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:<ul><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul></li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 9.62,
+    "max": 9.62,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2027-01-13T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "engineering",
+    "label": "Engineering"
+   },
+   "experienceLevel": {
+    "id": "entry_level",
+    "label": "Entry Level"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017434116",
+   "name": "REGISTRO ABIERTO DE PUESTOS DE APOYO ADMINISTRATIVO ",
+   "uuid": "22ef63c2-350c-4183-90f5-bdaa210e42f4",
+   "jobId": "f1b00fb1-d100-4859-9ef8-679a58ad44cf",
+   "jobAdId": "b1486187-c940-4ed3-8b99-3d32006bbde0",
+   "defaultJobAd": true,
+   "refNumber": "REF17Y",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.00.04",
+     "valueLabel": "NM.00.04"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "f0abe381-bd2b-4932-b8a4-35a4a8a26601",
+     "valueLabel": "Administración y gestión de proyectos"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "4abaad25-4f09-4ed1-b712-f27c13968cca",
+     "valueLabel": "CHC"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "CH",
+     "valueLabel": "CH"
+    }
+   ],
+   "releasedDate": "2026-12-14T19:01:03.670Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017434116-registro-abierto-de-puestos-de-apoyo-administrativo-",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017434116-registro-abierto-de-puestos-de-apoyo-administrativo-?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/22ef63c2-350c-4183-90f5-bdaa210e42f4?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El Oficinista brinda apoyo administrativo y de oficina realizando una gama completa de funciones de dificultad y responsabilidad moderada, resolviendo situaciones recurrentes y cumpliendo con prioridades, métodos y políticas establecidas en la unidad donde esté asignado.&#xa0;<br>\n<br>\nFunciones principales:</p><ul><li>Brindar asistencia administrativa conforme a prioridades, plazos y programas de trabajo establecidos.&#xa0;</li><li>Realizar registro de tiempo, operaciones, correspondencia y archivo de documentos.&#xa0;</li><li>Preparar informes, estadísticas y presentaciones sobre distintos temas.&#xa0;</li><li>Apoyar procesos básicos de compras e inventarios.&#xa0;</li><li>Coordinar actividades administrativas como minutas, reuniones, capacitaciones, viajes y atención telefónica.&#xa0;</li></ul><p>Nota: Este anuncio no corresponde a una vacante abierta en este momento. Cuando surja una oportunidad, será notificado para que pueda competir. El registro tendrá una vigencia de un (1) año.</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.&#xa0;</li><li>Licencia de conducir vigente.&#xa0;</li><li>Ingles básico (Hablar, leer y escribir)&#xa0;&#xa0;</li><li>Saber nadar&#xa0;</li><li>Requiere trabajar turnos rotativos.&#xa0;<br>\n<br>\n&#xa0;</li></ul><p><em>Educación&#xa0;(No&#xa0;excluyente)</em>&#xa0;</p><ul><li>Bachiller completo de educación media.</li><li>Cursando el cuarto (4to) año de su primera licenciatura.&#xa0;</li></ul><p>&#xa0;</p><p><em>Experiencia de&#xa0;dieciocho&#xa0;(18) meses o más en</em></p><ul><li>Brindando asistencia administrativa&#xa0;(gestión de documentos, archivo, atención telefónica y apoyo en tareas generales de oficina).&#xa0;</li><li>Realizando registro de tiempo, control básico de operaciones.&#xa0;</li><li>Elaborando presentaciones y apoyando procesos básicos de compras, control de inventarios y preparación de insumos administrativos.&#xa0;</li><li>Coordinando actividades administrativas como elaboración de minutas, organización de capacitaciones, coordinación de viajes, reuniones y apoyo logístico general.&#xa0;</li><li>En el&#xa0;manejo de aplicaciones de oficina: Windows y MS Office (Word, Excel, PowerPoint).&#xa0;</li></ul><p>&#xa0;<br>\n<em>Competencias&#xa0;requeridas:&#xa0;</em>&#xa0;</p><ul><li>Organización y manejo de múltiples tareas administrativas.&#xa0;&#xa0;</li><li>Capacidad para resolver situaciones recurrentes y seguir procedimientos establecidos.</li><li>Comunicación efectiva y trabajo colaborativo&#xa0;</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.&#xa0;</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.&#xa0;</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.&#xa0;</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 10.11,
+    "max": 10.11,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "administrative",
+    "label": "Administrative"
+   },
+   "experienceLevel": {
+    "id": "not_applicable",
+    "label": "Not Applicable"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017434456",
+   "name": "OPORTUNIDAD DE ADIESTRAMIENTO - CONTROLADOR DE TRÁFICO MARÍTIMO ",
+   "uuid": "6e3a2b46-a814-4257-b3d4-d5cdd2d48eac",
+   "jobId": "04ed537b-8b21-4381-a993-b4608b5f4854",
+   "jobAdId": "dcbb110c-2e4d-4c4d-8a0f-bebe21097884",
+   "defaultJobAd": true,
+   "refNumber": "CONTROLADOR DE TRAFIC MARÍTIMO NM.00.10 OPCT 189326",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama",
+    "country": "pa",
+    "address": "EDIF. 326, COCOLÍBalboa",
+    "remote": false,
+    "hybrid": false,
+    "fullLocation": "Panama, , Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "360402.GRTE CTRL INTEG DE OPERACIONES.03010.784.1",
+     "valueLabel": "360402.GRTE CTRL INTEG DE OPERACIONES.03010.784.1"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.00.10",
+     "valueLabel": "NM.00.10"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "949ca64a-78cb-44d1-908d-d87061fbd725",
+     "valueLabel": "Operaciones Marítimas y de Tránsito"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
+     "valueLabel": "PACÍFICO"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "OPCT",
+     "valueLabel": "OPCT"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2229021",
+     "valueLabel": "2229021"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "189326"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "OP",
+     "valueLabel": "OP"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "LAU PEREZ, CESAR",
+     "valueLabel": "LAU PEREZ, CESAR"
+    }
+   ],
+   "releasedDate": "2026-12-14T19:14:23.328Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017434456-oportunidad-de-adiestramiento-controlador-de-trafico-maritimo-",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017434456-oportunidad-de-adiestramiento-controlador-de-trafico-maritimo-?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/6e3a2b46-a814-4257-b3d4-d5cdd2d48eac?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>Esta convocatoria<strong> </strong>corresponde a un programa de adiestramiento: el&#xa0;Canal de Panamá forma al participante, dentro de la operación real, para desempeñarse como Controlador de Tráfico Marítimo. Durante el programa, el participante recibirá formación teórica y práctica, trabajará bajo la supervisión de controladores experimentados y asumirá progresivamente las funciones del puesto, mediante la observación, práctica y aplicación de los procedimientos operativos establecidos.</p><p>Al concluir el programa, el titular será responsable de coordinar y monitorear los movimientos de buques que arriban, zarpan o realizan operaciones en las áreas portuarias del Canal de Panamá, procurando que estas se desarrollen de manera segura y eficiente. Este trabajo comprende el monitoreo de las comunicaciones radiales, el suministro de información sobre el tráfico marítimo y la ubicación de equipos flotantes, así como la coordinación de los recursos necesarios para las operaciones, incluyendo prácticos, remolcadores y cuadrillas de atraque.</p><p>También será responsable de asignar los prácticos requeridos para las operaciones, incluyendo buques en tránsito, prácticos de puerto, equipos flotantes y cualquier otra situación que requiera la participación de un práctico,&#xa0;en estricto cumplimiento de los reglamentos, procedimientos y disposiciones vigentes del Canal de Panamá.</p><p>El puesto requiere atención continua, capacidad para responder a situaciones operativas cambiantes, realizar informes y trabajar bajo condiciones de alta presión, en turnos rotativos.</p><p><em>Funciones principales:</em></p><p>Estas son las funciones que se enseñan durante el programa de adiestramiento y que el titular desempeñará al completarlo. Durante el adiestramiento, estas funciones se practican bajo supervisión.</p><ul><li>Coordinar y monitorear el movimiento de los buques que zarpan o se dirigen a los puertos.</li><li>Monitorear comunicaciones radiales.</li><li>Recibir y proveer información vía radio.</li><li>Proveer información de tráfico y ubicación de equipo flotante en el área.</li><li>Determinar y coordinar los recursos necesarios (prácticos, remolcadores, cuadrillas de atraque, etc.).</li><li>Asignar los prácticos requeridos para las operaciones, comunicarles sus horarios de trabajo y dar seguimiento continuo a sus asignaciones.</li><li>Determinar las necesidades de transporte terrestre para los prácticos, asesores de tránsito y demás personal operativo.</li></ul><p>Tipo de contratación: temporal.</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Inglés avanzado (hablar, leer y escribir).</li><li>Requiere trabajar turnos rotativos.</li><li>Requiere trabajar fines de semana y días feriados.</li></ul><p><em>Educación:</em></p><ul><li>Poseer un título universitario a nivel de licenciatura en cualquiera de las siguientes disciplinas: Administración de Negocios, Gestión Administrativa, Logística y Transporte Multimodal, Gestión de la Producción Industrial, Ciencias de la Computación, Administración o Gestión Marítima y Portuaria, Operaciones Marítimas y Portuarias, Ingeniería (Marítima Portuaria, Transporte y Logística, Industrial, Logística y Cadena de Suministro, Electromecánica, Mecánica Industrial, Sistemas de Información, Sistemas y Computación, Informática), Estadística, Matemáticas, Física, Transporte o Transporte Marítimo.</li></ul><p><em>Competencias requeridas:</em></p><ul><li>Capacidad de análisis y toma de decisiones.</li><li>Comunicación efectiva.</li><li>Trabajo bajo presión.</li><li>Planificación y organización.</li><li>Orientación al servicio y al trabajo en equipo.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>Tipo de contratación: temporal, por un período de 18 meses, correspondiente a la duración del programa de adiestramiento.</li><li>El programa contempla un adiestramiento progresivo, durante el cual los participantes aprenderán y practicarán las funciones del puesto bajo supervisión.</li><li>&#xa0;El programa se desarrollará en el sector Pacífico.</li><li>&#xa0;Debido a la naturaleza y complejidad de las operaciones, el trabajo conlleva un alto grado de estrés.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como:<ul><li>Títulos universitarios.</li><li>Licencia de conducir.</li><li>Idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li></ul></li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 10.88,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-22T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es",
+    "label": "Spanish",
+    "labelNative": "español"
+   }
+  },
+  {
+   "id": "3743990017450165",
+   "name": "INGENIERO INTERDISCIPLINARIO (SISTEMAS MECÁNICOS)",
+   "uuid": "ade2a42f-f570-4fa9-9185-6ca19d341c32",
+   "jobId": "45f8e304-bcbb-4090-ad43-cecbf5dc4ff2",
+   "jobAdId": "b78f76ad-1173-42d1-aa37-93eb8644dda2",
+   "defaultJobAd": true,
+   "refNumber": "INGEN INTERDISCIPLINARIO NM.03.11 INIE-SM 187291",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "530447.SUPV, INGEN INTERDISCIPLINARIO.08010.053.6",
+     "valueLabel": "530447.SUPV, INGEN INTERDISCIPLINARIO.08010.053.6"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.03.11",
+     "valueLabel": "NM.03.11"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
+     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
+     "valueLabel": "PACÍFICO"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "e25e2768-cacd-43b7-8318-80a7ff6c1f86",
+     "valueLabel": "INIE-SM"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2715929",
+     "valueLabel": "2715929"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "187291"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "8b1faff7-7492-4e4f-b85a-d5e9acef697c",
+     "valueLabel": "AYALA GNAEGI, ARMANDO DARIEN"
+    }
+   ],
+   "releasedDate": "2026-12-15T13:53:56.128Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017450165-ingeniero-interdisciplinario-sistemas-mecanicos-",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017450165-ingeniero-interdisciplinario-sistemas-mecanicos-?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/ade2a42f-f570-4fa9-9185-6ca19d341c32?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El titular es responsable de desarrollar diseños y especificaciones de sistemas mecánicos para edificios de oficinas, talleres, esclusas, vertederos, plantas industriales y equipo flotante del Canal de Panamá. Sus diseños abarcan plantas de energía (búnker, diésel, gas, hidroeléctricas y turbinas de gas), plantas de tratamiento de agua potable, residual y oleosa, sistemas de bombeo y distribución de agua, almacenamiento y despacho de combustibles, aire acondicionado, ventilación, plomería, aire comprimido y protección contra incendios, con criterios de alta eficiencia y sostenibilidad. Trabaja de forma independiente, verifica el trabajo de otros ingenieros y técnicos, y con frecuencia coordina proyectos en los que participan distintas secciones de la División de Ingeniería.</p><p><em>Funciones principales:</em></p><ul><li>Diseñar sistemas mecánicos y preparar los cálculos, especificaciones técnicas, estimados de costos y análisis técnico-económicos de alternativas para proyectos de ingeniería e inversión.</li><li>Preparar dibujos y bosquejos de sistemas mecánicos en edificios, incluidos ductos y tuberías, y realizar cálculos hidráulicos de bombeo y de carga de aire acondicionado con herramientas especializadas.</li><li>Verificar el trabajo de ingenieros y técnicos de la sección, y orientar sobre políticas, reglamentos y criterios de ingeniería aplicables.</li><li>Brindar soporte técnico en las juntas de evaluación de licitaciones de compra de equipo y de contratos de construcción, incluidas aclaraciones a proponentes, reuniones de preconstrucción y la revisión y aprobación de materiales y equipos propuestos por los contratistas.</li><li>Visitar las áreas operativas del Canal (esclusas, vertederos, plantas hidroeléctricas, termoeléctricas y potabilizadoras, talleres y plantas industriales) e investigar en campo proyectos propuestos, para identificar oportunidades de optimizar, modernizar y digitalizar procesos.</li><li>Preparar reportes técnicos y evaluar informes de consultores y sistemas mecánicos desde el punto de vista de la conservación de energía.</li><li>Coordinar proyectos de diseño con varias secciones y reunirse con fabricantes y proveedores para conocer los avances tecnológicos en materiales y equipos.</li></ul><p><em>Tipo de contratación: temporal.</em></p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<p>Para este puesto se requiere, sin excepción:</p><ul><li>Nacionalidad panameña.</li><li>Idoneidad profesional. Certificado de idoneidad expedido por la Junta Técnica de Ingeniería y Arquitectura para ejercer como ingeniero mecánico, mecánico industrial o electromecánico.</li><li>Idioma inglés. Hablar, leer y escribir inglés. Nivel avanzado.</li><li>Licencia de conducir. Licencia de conducir vigente, necesaria para trasladarse a las asignaciones de campo.</li><li>Examen de natación. Aprobar un examen de natación, ya que las inspecciones pueden realizarse cerca del agua.</li></ul><p>Su verificación se realiza por separado durante el proceso de selección.</p><p><em>Educación</em></p><ul><li>Requisito básico: licenciatura en Ingeniería Mecánica, Ingeniería Mecánica Industrial o Ingeniería Electromecánica, con la idoneidad correspondiente.</li></ul><p>Para este nivel, los estudios de postgrado no reemplazan la experiencia requerida.</p><p><em>Experiencia</em></p><p>Qué necesitas</p><p>Tres (3) años de experiencia profesional como ingeniero, adquirida después de obtener tu licenciatura.</p><p>Cómo puedes completarla</p><ul><li>Cuenta la experiencia profesional en el ejercicio de la ingeniería mecánica, mecánica industrial o electromecánica.</li><li>Es especialmente relevante la experiencia en diseño de sistemas de bombeo, tuberías, aire acondicionado, ventilación y protección contra incendios, así como en especificaciones, estimados de costos y revisión técnica de contratos.</li><li>La experiencia de mayor nivel cubre la de menor nivel.</li></ul><ul></ul><p>&#xa0;</p>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<p><em>Conocimientos y habilidades</em></p><ul><li>Conceptos, principios y aplicaciones de la ingeniería mecánica, en especial sistemas de bombeo, tuberías, aire acondicionado y ventilación.</li><li>Conocimiento de campos de ingeniería relacionados, como la eléctrica, la estructural y la civil.</li><li>Dibujo y diseño asistido por computadora con AutoCAD, Revit y Autodesk Building Mechanical.</li><li>Cálculos hidráulicos con herramientas como Pipe-Flo, OpenFlows o FlowMaster, y cálculos de carga térmica con TRACE, Carrier HAP u otras similares.</li><li>Metodología BIM a nivel básico, con herramientas como ProjectWise.</li><li>Códigos y estándares técnicos de la industria, como ASTM, ANSI, ASHRAE y NFPA.</li><li>Manejo de Microsoft Office (Outlook, Excel, Word y PowerPoint) para presentar y administrar programas de proyectos.</li><li>Actualización constante en nuevas tecnologías y enfoques de diseño mecánico, y capacidad para incorporarlos al trabajo.</li></ul><p><em>Competencias</em></p><ul><li>Comunicación efectiva</li><li>Trabajo colaborativo</li><li>Adaptabilidad</li><li>Iniciativa y proactividad</li><li>Liderazgo y coordinación de proyectos</li></ul><p><em>Otras condiciones</em></p><ul><li>El trabajo es principalmente de oficina con aire acondicionado, con largos periodos frente a la computadora.</li><li>Con frecuencia se trabaja bajo presión por cambios de prioridades, en especial durante las inspecciones de campo.</li><li>Realiza inspecciones en esclusas, vertederos, plantas hidroeléctricas, termoeléctricas y potabilizadoras e instalaciones marinas e industriales, dentro o fuera del país, con exposición a ruido elevado en cuartos mecánicos, altas temperaturas cerca de líneas de vapor, polvo y clima adverso.</li><li>Puede requerir el ingreso a espacios confinados.</li><li>Durante las inspecciones debe cumplir los reglamentos de seguridad y usar equipo de protección personal, como orejeras, lentes de seguridad, casco y botas.</li></ul><p><em>Documentación</em></p><ul><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</li><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><p>Como parte del proceso de selección, se enviarán pruebas en línea. Los candidatos recibirán oportunamente las instrucciones correspondientes para realizarlas.</p><p>&#xa0;</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 24.63,
+    "max": 24.63,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-23T05:00:00.000Z",
    "industry": {
     "id": "maritime",
     "label": "Maritime"
