@@ -1,6 +1,6 @@
 {
- "descargado": "2026-12-15T10:50:18-05:00",
- "totalFound": 12,
+ "descargado": "2026-12-16T02:39:59-05:00",
+ "totalFound": 13,
  "postings": [
   {
    "id": "3743990017352125",
@@ -1729,6 +1729,158 @@
     "code": "es-MX",
     "label": "Spanish (LATAM)",
     "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017463825",
+   "name": "AYUDANTE DE ALBAÑILERÍA",
+   "uuid": "fb4cfab7-e534-4091-aa18-ab34aef350de",
+   "jobId": "efec0058-753c-402b-ae50-78888d361820",
+   "jobAdId": "af302849-b9b0-4655-9aed-8bdd47528baa",
+   "defaultJobAd": true,
+   "refNumber": "AYUD DE ALBAÑILERÍA MG.00.05 INOM-M 185075",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama",
+    "country": "pa",
+    "address": "EDIF. 550, COROZALBalboa",
+    "remote": false,
+    "hybrid": false,
+    "fullLocation": "Panama, , Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "580235.SUPV, INGENIERO CIVIL.08100.004.4",
+     "valueLabel": "580235.SUPV, INGENIERO CIVIL.08100.004.4"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "MG.00.05",
+     "valueLabel": "MG.00.05"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "49244aca-274a-41b0-a5d4-6f2361f2ffa4",
+     "valueLabel": "Permanente"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "aab838ce-b431-47e5-86da-4e788e2b915c",
+     "valueLabel": "Servicios generales y apoyo"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
+     "valueLabel": "PACÍFICO"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "85d85fdd-52a8-4327-adbf-a189d03ab99f",
+     "valueLabel": "INOM-M"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2261626",
+     "valueLabel": "2261626"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "185075"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "42339a1d-549b-465e-a34e-7d81dfcebc3a",
+     "valueLabel": "MANNING DOWNS, ROGELIO ANDRES"
+    }
+   ],
+   "releasedDate": "2026-12-15T19:45:53.738Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017463825-ayudante-de-albanileria",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017463825-ayudante-de-albanileria?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/fb4cfab7-e534-4091-aa18-ab34aef350de?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El puesto de Ayudante en Albañilería brinda apoyo en la construcción, reparación y mantenimiento de superficies y estructuras de concreto y cemento, mediante la ejecución de labores básicas del oficio. Participa en la preparación y mezcla de concreto, manipulación y transporte de materiales, corte y colocación de varillas y acero de refuerzo, así como en el manejo de herramientas y equipos utilizados en los trabajos de albañilería. Además, asiste a los trabajadores especializados en la realización de tareas de mayor complejidad, siguiendo instrucciones y procedimientos establecidos.</p><p>Funciones principales:&#xa0;</p><ul><li>Apoyar en la construcción y reparación de superficies y estructuras de concreto y cemento.</li><li>Preparar mezclas de concreto, manipular materiales y operar mezcladoras portátiles y bombas de concreto.</li><li>Cortar, dar forma, colocar y amarrar varillas, mallas y acero de refuerzo, siguiendo instrucciones.</li><li>Realizar labores de colocación, compactación y curado del concreto, así como utilizar herramientas para cortar o remover materiales.</li><li>Transportar materiales, equipos y suministros, y mantener limpias las áreas de trabajo y las máquinas utilizadas.</li></ul><p>Tipo de contratación:&#xa0;permanente.</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Saber nadar.</li></ul><p><em>Educación (No excluyente):</em></p><ul><li>Bachiller en Construcción; o</li><li>Capacitación Laboral en Albañilería.</li></ul><p><em>Experiencia de seis (6) meses o más en:</em></p><ul><li>Apoyo en trabajos de construcción y reparación de superficies y estructuras de concreto y cemento.</li><li>Preparación y mezcla de concreto, incluyendo el manejo de mezcladoras portátiles y bombas de concreto.</li><li>Corte, preparación, colocación y amarre de varillas, mallas y acero de refuerzo, siguiendo instrucciones.</li><li>Colocación, compactación y curado del concreto, así como corte y remoción de materiales mediante herramientas y equipos de albañilería.</li><li>Manipulación y transporte de materiales, equipos y suministros utilizados en trabajos de albañilería.</li></ul><p><em>Conocimientos en:</em></p><ul><li>Operaciones básicas y procedimientos comunes del oficio de albañilería.</li><li>Técnicas de preparación, colocación, compactación y curado del concreto.</li><li>&#xa0;Manejo de herramientas del oficio, como rompedores de pavimento, sierras, taladros y esmeriles.</li><li>Operación básica de mezcladoras portátiles y bombas de concreto.</li><li>Técnicas de corte, colocación y amarre de varillas, mallas y acero de refuerzo.</li></ul><p><em>Competencias:</em></p><ul><li>Trabajo en equipo.</li><li>Atención a la seguridad.</li><li>Responsabilidad.</li><li>Seguimiento de procedimientos e instrucciones.</li><li>&#xa0;Manejo y cuidado de herramientas y equipos.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>Puede requerir trabajar turnos rotativos.&#xa0;</li><li>Podrá ser asignado a laborar en el Pacífico o en el Atlántico.</li><li>Podrá ser asignado a trabajar jornadas especiales, fines de semana o días feriados.</li><li>Capacidad para desempeñar funciones en ambientes interiores y exteriores, expuestos a condiciones climáticas variables, polvo y suciedad.</li><li>Disponibilidad para realizar trabajos en espacios confinados cuando sea necesario.</li><li>&#xa0;El puesto puede requerir labores cerca del agua, como en esclusas, muelles, diques y embarcaderos.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</li><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 8.78,
+    "max": 8.78,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-23T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es",
+    "label": "Spanish",
+    "labelNative": "español"
    }
   }
  ]
