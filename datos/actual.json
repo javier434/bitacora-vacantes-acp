@@ -1,6 +1,6 @@
 {
- "descargado": "2026-12-17T12:52:20-05:00",
- "totalFound": 13,
+ "descargado": "2026-12-17T18:29:49-05:00",
+ "totalFound": 17,
  "postings": [
   {
    "id": "3743990017396855",
@@ -1843,6 +1843,556 @@
    "compensation": {
     "min": 24.75,
     "max": 24.75,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-25T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017519456",
+   "name": "REGISTROS ABIERTOS - GUARDIA DE SEGURIDAD",
+   "uuid": "0cab09dd-20d7-4a96-958d-29f43ec6f784",
+   "jobId": "a6ab6321-3413-4398-a0d1-e08329e33a0a",
+   "jobAdId": "1ecc9ad9-1aac-43cf-804c-d869f731df7b",
+   "defaultJobAd": true,
+   "refNumber": "REF20K",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.00.05",
+     "valueLabel": "NM.00.05"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "null",
+     "valueLabel": "null"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "1ed9c8d0-2ffe-42c4-91d9-656ed43e5bef",
+     "valueLabel": "Registros Abiertos y Continuos"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "4abaad25-4f09-4ed1-b712-f27c13968cca",
+     "valueLabel": "CHC"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "CH",
+     "valueLabel": "CH"
+    }
+   ],
+   "releasedDate": "2026-12-17T19:55:11.565Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017519456-registros-abiertos-guardia-de-seguridad",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017519456-registros-abiertos-guardia-de-seguridad?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/0cab09dd-20d7-4a96-958d-29f43ec6f784?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El Guardia de Seguridad<strong> </strong>es responsable de brindar seguridad, protección y vigilancia en áreas patrimoniales, operativas o restringidas del Canal. Su función principal es prevenir, detectar, responder y actuar ante cualquier situación que represente riesgo para las instalaciones, personas, bienes, información o la operación.</p><p><strong>Funciones principales:</strong></p><ul><li>Realizar patrullajes y vigilancia en áreas asignadas.</li><li>Controlar accesos y prevenir incidentes de seguridad.</li><li>Atender y responder a situaciones de emergencia o eventos de riesgo.</li><li>Operar vehículos, sistemas electrónicos de monitoreo y equipos de comunicación.</li><li>Elaborar informes, custodiar evidencias y apoyar operaciones especiales.</li></ul><p><strong>Nota:&#xa0;Este anuncio no corresponde a una vacante abierta en este momento. Cuando surja una oportunidad, será notificado para que pueda competir. El registro tendrá una vigencia de un (1) año.</strong></p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Saber nadar.</li><li>Dominio del español e inglés (oral y escrito), con capacidad para comunicarse efectivamente en ambos idiomas y servir como intérprete cuando sea necesario.</li><li>Licencia de conducir vigente.</li><li>Disponibilidad para laborar turnos rotativos, fines de semana, &#xa0;días feriados y atención de emergencias.</li><li>Estatura mínima: Damas: 5´4\" (1.64 m) Varones: 5´6\" (1.68 m)</li><li>Peso acorde con la estatura.</li></ul><p><em>Educación:</em></p><ul><li>Título universitario completo en cualquier carrera.</li><li>Diploma de Escuela Secundaria con certificación DIASP o formación técnica en seguridad.</li><li>Créditos universitarios en carreras con materias de seguridad, vigilancia, protección o investigación.</li><li>Título técnico o licenciatura completa en áreas relacionadas con seguridad, vigilancia, protección o investigación.</li></ul><p><em>Experiencia</em>&#xa0;de seis (6) meses o más en:</p><ul><li>Labores de seguridad o protección.</li><li>Instituciones gubernamentales de seguridad pública.</li><li>Empresas de seguridad privada acreditadas por DIASP.</li><li>Operaciones de vigilancia, patrullaje y control de accesos.</li><li>Atención de incidentes y apoyo en emergencias.</li></ul><p><em>Conocimientos en:</em></p><ul><li>Uso de la fuerza y manejo seguro de armas de fuego e impacto.</li><li>Operación de sistemas electrónicos de seguridad (CCTV, IDS, alarmas).</li><li>Uso de radios y equipos de comunicación.</li><li>Redacción de informes claros, concisos y completos.</li></ul><p>Competencias requeridas:</p><ul><li>Comunicación efectiva bilingüe.</li><li>Atención al detalle y observación.</li><li>Trabajo en equipo y coordinación interinstitucional.</li><li>Manejo del estrés y toma de decisiones bajo presión.</li><li>Ética, responsabilidad y compromiso con la seguridad.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>Puede requerir participación en audiencias o procesos judiciales/administrativos.</li><li>El guardia puede trabajar solo o en conjunto con unidades de seguridad pública, y estar expuesto a situaciones de riesgo (hurtos, robos, agresiones, armas de fuego o personas bajo sustancias).</li><li>El Canal provee entrenamiento continuo en técnicas de seguridad, procedimientos, armas, primeros auxilios, rescate y sistemas de vigilancia.Disponibilidad para laborar en turnos rotativos, durante las 24 horas del día, incluyendo fines de semana y en condiciones climáticas adversas.</li><li>Disponibilidad para trabajar turnos rotativos, fines de semana, días feriados y jornadas especiales.</li><li>Posibilidad de ser asignado a trabajar en el área del Pacífico o del Atlántico.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2027-01-02T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "other",
+    "label": "Other"
+   },
+   "experienceLevel": {
+    "id": "not_applicable",
+    "label": "Not Applicable"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es",
+    "label": "Spanish",
+    "labelNative": "español"
+   }
+  },
+  {
+   "id": "3743990017519526",
+   "name": "REGISTROS ABIERTOS - TRABAJADOR EN ELECTRICIDAD (ALTO VOLTAJE)",
+   "uuid": "47ee7843-8337-44b0-b4ef-e5168468ab2c",
+   "jobId": "69d14d81-dd34-443e-a0f3-e0a2db64b941",
+   "jobAdId": "c01fb416-8667-4c14-830c-0c44d755e041",
+   "defaultJobAd": true,
+   "refNumber": "REF61P",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "MG.00.08",
+     "valueLabel": "MG.00.08"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "null",
+     "valueLabel": "null"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
+     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "4abaad25-4f09-4ed1-b712-f27c13968cca",
+     "valueLabel": "CHC"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "CH",
+     "valueLabel": "CH"
+    }
+   ],
+   "releasedDate": "2026-12-17T19:56:51.621Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017519526-registros-abiertos-trabajador-en-electricidad-alto-voltaje-",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017519526-registros-abiertos-trabajador-en-electricidad-alto-voltaje-?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/47ee7843-8337-44b0-b4ef-e5168468ab2c?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El trabajador en electricidad (Alto Voltaje) realiza trabajos de instalación, inspección, reparación y mantenimiento en sistemas de transmisión y distribución eléctrica de alto voltaje, líneas aéreas y subterráneas, subestaciones, transformadores y equipos asociados, contribuyendo a la confiabilidad y continuidad de los sistemas eléctricos del Canal de Panamá.&#xa0;</p><p>Funciones principales:</p><p>• Instalar, conectar, inspeccionar y reparar líneas aéreas y subterráneas de transmisión y distribución eléctrica.<br>\n• Realizar mantenimiento a transformadores, interruptores, disyuntores, recerradores, aisladores y otros equipos de alto voltaje.<br>\n• Ejecutar inspecciones, patrullajes y levantamientos para verificar condiciones operativas de equipos e infraestructura eléctrica.<br>\n• Participar en la instalación, mantenimiento y reparación de subestaciones eléctricas y sistemas de comunicación asociados.<br>\n• Operar vehículos, equipos especializados, andamios y embarcaciones requeridas para el desempeño de las labores asignadas.&#xa0;</p><p><strong>Nota: Este anuncio no corresponde a una vacante abierta en este momento. Cuando surja una oportunidad, será notificado para que pueda competir. El registro tendrá una vigencia de un (1) año.</strong></p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>&#xa0;Licencia de conducir vigente.</li><li>Saber nadar.</li></ul><p>&#xa0;</p><p><em>Educación</em>:&#xa0;</p><ul><li>Bachiller en electricidad;&#xa0;o</li><li>Capacitación laboral en Electricidad(960 horas o más); o</li><li>Técnico superior en Electricidad Alto Voltaje.&#xa0;</li></ul><p><em>Experiencia de (2) dos años o más en:</em></p><p>• Instalación, mantenimiento y reparación de líneas aéreas y subterráneas de transmisión y distribución eléctrica.&#xa0;</p><p>•Trabajo en líneas y equipos eléctricos de alto voltaje, incluyendo sistemas de transmisión de 44 kV y 115 kV.</p><p>• Mantenimiento preventivo y correctivo de transformadores, interruptores, recerradores, disyuntores, aisladores y otros equipos eléctricos de alto voltaje.&#xa0;</p><p>• Inspección, diagnóstico y corrección de fallas en sistemas eléctricos de transmisión y distribución.&#xa0;</p><p>• Uso de herramientas manuales, herramientas eléctricas y equipos de medición y prueba eléctrica para la ejecución de trabajos de mantenimiento e instalación.</p><p>• Trabajos en postes, torres, subestaciones eléctricas y sistemas de distribución de energía, aplicando procedimientos y normas de seguridad eléctrica.</p><p>• Instalación, reparación y tendido de conductores, cables eléctricos y ductos asociados a sistemas de energía y comunicación.</p><p>• Operación de camiones, plataformas aéreas, andamios, montacargas y otros equipos utilizados en labores de mantenimiento eléctrico.&#xa0;</p><p>• Ejecución de patrullajes, inspecciones de campo e identificación de condiciones inseguras o anomalías en infraestructura eléctrica.&#xa0;</p><p><em>Conocimientos</em></p><p>• Principios de electricidad, elementos y sistemas de operación eléctrica.<br>\n• Riesgos eléctricos y normas de seguridad aplicables a trabajos de alto voltaje.<br>\n• Uso de herramientas manuales, eléctricas y equipos de prueba.<br>\n• Ley de Ohm, factor de potencia, transformadores, capacitores y circuitos eléctricos.<br>\n• Operación segura de montacargas, escaleras, andamios, plataformas aéreas y camión canasta.&#xa0;</p><p><em>Competencias requeridas</em></p><p>• Trabajo en equipo.<br>\n• Orientación a la seguridad.<br>\n• Responsabilidad.<br>\n• Atención al detalle.<br>\n• Capacidad para resolver problemas técnicos.</p><p>&#xa0;</p>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li><p>Disponibilidad para laborar después del horario regular, fines de semana y días feriados cuando sea requerido para atender trabajos de emergencia en equipos y sistemas críticos.<br>\n• Trabajo frecuente en alturas, torres, postes, instalaciones subterráneas y ambientes con exposición a condiciones climáticas diversas.</p></li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li><em>Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</em></li><li><em>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</em></li><li><em>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</em></li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2027-01-02T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "other",
+    "label": "Other"
+   },
+   "experienceLevel": {
+    "id": "not_applicable",
+    "label": "Not Applicable"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "language": {
+    "code": "es",
+    "label": "Spanish",
+    "labelNative": "español"
+   }
+  },
+  {
+   "id": "3743990017519576",
+   "name": "OPERADOR DE LOCOMOTORAS DE ESCLUSAS EN ADIESTRAMIENTO",
+   "uuid": "84c24e4a-bd82-429d-ba08-46c3eca03f62",
+   "jobId": "4b511340-2311-4209-a0d3-af3c0c6bc653",
+   "jobAdId": "6fe47295-299c-4102-a626-d30db36a2175",
+   "defaultJobAd": true,
+   "refNumber": "OPER LOCOMOTORAS DE ESCL EN AD AP.01.09 OPEP-MO 185925",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama",
+    "country": "pa",
+    "address": "EDIF. 1, MIRAFLORESBalboa",
+    "remote": false,
+    "hybrid": false,
+    "fullLocation": "Panama, , Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "430119.CPTZ GRAL, OPERAC DE ESCLUSAS.54260.039.4",
+     "valueLabel": "430119.CPTZ GRAL, OPERAC DE ESCLUSAS.54260.039.4"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "AP.01.09",
+     "valueLabel": "AP.01.09"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "949ca64a-78cb-44d1-908d-d87061fbd725",
+     "valueLabel": "Operaciones Marítimas y de Tránsito"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
+     "valueLabel": "PACÍFICO"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "cd15fa29-b007-46f4-916d-db653ffc3763",
+     "valueLabel": "OPEP-MO"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2256169",
+     "valueLabel": "2256169"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "185925"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "OP",
+     "valueLabel": "OP"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "fce10685-3203-4c9c-bbaf-105cdd4a9bb1",
+     "valueLabel": "CORREA DOMINGUEZ, ENRIQUE ANTONIO"
+    }
+   ],
+   "releasedDate": "2026-12-17T19:57:27.614Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017519576-operador-de-locomotoras-de-esclusas-en-adiestramiento",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017519576-operador-de-locomotoras-de-esclusas-en-adiestramiento?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/84c24e4a-bd82-429d-ba08-46c3eca03f62?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El titular es responsable de completar un programa de adiestramiento teórico y práctico para aprender a operar las locomotoras eléctricas de remolque que guían a los buques a través de las cámaras de las esclusas del Canal de Panamá. Durante el programa se familiariza con los trabajos específicos de la unidad, trabaja bajo supervisión cercana y realiza asignaciones de complejidad y responsabilidad limitadas, mientras desarrolla las destrezas necesarias para desempeñarse como operador. Forma parte de una cuadrilla de esclusaje en una operación continua, donde la seguridad, la precisión y la coordinación con el resto del equipo son esenciales.</p><p>&#xa0;</p><p><strong>Funciones principales:</strong></p><ul><li>Aprender a operar la locomotora de remolque, una máquina eléctrica que se desplaza sobre rieles a cada lado de la cámara, controlando su velocidad y frenado en coordinación con las demás locomotoras.</li><li>Aplicar la tensión adecuada a los cables de acero que sujetan al buque, coordinando la velocidad de la locomotora con la del barco según las instrucciones del práctico y del maestre de esclusa.</li><li>Coordinar con el líder de los pasacables la colocación de los cables de la locomotora en el buque.</li><li>Verificar al inicio de cada turno que la locomotora esté en condiciones de operar y cumpla con los estándares de seguridad.</li><li>Realizar tareas de mantenimiento básico de la locomotora: engrase y revisión de cables, limpieza interior y exterior, revisión de niveles de aceite, detección de fugas y verificación de indicadores y del compresor.</li><li>Operar tornamesas e interruptores de cruce para cambiar la locomotora de vía, ubicarla donde se requiera y apoyar maniobras con compuertas flotantes, grúas flotantes y barcazas.</li><li>Reportar de inmediato al maestre de esclusa cualquier condición insegura o inusual y apoyar las labores de limpieza y mantenimiento de las instalaciones entre esclusajes.</li></ul><p>&#xa0;</p><p><strong>Tipo de contratación:</strong> Temporal.</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Dominio del idioma inglés para entender y&#xa0;seguir comandos e instrucciones de trabajo.</li><li>Dominio de la natación, ya que el trabajo se realiza junto a aguas profundas.</li><li>Licencia de conducir vigente, o bien obtenerla antes de finalizar el programa.</li><li>Turnos rotativos.</li><li>Aprobar las pruebas asociadas al programa.</li></ul><p>&#xa0;</p><p><em>Educación:&#xa0;</em></p><ul><li>Título de bachiller (segundo ciclo de escuela secundaria o duodécimo grado).</li></ul><p>&#xa0;</p><p><em>Experiencia de dieciocho (18) meses o más:&#xa0;</em></p><ul><li>A nivel técnico o superior en alguno de los siguientes oficios: electricista, mecánico, aparejador, operador de grúas, operador de equipo pesado o de ingeniería.</li></ul><p>&#xa0;</p><p><em>Conocimientos en:</em></p><ul><li>Aptitud mecánica y eléctrica, con interés en operar y cuidar maquinaria pesada.</li><li>Disposición para aprender y seguir con rigor procedimientos, reglamentos de seguridad e instructivos de trabajo.</li><li>Atención sostenida y capacidad de reaccionar con rapidez y exactitud ante cambios en la operación o fallas del equipo.</li><li>Aplicación de procedimientos e instructivos de trabajo.</li><li>Adaptabilidad ante cambios en los procesos operativos y tecnológicos.</li></ul><p>&#xa0;</p><p><em>Competencias:</em></p><ul><li>Orientación a la seguridad</li><li>Apego a procedimientos</li><li>Juicio y reacción bajo presión</li><li>Trabajo en equipo y coordinación</li><li>Orientación al servicio y mejora continua.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>El puesto forma parte de un programa de capacitación y adiestramiento con formación teórica y práctica.</li><li>Oportunidad de adiestramiento con oportunidad de crecimiento y desarrollo profesional conforme al programa.</li><li>El programa se llevará a&#xa0;cabo en el sector Pacífico o en el sector Atlántico.</li><li>Puede requerir trabajar turnos rotativos, jornadas especiales, fines de semana y días feriados.</li><li>Trabajo a la intemperie, de día y de noche, en toda clase de condiciones del tiempo, en el borde de los muros de las esclusas, cerca de aguas profundas y de maquinaria en movimiento, con exposición a polvo, grasa, aceite y humo de los barcos.</li><li>Permanece la mayor parte del turno sentado en la cabina de la locomotora, con cambios de temperatura; en ocasiones debe agacharse o trabajar en posiciones incómodas.</li><li>Operación en la que las condiciones cambian al instante y los errores pueden causar demoras, lesiones o daños, por lo que exige precisión y manejo de la tensión.</li></ul><p>&#xa0;</p><p><em>Documentación</em></p><ul><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos de bachiller,&#xa0;universitarios y licencia de conducir.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</li><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 7.7,
+    "max": 7.7,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2027-01-02T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017520445",
+   "name": "INSPECTOR DE OBRA ",
+   "uuid": "673e8420-73e2-4fe1-9641-3b85af7ced6b",
+   "jobId": "130618b5-c91c-428d-bd02-723c7365e2f2",
+   "jobAdId": "503bc084-0b5f-4f87-94df-dddcfbb4497a",
+   "defaultJobAd": true,
+   "refNumber": "INSPECTOR DE OBRA NM.00.09 IN-RC 189836",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "ca3d7ff2-3aa6-44b0-8d75-1fe88729a72b",
+     "valueLabel": "990742.INGENIERO CIVIL.08100.005.9"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.00.09",
+     "valueLabel": "NM.00.09"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
+     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
+     "valueLabel": "PACÍFICO"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "0fd5246c-652c-4684-9a50-fef8e6cfa3fd",
+     "valueLabel": "IN-RC"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2333163",
+     "valueLabel": "2333163"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "189836"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "a7c5f516-a981-4572-a8aa-b967681ae662",
+     "valueLabel": "MIRONES NAVARRO, VIRGILIO DANIEL"
+    }
+   ],
+   "releasedDate": "2026-12-17T20:32:38.836Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017520445-inspector-de-obra-",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017520445-inspector-de-obra-?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/673e8420-73e2-4fe1-9641-3b85af7ced6b?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El Inspector de Obra es responsable de inspeccionar contratos de obra para asegurar la calidad, el cumplimiento de las especificaciones técnicas, los aspectos ambientales y de seguridad e higiene ocupacional, así como certificar cantidades y avances de los trabajos ejecutados, protegiendo los intereses de la Autoridad del Canal de Panamá durante todas las fases de la construcción.&#xa0;</p><p><em>Funciones principales:</em></p><ul><li>Inspeccionar y controlar todas las fases de la construcción para asegurar el cumplimiento de las obligaciones contractuales y la calidad del trabajo ejecutado.</li><li>Certificar cantidades y evaluar el porcentaje de avance de los trabajos para los pagos mensuales del contratista.</li><li>Verificar el cumplimiento de los requisitos ambientales y de seguridad e higiene ocupacional en el sitio de la obra.</li><li>Revisar e interpretar planos y especificaciones técnicas, identificando inconsistencias, omisiones o necesidades de modificación.</li><li>Mantener registros, informes de inspección y dar seguimiento a no conformidades, cambios contractuales y procesos de aceptación de obras.</li></ul><p>Tipo de contratación: Temporal.</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Licencia de conducir vigente.</li><li>Saber nadar.</li><li>Leer inglés para la lectura y comprensión de información técnica.</li></ul><p>&#xa0;</p><p><em>Educación:</em></p><ul><li>Título universitario completo en Ingeniería, Arquitectura u otras carreras relacionadas a la construcción</li><li>Idoneidad vigente emitida por la JTIA.&#xa0;</li></ul><p>&#xa0;</p><p>Experiencia de dos (2) años o más en:</p><ul><li>Inspección y control de obras de construcción, dando seguimiento continuo a todas las fases del proyecto en sitio, verificando que los trabajos se ejecuten conforme a los planos, especificaciones técnicas, cronograma aprobado y obligaciones contractuales establecidas.</li><li>Supervisión de contratos y certificación de avances y cantidades de obra, incluyendo la evaluación y documentación del progreso físico de los trabajos para los informes mensuales, la validación de cantidades ejecutadas y la certificación de los montos correspondientes para los procesos de pago.&#xa0;</li><li>Interpretación de planos y especificaciones técnicas de ingeniería y arquitectura, identificando inconsistencias, omisiones o diferencias de criterio, y realizando las coordinaciones necesarias para asegurar su correcta aplicación en campo.&#xa0;</li><li>Aplicación de normas de calidad, ambiente y seguridad e higiene ocupacional en proyectos de construcción, observando los procedimientos y actividades en sitio para verificar el cumplimiento de los requisitos contractuales, prevenir riesgos, no conformidades y posibles impactos a la obra o a la operación.</li><li>Coordinación técnica con contratistas y equipos multidisciplinarios, manteniendo comunicación constante con personal del contratista, subcontratistas y unidades internas, dando seguimiento a situaciones técnicas, administrativas o contractuales que puedan afectar el desarrollo del proyecto</li></ul><p><em>Conocimientos:</em></p><ul><li>Conocimiento amplio del sector de la construcción, incluyendo técnicas, costos, materiales y equipos.</li><li>Lectura e interpretación de planos de arquitectura e ingeniería y especificaciones técnicas.</li><li>Normas y reglamentos de seguridad y salud ocupacional aplicables a la industria de la construcción.</li><li>Uso de herramientas informáticas y aplicaciones como Microsoft Office, SharePoint y plataformas tecnológicas.</li></ul><p><em>Competencias requeridas:</em></p><ul><li>Capacidad de análisis y criterio técnico.</li><li>Atención al detalle y enfoque en la calidad.</li><li>Comunicación efectiva y manejo de relaciones interpersonales.</li><li>Trabajo independiente y toma de decisiones.</li><li>Planificación y seguimiento de actividades.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>Disponibilidad para trabajar fines de semana, horarios nocturnos y días feriados.</li><li>Disponibilidad para trasladarse a diferentes puntos de la República de Panamá.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 20.68,
+    "max": 20.68,
     "currency": "PAB",
     "period": "HOURLY"
    },
