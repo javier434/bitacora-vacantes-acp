@@ -1,315 +1,7 @@
 {
- "descargado": "2026-12-17T23:59:56-05:00",
- "totalFound": 17,
+ "descargado": "2026-12-18T09:52:09-05:00",
+ "totalFound": 16,
  "postings": [
-  {
-   "id": "3743990017396855",
-   "name": "AUDITOR DE PROYECTOS ",
-   "uuid": "12bdd2b0-3e09-4364-b8c5-eaf99f466081",
-   "jobId": "79661a18-754d-4a23-86ea-2b3a2fe16703",
-   "jobAdId": "5a544bb1-7d55-4b8e-9f1e-70c77624ca37",
-   "defaultJobAd": true,
-   "refNumber": "AUDITOR DE PROYECTOS NM.00.09 FGPP 189024",
-   "company": {
-    "name": "Autoridad del Canal de Panamá",
-    "identifier": "AutoridadDelCanalDePanama1"
-   },
-   "location": {
-    "city": "Panama City",
-    "region": "Panamá Province",
-    "country": "pa",
-    "remote": false,
-    "hybrid": false,
-    "latitude": "8.9823792",
-    "longitude": "-79.51986959999999",
-    "fullLocation": "Panama City, Panamá Province, Panama"
-   },
-   "customField": [
-    {
-     "fieldId": "69613cf3df7ab15dc6353885",
-     "fieldLabel": "Cargo del supervisor",
-     "valueId": "e6154483-926e-4819-b3f9-0eecb941fb8f",
-     "valueLabel": "070008.GRTE DE AUDITORÍAS DE PROY.05110.017.6"
-    },
-    {
-     "fieldId": "696140a6ac313c4a8eb1c7ab",
-     "fieldLabel": "Grado",
-     "valueId": "NM.00.09",
-     "valueLabel": "NM.00.09"
-    },
-    {
-     "fieldId": "COUNTRY",
-     "fieldLabel": "Country/Region",
-     "valueId": "pa",
-     "valueLabel": "Panama"
-    },
-    {
-     "fieldId": "6961433107d1a3c0c8411e50",
-     "fieldLabel": "Tipo de Contratación del puesto",
-     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
-     "valueLabel": "Temporal"
-    },
-    {
-     "fieldId": "69613ba2ac313c4a8eb1c7a9",
-     "fieldLabel": "Categoría de trabajo",
-     "valueId": "f0abe381-bd2b-4932-b8a4-35a4a8a26601",
-     "valueLabel": "Administración y gestión de proyectos"
-    },
-    {
-     "fieldId": "6961436a07d1a3c0c8411e51",
-     "fieldLabel": "Área Geográfica",
-     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
-     "valueLabel": "PACÍFICO"
-    },
-    {
-     "fieldId": "696138dddf7ab15dc6353883",
-     "fieldLabel": "Siglas de oficina",
-     "valueId": "3c65cb77-0308-4af2-a6a0-ecd686f249d8",
-     "valueLabel": "FGPP"
-    },
-    {
-     "fieldId": "69456ee8350d3426ea4feebb",
-     "fieldLabel": "Brands",
-     "valueId": "default",
-     "valueLabel": "Autoridad del Canal de Panamá"
-    },
-    {
-     "fieldId": "69613f65ac313c4a8eb1c7aa",
-     "fieldLabel": "IP del Supervisor",
-     "valueId": "2754649",
-     "valueLabel": "2754649"
-    },
-    {
-     "fieldId": "696142ec07d1a3c0c8411e4f",
-     "fieldLabel": "Número de Ticket de IVANTI",
-     "valueLabel": "189024"
-    },
-    {
-     "fieldId": "69613a6cdf7ab15dc6353884",
-     "fieldLabel": "Vicepresidencia",
-     "valueId": "FG",
-     "valueLabel": "FG"
-    },
-    {
-     "fieldId": "69613daf07d1a3c0c8411e4d",
-     "fieldLabel": "Nombre del supervisor",
-     "valueId": "29907f75-a2a0-4368-946c-4bb7ee613062",
-     "valueLabel": "CASTRO GALVEZ, MABEL YARITZA"
-    }
-   ],
-   "releasedDate": "2026-12-11T15:55:39.021Z",
-   "creator": {
-    "name": "",
-    "avatarUrl": ""
-   },
-   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017396855-auditor-de-proyectos-",
-   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017396855-auditor-de-proyectos-?oga=true",
-   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/12bdd2b0-3e09-4364-b8c5-eaf99f466081?dcr_ci=AutoridadDelCanalDePanama1",
-   "jobAd": {
-    "sections": {
-     "companyDescription": {
-      "title": "Descripción de la empresa",
-      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
-     },
-     "jobDescription": {
-      "title": "Descripción del empleo",
-      "text": "<p>&#xa0;</p><p>El auditor de proyectos es el responsable de apoyar la ejecución de auditorías de proyectos e iniciativas de nuevos negocios del Canal de Panamá, mediante la revisión y evaluación de procesos técnicos, administrativos y contractuales, con el propósito de verificar el cumplimiento de las normativas aplicables, identificar riesgos y contribuir al uso eficiente de los recursos.</p><p>Funciones principales:</p><p>• Participar en la planificación y ejecución de auditorías de proyectos, aplicando técnicas de análisis de datos, evaluación de riesgos y revisión documental.</p><p>• Revisar y evaluar diseños, planos, especificaciones técnicas, presupuestos, estimaciones de costos y cronogramas de ejecución de proyectos.</p><p>• Realizar inspecciones de campo para verificar el cumplimiento de los requisitos contractuales, estándares de calidad y normativas de seguridad.</p><p>• Analizar los procesos de gestión de proyectos, identificando riesgos, deficiencias de control y oportunidades de mejora.</p><p>• Colaborar en la documentación de hallazgos, elaboración de informes de auditoría y seguimiento de recomendaciones.</p><p>Tipo de contratación: Temporal.</p>"
-     },
-     "qualifications": {
-      "title": "Requisitos",
-      "text": "<p>&#xa0;</p><p>• Nacionalidad panameña.</p><p>• Licencia de conducir vigente.</p><p>• Dominio avanzado del idioma inglés (hablar, leer y escribir).</p><p>• Es deseable que posea una certificación asociada con la gestión de proyectos, como la de Profesional en Dirección de Proyectos (PMP) u otra equivalente.</p><p><em>Educación</em></p><p>Licenciatura completa en Ingeniería Civil, Ingeniería Industrial, Ingeniería Electromecánica o Ingeniería Ambiental.</p><p>Maestría completa en áreas afines a las disciplinas de ingeniería mencionadas.</p><p>&#xa0;</p><p><em>Experiencia de 2 años o más en:</em></p><p>&#xa0;</p><p>• Planificación, ejecución, supervisión, seguimiento o evaluación de proyectos de ingeniería, incluyendo la revisión de actividades técnicas y administrativas para verificar el cumplimiento de los objetivos establecidos.</p><p>• Análisis y evaluación de presupuestos, estimaciones de costos, cronogramas de trabajo, planos, diseños y especificaciones técnicas, para verificar su cumplimiento durante las diferentes etapas de ejecución de proyectos.</p><p>• Identificación, análisis y evaluación de riesgos asociados con la ejecución de proyectos, incluyendo la revisión de controles internos, procedimientos y medidas para mitigar posibles desviaciones.</p><p>• Inspección y evaluación de proyectos de ingeniería, verificando el cumplimiento de especificaciones técnicas, estándares de calidad, normativas de seguridad y requisitos contractuales.</p><p>• Revisión y análisis de documentación técnica, administrativa y contractual de proyectos, incluyendo la identificación de deficiencias, elaboración de informes técnicos y formulación de recomendaciones para mejorar los procesos.</p><p><em>Conocimientos</em></p><p>• Técnicas y metodologías de auditoría de proyectos, incluyendo planificación, recopilación de información, análisis de datos y documentación de hallazgos.</p><p>• Normas Globales de Auditoría Interna del Instituto de Auditores Internos (IIA) y Marco de Control Interno COSO.</p><p>• Gestión de riesgos de proyectos, evaluación de controles internos y análisis de procesos.</p><p>• Interpretación de planos, especificaciones técnicas, presupuestos, estimaciones de costos y cronogramas de proyectos.</p><p>• Normativas, estándares y procedimientos aplicables a proyectos de ingeniería, aseguramiento de calidad y seguridad ocupacional.</p><p>• Herramientas tecnológicas, hojas de cálculo avanzadas, programas de auditoría y aplicaciones para el análisis de datos.</p><p>• Principios y buenas prácticas de gestión de proyectos, incluyendo la guía PMBOK.</p><p><em>Competencias requeridas</em></p><p>• Pensamiento crítico y analítico.</p><p>• Comunicación efectiva y asertiva.</p><p>• Trabajo en equipo y colaboración.</p><p>• Resolución de problemas.</p><p>• Adaptabilidad y aprendizaje continuo.</p>"
-     },
-     "additionalInformation": {
-      "title": "Información adicional",
-      "text": "<p>&#xa0;</p><p>• El puesto requiere disponibilidad para realizar visitas e inspecciones en oficinas, instalaciones operativas, áreas industriales y sitios de ejecución de proyectos dentro y fuera de las instalaciones del Canal de Panamá.</p><p>• Algunas actividades pueden requerir desplazamientos a áreas remotas, espacios confinados, zonas acuáticas o trabajos en altura, cumpliendo con las normas de seguridad correspondientes.</p><p>• Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</p><p>• Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</p><p>• Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</p><p>• Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya: • Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer. • Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
-     }
-    }
-   },
-   "compensation": {
-    "min": 20.68,
-    "max": 20.68,
-    "currency": "PAB",
-    "period": "HOURLY"
-   },
-   "active": true,
-   "visibility": "PUBLIC",
-   "unpublishOn": "2026-12-18T05:00:00.000Z",
-   "industry": {
-    "id": "maritime",
-    "label": "Maritime"
-   },
-   "function": {
-    "id": "advertising",
-    "label": "Advertising"
-   },
-   "experienceLevel": {
-    "id": "director",
-    "label": "Director"
-   },
-   "typeOfEmployment": {
-    "id": "contract",
-    "label": "Contract"
-   },
-   "language": {
-    "code": "es",
-    "label": "Spanish",
-    "labelNative": "español"
-   }
-  },
-  {
-   "id": "3743990017402765",
-   "name": "ESPECIALISTA EN CONTROL DE DOCUMENTOS",
-   "uuid": "3fcc63db-0362-4996-9f1c-6b75b4ba0386",
-   "jobId": "82a664f5-e654-46df-9de4-cb8e9328e9b6",
-   "jobAdId": "92d82d6a-82fa-44ee-8ba1-9f8e51726f5b",
-   "defaultJobAd": true,
-   "refNumber": "ESP EN CONTROL DE DOCUMENTOS NM.00.09 PH-PF 187628",
-   "company": {
-    "name": "Autoridad del Canal de Panamá",
-    "identifier": "AutoridadDelCanalDePanama1"
-   },
-   "location": {
-    "city": "Panama City",
-    "region": "Panamá Province",
-    "country": "pa",
-    "remote": false,
-    "hybrid": false,
-    "latitude": "8.9823792",
-    "longitude": "-79.51986959999999",
-    "fullLocation": "Panama City, Panamá Province, Panama"
-   },
-   "customField": [
-    {
-     "fieldId": "69613cf3df7ab15dc6353885",
-     "fieldLabel": "Cargo del supervisor",
-     "valueId": "080011.SUP ES EN CON Y SEG DE PROY.03010.552.2",
-     "valueLabel": "080011.SUP ES EN CON Y SEG DE PROY.03010.552.2"
-    },
-    {
-     "fieldId": "696140a6ac313c4a8eb1c7ab",
-     "fieldLabel": "Grado",
-     "valueId": "NM.00.09",
-     "valueLabel": "NM.00.09"
-    },
-    {
-     "fieldId": "COUNTRY",
-     "fieldLabel": "Country/Region",
-     "valueId": "pa",
-     "valueLabel": "Panama"
-    },
-    {
-     "fieldId": "6961433107d1a3c0c8411e50",
-     "fieldLabel": "Tipo de Contratación del puesto",
-     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
-     "valueLabel": "Temporal"
-    },
-    {
-     "fieldId": "69613ba2ac313c4a8eb1c7a9",
-     "fieldLabel": "Categoría de trabajo",
-     "valueId": "5ea6283b-fa11-4a61-91b3-f5ae56fff344",
-     "valueLabel": "Ciencias ambientales e investigación"
-    },
-    {
-     "fieldId": "6961436a07d1a3c0c8411e51",
-     "fieldLabel": "Área Geográfica",
-     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
-     "valueLabel": "PACÍFICO"
-    },
-    {
-     "fieldId": "696138dddf7ab15dc6353883",
-     "fieldLabel": "Siglas de oficina",
-     "valueId": "6fcd263c-64a2-4616-ac6a-fb306e7a0ca6",
-     "valueLabel": "PH-PF"
-    },
-    {
-     "fieldId": "69456ee8350d3426ea4feebb",
-     "fieldLabel": "Brands",
-     "valueId": "default",
-     "valueLabel": "Autoridad del Canal de Panamá"
-    },
-    {
-     "fieldId": "69613f65ac313c4a8eb1c7aa",
-     "fieldLabel": "IP del Supervisor",
-     "valueId": "2740460",
-     "valueLabel": "2740460"
-    },
-    {
-     "fieldId": "696142ec07d1a3c0c8411e4f",
-     "fieldLabel": "Número de Ticket de IVANTI",
-     "valueLabel": "187628"
-    },
-    {
-     "fieldId": "69613a6cdf7ab15dc6353884",
-     "fieldLabel": "Vicepresidencia",
-     "valueId": "PH",
-     "valueLabel": "PH"
-    },
-    {
-     "fieldId": "69613daf07d1a3c0c8411e4d",
-     "fieldLabel": "Nombre del supervisor",
-     "valueId": "45acfa36-2432-48a0-8fc7-eb568acd5698",
-     "valueLabel": "MORAL MIRANDA, LUIS ALBERTO"
-    }
-   ],
-   "releasedDate": "2026-12-11T18:33:20.069Z",
-   "creator": {
-    "name": "",
-    "avatarUrl": ""
-   },
-   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017402765-especialista-en-control-de-documentos",
-   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017402765-especialista-en-control-de-documentos?oga=true",
-   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/3fcc63db-0362-4996-9f1c-6b75b4ba0386?dcr_ci=AutoridadDelCanalDePanama1",
-   "jobAd": {
-    "sections": {
-     "companyDescription": {
-      "title": "Descripción de la empresa",
-      "text": "<p>&#xa0;</p><p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p><p>&#xa0;</p>"
-     },
-     "jobDescription": {
-      "title": "Descripción del empleo",
-      "text": "<p>El especialista en control de documentos es responsable de administrar, coordinar y mantener los sistemas de control documental de los proyectos de la organización, garantizando la clasificación, organización, actualización, seguridad y disponibilidad oportuna de la información. Contribuye al manejo eficiente de la documentación física y electrónica, asegurando el cumplimiento de los procedimientos establecidos y facilitando el acceso a la información necesaria para la administración y ejecución de proyectos.</p><p>Funciones principales:</p><p>• Administrar y mantener los sistemas de control documental, asegurando la correcta organización, clasificación, actualización y conservación de archivos físicos y electrónicos relacionados con proyectos.</p><p>• Coordinar la recepción, registro, distribución, almacenamiento y recuperación de documentos técnicos, administrativos y contractuales, incluyendo informes, planos, diseños, contratos, correspondencia y otros registros de proyectos.</p><p>• Implementar y mantener procedimientos para el control de versiones, acceso a la información y protección de documentos confidenciales, garantizando su integridad, trazabilidad y disponibilidad.</p><p>• Realizar revisiones y auditorías periódicas de los sistemas de archivo para verificar el cumplimiento de políticas, procedimientos y estándares de administración documental, identificando desviaciones y proponiendo acciones correctivas.</p><p>• Brindar orientación y apoyo a los equipos de proyectos en el uso de herramientas de control documental, elaboración de plantillas, organización de archivos y aplicación de procedimientos para el manejo adecuado de la información.</p><p>Tipo de Contratación: Temporal</p><p>&#xa0;</p>"
-     },
-     "qualifications": {
-      "title": "Requisitos",
-      "text": "<p>&#xa0;</p><p>Nacionalidad panameña.</p><p>• Licencia de conducir vigente.</p><p>• Dominio del idioma inglés para hablar, leer y escribir nivel avanzado.</p><p>• Experiencia en el uso de programas de administración y control de documentos, tales como Microsoft SharePoint y Primavera Contract Manager.</p><p>&#xa0;</p><p><em>Educación</em></p><p>• Licenciatura completa en cualquier área.</p><p><em>Experiencia en dos años o más:&#xa0;</em></p><p>• Administración, organización y control de documentación física y electrónica, incluyendo la clasificación, registro, almacenamiento, actualización y recuperación de información relacionada con proyectos.</p><p>• Manejo de sistemas y herramientas tecnológicas para la administración y control documental, incluyendo Microsoft SharePoint, Primavera Contract Manager u otras aplicaciones utilizadas para gestionar archivos, registros y documentación de proyectos.</p><p>• Gestión y seguimiento de documentación técnica, administrativa y contractual, incluyendo contratos, informes, planos, diseños, correspondencia, solicitudes de información, órdenes de cambio y otros documentos relacionados con la ejecución de proyectos.</p><p>• Implementación y seguimiento de procedimientos de control documental, incluyendo la administración de versiones, permisos de acceso, seguridad de la información y mantenimiento de registros actualizados.</p><p>• Revisión y evaluación de sistemas de archivo y procedimientos de gestión documental, identificando inconsistencias, verificando el cumplimiento de las políticas establecidas y proponiendo mejoras para optimizar el manejo y la disponibilidad de la información.</p><p><em>Conocimientos</em></p><p>• Técnicas y procedimientos de administración documental, incluyendo clasificación, organización, archivo, conservación y recuperación de documentos físicos y electrónicos.</p><p>• Herramientas y sistemas tecnológicos para la administración y control de documentos, tales como Microsoft SharePoint y Primavera Contract Manager.</p><p>• Procesos de administración de proyectos, incluyendo sus etapas de inicio, planificación, ejecución, seguimiento, control y cierre.</p><p>• Procedimientos para el control de versiones, manejo de documentos confidenciales, administración de permisos de acceso y protección de la integridad de la información.</p><p>• Leyes, reglamentos, políticas y procedimientos relacionados con la administración de archivos y recursos de información.</p><p>• Manejo de aplicaciones informáticas como Microsoft Access, Word, PowerPoint, Project, Oracle y otras herramientas de oficina.</p><p>• Elaboración, redacción y edición de informes, presentaciones, plantillas y documentos administrativos.</p><p>• Principios y buenas prácticas de administración de proyectos, incluyendo las guías del Project Management Institute (PMBOK).</p><p><em>Competencias requeridas</em></p><p>• Organización y atención al detalle.</p><p>• Pensamiento analítico.</p><p>• Comunicación efectiva.</p><p>• Trabajo en equipo y colaboración.</p><p>• Resolución de problemas e iniciativa.</p><p>&#xa0;</p>"
-     },
-     "additionalInformation": {
-      "title": "Información adicional",
-      "text": "<p>&#xa0;</p><p>El puesto requiere disponibilidad para trasladarse a diferentes oficinas e interactuar con equipos de trabajo de distintas unidades de la organización.</p><p>• Ocasionalmente, podrá requerir visitas a sitios de trabajo asociados con los proyectos asignados, incluyendo áreas con condiciones ambientales variables.</p><p>• Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</p><p>• Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</p><p>• Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</p><p>• Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya: • Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer. • Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
-     }
-    }
-   },
-   "compensation": {
-    "min": 20.68,
-    "max": 20.68,
-    "currency": "PAB",
-    "period": "HOURLY"
-   },
-   "active": true,
-   "visibility": "PUBLIC",
-   "unpublishOn": "2026-12-18T05:00:00.000Z",
-   "industry": {
-    "id": "maritime",
-    "label": "Maritime"
-   },
-   "function": {
-    "id": "advertising",
-    "label": "Advertising"
-   },
-   "experienceLevel": {
-    "id": "director",
-    "label": "Director"
-   },
-   "typeOfEmployment": {
-    "id": "contract",
-    "label": "Contract"
-   },
-   "language": {
-    "code": "es",
-    "label": "Spanish",
-    "labelNative": "español"
-   }
-  },
   {
    "id": "3743990017406111",
    "name": "MECÁNICO DE EQUIPO DE AIRE ACONDICIONADO",
@@ -2393,6 +2085,160 @@
    "compensation": {
     "min": 20.68,
     "max": 20.68,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-25T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017530965",
+   "name": "INGENIERO INTERDISCIPLINARIO (ELÉCTRICO/ELECTRÓNICO)",
+   "uuid": "d43a784a-8335-46dd-b489-d728b8107e5b",
+   "jobId": "5d81cc4e-57b3-479e-873d-9fe2d8c8e3ff",
+   "jobAdId": "dbe91529-0c65-4afa-b011-b220948f72c6",
+   "defaultJobAd": true,
+   "refNumber": "INGEN INTERDISCIPLINARIO NM.03.11 INIE-EE 188439",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "530018.SUPV, INGEN INTERDISCIPLINARIO.08010.053.5",
+     "valueLabel": "530018.SUPV, INGEN INTERDISCIPLINARIO.08010.053.5"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.03.11",
+     "valueLabel": "NM.03.11"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
+     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
+     "valueLabel": "PACÍFICO"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "7302c211-5004-4a62-9e83-6c7f9c599722",
+     "valueLabel": "INIE-EE"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2761564",
+     "valueLabel": "2761564"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "188439"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "b862adee-c776-48e4-82cc-5f9c5d4474d2",
+     "valueLabel": "ATHANASIADIS PALACIOS, LIZ REBECA"
+    }
+   ],
+   "releasedDate": "2026-12-18T13:31:10.522Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017530965-ingeniero-interdisciplinario-electrico-electronico-",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017530965-ingeniero-interdisciplinario-electrico-electronico-?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/d43a784a-8335-46dd-b489-d728b8107e5b?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El titular es responsable de preparar estudios, diseños, estimados de costos, especificaciones e informes técnicos de ingeniería eléctrica y electrónica para proyectos de la Autoridad del Canal de Panamá. Su trabajo abarca desde instalaciones industriales y edificaciones hasta la infraestructura crítica del Canal —esclusas, vertederos, plantas de generación eléctrica, potabilizadoras, talleres y plantas industriales—, y contribuye a la continuidad de la operación y a la mejora de equipos y sistemas. Organiza y ejecuta sus proyectos de forma independiente, coordinando con equipos multidisciplinarios, otras unidades de la organización, contratistas y fabricantes.</p><p><em>Funciones principales:</em></p><ul><li>Planificar y diseñar proyectos eléctricos y electrónicos especializados, subestaciones y patios de distribución, iluminación interior y exterior, sistemas eléctricos de edificios, estaciones de bombeo, controles de aire acondicionado, grúas, muelles y embarcaderos, entre otros, incluyendo cálculos, arreglos de equipo, trazados y esquemas operacionales.</li><li>Diseñar las provisiones de cableado para redes de comunicaciones (telefonía, datos, voz y sistemas especiales de seguridad) y preparar especificaciones para sistemas de alarma contra incendio y señalización, conforme a las normas y autoridades competentes.</li><li>Realizar cálculos de capacidad de conducción, cortocircuito, caídas de tensión y energía incidente de arco, y coordinar los equipos de protección, buscando un uso eficiente de la energía sin comprometer los objetivos del diseño.</li><li>Llevar a cabo estudios técnicos y económicos para seleccionar las mejores alternativas de expansión o reemplazo de equipos y sistemas eléctricos, y preparar estimados de costos y tiempos para presupuesto, planificación y contratación.</li><li>Preparar especificaciones técnicas, revisar licitaciones, elaborar enmiendas, participar en juntas técnicas y revisar la documentación de equipos y materiales eléctricos en contratos de compra, suministro, construcción e instalación.</li><li>Participar en inspecciones de los sistemas y equipos eléctricos de la infraestructura crítica del Canal y elaborar informes técnicos con hallazgos, oportunidades de mejora, conclusiones y recomendaciones.</li><li>Realizar pruebas de campo de equipo nuevo o existente, redactar la correspondencia técnica del área y brindar asesoría a ingenieros y personal de otras unidades sobre problemas de energía eléctrica.</li></ul><p><em>Tipo de contratación: temporal.</em></p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<p>Para este puesto se requiere, sin excepción:</p><ul><li>Nacionalidad panameña.</li><li>Idoneidad profesional. Certificado de idoneidad expedido por la Junta Técnica de Ingeniería y Arquitectura para ejercer como ingeniero eléctrico, electricista-electrónico, electromecánico o mecánico-electricista.</li><li>Idioma inglés. Hablar, leer y escribir inglés, nivel avanzado.</li><li>Licencia de conducir. Licencia de conducir vigente, necesaria para las visitas de inspección al campo.</li><li>Examen de natación. Aprobar un examen de natación.</li></ul><p>Su verificación se realiza por separado durante el proceso de selección.</p><p><em>Educación</em></p><ul><li>Requisito básico: licenciatura en Ingeniería Eléctrica, Ingeniería Eléctrica y Electrónica, Ingeniería Electromecánica o Ingeniería Mecánica Eléctrica, con la idoneidad correspondiente.</li></ul><p>Para este nivel, los estudios de postgrado no reemplazan la experiencia requerida.</p><p><em>Experiencia</em></p><p>Qué necesitas</p><p>Tres (3) años o más de experiencia profesional como ingeniero, adquirida después de obtener tu licenciatura. Esta experiencia debe incluir el diseño de sistemas eléctricos y de sistemas electrónicos.</p><p>Cómo puedes completarla</p><ul><li>Cuenta la experiencia profesional en ingeniería eléctrica, ingeniería electrónica o ingeniería electromecánica, incluida la supervisión de trabajos de ingeniería electromecánica.</li><li>Es especialmente relevante la experiencia en diseños, especificaciones, estimados de costos, estudios técnicos y económicos, inspecciones y pruebas de campo de instalaciones y equipos eléctricos.</li></ul><p>&#xa0;</p>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<p>Conocimientos y habilidades</p><ul><li>Teorías, principios y buenas prácticas de la ingeniería eléctrica y electrónica aplicadas al diseño y la especificación de proyectos.</li><li>Cálculos de sistemas de distribución eléctrica: capacidad de conducción, cortocircuito, caídas de tensión, energía incidente de arco y coordinación de protecciones.</li><li>Códigos y estándares técnicos del sector, como el Código Eléctrico Nacional (NEC), el Código Nacional de Seguridad Eléctrica (NESC), las normas de NFPA, IEEE, ANSI, NEMA, ICEA y ASTM, y las regulaciones de OSHA.</li><li>Elaboración de estudios técnico-económicos y estimación de costos y tiempos, utilizando precios de mercado, cotizaciones y referencias de costos como RSMeans.</li><li>Dibujo asistido por computadora con AutoCAD para instalaciones eléctricas y de iluminación, y modelado de información de edificación (BIM) con herramientas como Revit.</li><li>Pruebas de campo con equipos y técnicas especializadas para verificar la instalación correcta y el desempeño de los equipos.</li><li>Redacción de especificaciones, informes técnicos y correspondencia en español e inglés.</li><li>Comunicación oral y escrita efectiva, relaciones de trabajo cooperativas y capacidad de adaptarse a situaciones cambiantes y a nueva información.</li><li>Planificación y gestión independiente de proyectos y coordinación con equipos multidisciplinarios, contratistas y proveedores.</li></ul><p>Competencias</p><ul><li>Comunicación efectiva</li><li>Trabajo colaborativo</li><li>Adaptabilidad</li><li>Planificación y organización</li><li>Resolución de problemas y toma de decisiones</li></ul><p>Otras condiciones</p><ul><li>El trabajo es principalmente de oficina, con exposición a ruido operacional propio del entorno.</li><li>Ocasionalmente requiere caminar, subir escaleras y agacharse durante pruebas de equipo, inspecciones y visitas a sitios de construcción o instalaciones existentes, con exposición a condiciones ambientales adversas.</li><li>Puede requerir viajes ocasionales para capacitaciones, reuniones, pruebas de aceptación en fábrica o demostraciones.</li></ul><p>Documentación</p><ul><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</li><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 24.63,
+    "max": 24.63,
     "currency": "PAB",
     "period": "HOURLY"
    },
