@@ -1,6 +1,6 @@
 {
- "descargado": "2026-12-18T15:27:13-05:00",
- "totalFound": 16,
+ "descargado": "2026-12-18T23:54:18-05:00",
+ "totalFound": 17,
  "postings": [
   {
    "id": "3743990017406111",
@@ -2265,6 +2265,160 @@
     "code": "es-MX",
     "label": "Spanish (LATAM)",
     "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017546629",
+   "name": "ESPECIALISTA EN CIENCIAS GEOLÓGICAS",
+   "uuid": "25d7fc74-0e7b-49ba-89bf-6b7599a47681",
+   "jobId": "4039377b-f069-4927-b1b8-b8396a02de3e",
+   "jobAdId": "090c1385-9c26-43d6-b703-1f35c854e0ad",
+   "defaultJobAd": true,
+   "refNumber": "ESPEC EN CIENCIAS GEOLÓGICAS NM.03.11 INIG-GE 184639",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "e83a0d24-73cd-4c84-83c9-f711e7bfc5e7",
+     "valueLabel": "530307.SUP, ESP CIENCIAS GEOLÓGICAS.13010.012.6"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.03.11",
+     "valueLabel": "NM.03.11"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "5ea6283b-fa11-4a61-91b3-f5ae56fff344",
+     "valueLabel": "Ciencias ambientales e investigación"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "05afcdb1-3716-41b7-a6ff-87feee399760",
+     "valueLabel": "INIG-GE"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2787016",
+     "valueLabel": "2787016"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "184639"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "6f388206-fa13-4ab5-86ef-fce1b8f8826a",
+     "valueLabel": "ARROCHA AÑINO, RODRIGO OSMAR"
+    }
+   ],
+   "releasedDate": "2026-12-18T21:49:41.331Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017546629-especialista-en-ciencias-geologicas",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017546629-especialista-en-ciencias-geologicas?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/25d7fc74-0e7b-49ba-89bf-6b7599a47681?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>Realizar investigaciones y estudios geológicos especializados para evaluar las características del subsuelo, las formaciones rocosas y las condiciones geológicas de los terrenos, proporcionando información técnica que contribuya al diseño, construcción, mantenimiento y seguridad de los proyectos de infraestructura del Canal de Panamá.</p><p><strong>Funciones principales:</strong></p><ul><li>Dirigir investigaciones geológicas del subsuelo mediante perforaciones con recuperación de núcleos, muestreo de suelos y rocas, pruebas de campo y registros geológicos.</li><li>Realizar investigaciones geológicas de superficie, incluyendo levantamientos cartográficos, identificación de estructuras geológicas y elaboración de mapas, perfiles y secciones geológicas.</li><li>Analizar e interpretar información geológica y geotécnica para determinar las características de los materiales y las condiciones del terreno que puedan afectar los proyectos de ingeniería.</li><li>Inspeccionar excavaciones, cimentaciones y taludes, identificar riesgos geológicos y evaluar condiciones asociadas con deslizamientos, proponiendo medidas de mitigación.</li><li>Preparar informes técnicos, registros de perforación y documentación geológica, así como coordinar actividades de campo y brindar asesoramiento técnico durante la ejecución de proyectos.</li></ul><p><strong>Tipo de contratación:</strong> Temporal.</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Inglés avanzado (hablar, leer y escribir).</li><li>Licencia de conducir vigente.</li><li>Saber nadar.</li></ul><p>&#xa0;</p><p><em>Educación:</em></p><ul><li>Título universitario completo en Geología o Ingeniería Geológica.&#xa0;</li></ul><p>&#xa0;</p><p><em>Experiencia especializada de tres (3) años o más en:</em></p><ul><li>Ejecución de investigaciones geológicas del subsuelo mediante perforaciones, recuperación de núcleos y caracterización de suelos y rocas.</li><li>Realización de estudios geológicos de superficie e interpretación de estructuras y formaciones geológicas.</li><li>Ejecución e interpretación de pruebas de campo para determinar propiedades geológicas y geotécnicas de los materiales.</li><li>Inspección y evaluación de condiciones geológicas en excavaciones, cimentaciones, taludes y zonas susceptibles a deslizamientos.</li><li>Elaboración de registros geológicos, mapas, perfiles, secciones e informes técnicos para proyectos de ingeniería.</li><li>Manejo de programas informáticos especializados para el procesamiento, análisis y representación de información geológica y la actualización de bases de datos geotécnicas.</li></ul><p>&#xa0;</p><p>Conocimientos en:</p><ul><li>Principios, técnicas y procedimientos de investigación geológica aplicados a proyectos de ingeniería.</li><li>Fundamentos y criterios técnicos de clasificación geológica de suelos y rocas, incluyendo métodos de muestreo y caracterización de materiales.</li><li>Litología, estratigrafía, estructuras geológicas y propiedades geotécnicas de los materiales, incluyendo criterios para su identificación e interpretación.</li><li>Sistemas de información geográfica (SIG) y sus aplicaciones en el análisis y representación de información geológica.</li><li>Principios y procedimientos de instrumentación geotécnica, incluyendo el funcionamiento y las aplicaciones de piezómetros e inclinómetros.</li><li>Metodologías de identificación y evaluación de riesgos geológicos asociados con excavaciones, cimentaciones, estabilidad de taludes y deslizamientos.</li></ul><p>&#xa0;</p><p>Competencias requeridas:</p><ul><li>Pensamiento analítico.</li><li>Juicio técnico y toma de decisiones.</li><li>Planificación y organización.</li><li>Comunicación efectiva.</li><li>Iniciativa y resolución de problemas.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>Capacidad para realizar trabajos de campo en terrenos irregulares y áreas cercanas al agua.</li><li>El puesto requiere realizar investigaciones y actividades de campo en diferentes áreas del Canal de Panamá.</li><li>Las actividades pueden implicar desplazamientos en vehículos de doble tracción, caminatas por terrenos irregulares y trabajos en áreas cercanas al agua.</li><li>El trabajo puede desarrollarse tanto en oficinas como en ambientes exteriores, con exposición a condiciones climáticas variables.</li><li>El titular deberá cumplir con las regulaciones de seguridad aplicables durante las investigaciones y actividades de campo.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</li><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 24.63,
+    "max": 24.63,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-26T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es",
+    "label": "Spanish",
+    "labelNative": "español"
    }
   }
  ]
