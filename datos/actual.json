@@ -1,6 +1,6 @@
 {
- "descargado": "2026-12-22T06:18:49-05:00",
- "totalFound": 15,
+ "descargado": "2026-12-22T14:07:23-05:00",
+ "totalFound": 16,
  "postings": [
   {
    "id": "3743990017419867",
@@ -371,130 +371,6 @@
    "experienceLevel": {
     "id": "entry_level",
     "label": "Entry Level"
-   },
-   "typeOfEmployment": {
-    "id": "permanent",
-    "label": "Full-time"
-   },
-   "language": {
-    "code": "es-MX",
-    "label": "Spanish (LATAM)",
-    "labelNative": "español (LATAM)"
-   }
-  },
-  {
-   "id": "3743990017434116",
-   "name": "REGISTRO ABIERTO DE PUESTOS DE APOYO ADMINISTRATIVO ",
-   "uuid": "22ef63c2-350c-4183-90f5-bdaa210e42f4",
-   "jobId": "f1b00fb1-d100-4859-9ef8-679a58ad44cf",
-   "jobAdId": "b1486187-c940-4ed3-8b99-3d32006bbde0",
-   "defaultJobAd": true,
-   "refNumber": "REF17Y",
-   "company": {
-    "name": "Autoridad del Canal de Panamá",
-    "identifier": "AutoridadDelCanalDePanama1"
-   },
-   "location": {
-    "city": "Panama City",
-    "region": "Panamá Province",
-    "country": "pa",
-    "remote": false,
-    "hybrid": false,
-    "latitude": "8.9823792",
-    "longitude": "-79.51986959999999",
-    "fullLocation": "Panama City, Panamá Province, Panama"
-   },
-   "customField": [
-    {
-     "fieldId": "696140a6ac313c4a8eb1c7ab",
-     "fieldLabel": "Grado",
-     "valueId": "NM.00.04",
-     "valueLabel": "NM.00.04"
-    },
-    {
-     "fieldId": "COUNTRY",
-     "fieldLabel": "Country/Region",
-     "valueId": "pa",
-     "valueLabel": "Panama"
-    },
-    {
-     "fieldId": "6961433107d1a3c0c8411e50",
-     "fieldLabel": "Tipo de Contratación del puesto",
-     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
-     "valueLabel": "Temporal"
-    },
-    {
-     "fieldId": "69613ba2ac313c4a8eb1c7a9",
-     "fieldLabel": "Categoría de trabajo",
-     "valueId": "f0abe381-bd2b-4932-b8a4-35a4a8a26601",
-     "valueLabel": "Administración y gestión de proyectos"
-    },
-    {
-     "fieldId": "696138dddf7ab15dc6353883",
-     "fieldLabel": "Siglas de oficina",
-     "valueId": "4abaad25-4f09-4ed1-b712-f27c13968cca",
-     "valueLabel": "CHC"
-    },
-    {
-     "fieldId": "69456ee8350d3426ea4feebb",
-     "fieldLabel": "Brands",
-     "valueId": "default",
-     "valueLabel": "Autoridad del Canal de Panamá"
-    },
-    {
-     "fieldId": "69613a6cdf7ab15dc6353884",
-     "fieldLabel": "Vicepresidencia",
-     "valueId": "CH",
-     "valueLabel": "CH"
-    }
-   ],
-   "releasedDate": "2026-12-14T19:01:03.670Z",
-   "creator": {
-    "name": "",
-    "avatarUrl": ""
-   },
-   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017434116-registro-abierto-de-puestos-de-apoyo-administrativo-",
-   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017434116-registro-abierto-de-puestos-de-apoyo-administrativo-?oga=true",
-   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/22ef63c2-350c-4183-90f5-bdaa210e42f4?dcr_ci=AutoridadDelCanalDePanama1",
-   "jobAd": {
-    "sections": {
-     "companyDescription": {
-      "title": "Descripción de la empresa",
-      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
-     },
-     "jobDescription": {
-      "title": "Descripción del empleo",
-      "text": "<p>El Oficinista brinda apoyo administrativo y de oficina realizando una gama completa de funciones de dificultad y responsabilidad moderada, resolviendo situaciones recurrentes y cumpliendo con prioridades, métodos y políticas establecidas en la unidad donde esté asignado.&#xa0;<br>\n<br>\nFunciones principales:</p><ul><li>Brindar asistencia administrativa conforme a prioridades, plazos y programas de trabajo establecidos.&#xa0;</li><li>Realizar registro de tiempo, operaciones, correspondencia y archivo de documentos.&#xa0;</li><li>Preparar informes, estadísticas y presentaciones sobre distintos temas.&#xa0;</li><li>Apoyar procesos básicos de compras e inventarios.&#xa0;</li><li>Coordinar actividades administrativas como minutas, reuniones, capacitaciones, viajes y atención telefónica.&#xa0;</li></ul><p>Nota: Este anuncio no corresponde a una vacante abierta en este momento. Cuando surja una oportunidad, será notificado para que pueda competir. El registro tendrá una vigencia de un (1) año.</p>"
-     },
-     "qualifications": {
-      "title": "Requisitos",
-      "text": "<ul><li>Nacionalidad panameña.&#xa0;</li><li>Licencia de conducir vigente.&#xa0;</li><li>Ingles básico (Hablar, leer y escribir)&#xa0;&#xa0;</li><li>Saber nadar&#xa0;</li><li>Requiere trabajar turnos rotativos.&#xa0;<br>\n<br>\n&#xa0;</li></ul><p><em>Educación&#xa0;(No&#xa0;excluyente)</em>&#xa0;</p><ul><li>Bachiller completo de educación media.</li><li>Cursando el cuarto (4to) año de su primera licenciatura.&#xa0;</li></ul><p>&#xa0;</p><p><em>Experiencia de&#xa0;dieciocho&#xa0;(18) meses o más en</em></p><ul><li>Brindando asistencia administrativa&#xa0;(gestión de documentos, archivo, atención telefónica y apoyo en tareas generales de oficina).&#xa0;</li><li>Realizando registro de tiempo, control básico de operaciones.&#xa0;</li><li>Elaborando presentaciones y apoyando procesos básicos de compras, control de inventarios y preparación de insumos administrativos.&#xa0;</li><li>Coordinando actividades administrativas como elaboración de minutas, organización de capacitaciones, coordinación de viajes, reuniones y apoyo logístico general.&#xa0;</li><li>En el&#xa0;manejo de aplicaciones de oficina: Windows y MS Office (Word, Excel, PowerPoint).&#xa0;</li></ul><p>&#xa0;<br>\n<em>Competencias&#xa0;requeridas:&#xa0;</em>&#xa0;</p><ul><li>Organización y manejo de múltiples tareas administrativas.&#xa0;&#xa0;</li><li>Capacidad para resolver situaciones recurrentes y seguir procedimientos establecidos.</li><li>Comunicación efectiva y trabajo colaborativo&#xa0;</li></ul>"
-     },
-     "additionalInformation": {
-      "title": "Información adicional",
-      "text": "<ul><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.&#xa0;</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.&#xa0;</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.&#xa0;</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
-     }
-    }
-   },
-   "compensation": {
-    "min": 10.11,
-    "max": 10.11,
-    "currency": "PAB",
-    "period": "HOURLY"
-   },
-   "active": true,
-   "visibility": "PUBLIC",
-   "industry": {
-    "id": "maritime",
-    "label": "Maritime"
-   },
-   "function": {
-    "id": "administrative",
-    "label": "Administrative"
-   },
-   "experienceLevel": {
-    "id": "not_applicable",
-    "label": "Not Applicable"
    },
    "typeOfEmployment": {
     "id": "permanent",
@@ -1423,8 +1299,8 @@
     {
      "fieldId": "69613ba2ac313c4a8eb1c7a9",
      "fieldLabel": "Categoría de trabajo",
-     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
-     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+     "valueId": "1ed9c8d0-2ffe-42c4-91d9-656ed43e5bef",
+     "valueLabel": "Registros Abiertos y Continuos"
     },
     {
      "fieldId": "6961436a07d1a3c0c8411e51",
@@ -2116,6 +1992,254 @@
     "code": "es",
     "label": "Spanish",
     "labelNative": "español"
+   }
+  },
+  {
+   "id": "3743990017584075",
+   "name": "REGISTROS ABIERTOS Y CONTINUOS - TRABAJADOR EN PINTURA",
+   "uuid": "c50fcd61-838a-4502-b447-7430bdd24570",
+   "jobId": "281503a3-5b1d-411b-81cf-53f11a16aa05",
+   "jobAdId": "06703725-ddc2-4182-8d06-494f933258f9",
+   "defaultJobAd": true,
+   "refNumber": "REF62Z",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "MG.00.07",
+     "valueLabel": "MG.00.07"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "null",
+     "valueLabel": "null"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "1ed9c8d0-2ffe-42c4-91d9-656ed43e5bef",
+     "valueLabel": "Registros Abiertos y Continuos"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "4abaad25-4f09-4ed1-b712-f27c13968cca",
+     "valueLabel": "CHC"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "CH",
+     "valueLabel": "CH"
+    }
+   ],
+   "releasedDate": "2026-12-22T15:30:02.447Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017584075-registros-abiertos-y-continuos-trabajador-en-pintura",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017584075-registros-abiertos-y-continuos-trabajador-en-pintura?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/c50fcd61-838a-4502-b447-7430bdd24570?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El Trabajador en Pintura es responsable de ejecutar trabajos de pintura y recubrimiento en estructuras, equipos e instalaciones interiores y exteriores, asegurando la adecuada preparación de superficies, aplicación de materiales de protección y cumplimiento de los estándares técnicos y de seguridad establecidos.</p><p>Funciones principales:</p><p>• Ejecutar trabajos de pintura y recubrimiento en equipos, estructuras y edificaciones interiores y exteriores.<br>\n• Preparar superficies mediante limpieza, remoción de contaminantes y uso de equipos manuales, eléctricos, neumáticos o mecánicos.<br>\n• Operar, ensamblar y dar mantenimiento preventivo a equipos y herramientas de pintura y limpieza.<br>\n• Armar y utilizar andamios, plataformas suspendidas y sistemas de protección contra caídas para trabajos en alturas.<br>\n• Cumplir estrictamente con los procedimientos de seguridad, incluyendo trabajos en espacios confinados y áreas cercanas al agua.</p><p><strong>Nota: Este anuncio no corresponde a una vacante abierta en este momento. Cuando surja una oportunidad, será notificado para que pueda competir. </strong><strong>El registro tendrá una vigencia de un (1) año.</strong></p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Leer inglés para aplicar instrucciones relacionadas con el uso y aplicación de materiales.</li><li>Saber nadar.</li><li>&#xa0;Requiere trabajar turnos rotativos.</li><li>Licencia de conducir vigente.</li></ul><p><em>Educación (no excluyente)</em></p><p>• Bachiller en Construcción o Pintura.<br>\n• Capacitación laboral en Pintura para Construcciones, Estructuras o Muebles (960 horas o más).</p><p><em>Experiencia de un (1) año y seis (6) meses o más en:&#xa0;</em></p><p>• Ejecución de trabajos de pintura y recubrimiento en estructuras, equipos e instalaciones interiores y exteriores, cumpliendo con especificaciones técnicas y estándares de calidad establecidos.<br>\n• Preparación de superficies mediante la remoción de pintura, óxido, grasa y otros contaminantes, utilizando arenado húmedo o seco, chorro de agua a alta y ultra alta presión, y herramientas mecánicas, neumáticas o eléctricas.<br>\n• Operación, ajuste y mantenimiento preventivo de equipos de aspersión, compresores de aire y herramientas neumáticas o eléctricas utilizadas en la preparación de superficies y aplicación de recubrimientos.<br>\n• Realización de trabajos en alturas y en espacios confinados mediante el uso de andamios, plataformas suspendidas y sistemas de protección contra caídas, cumpliendo con los procedimientos de seguridad establecidos.<br>\n• Aplicación de pinturas y recubrimientos especializados para la protección y prevención de la corrosión, asegurando cobertura uniforme, espesores adecuados y superficies libres de goteos o defectos.</p><p><em>Conocimientos en:</em></p><p>• Conocimiento de la técnica y ejecución de operaciones de preparación de superficies mediante chorro de arena, así como de limpieza utilizando chorro abrasivo y agua a alta y ultra alta presión, para la remoción de pintura, óxido y otros contaminantes</p><p>• Conocimiento de los métodos estándar de preparación de superficies y de las técnicas de recubrimiento requeridas para lograr superficies completamente revestidas y protegidas</p><p>• Conocimiento en el uso de equipos de aspersión, así como de instrumentos para la medición de espesores y el control de calidad del recubrimiento aplicado</p><p>• Capacidad para interpretar hojas técnicas y hojas de datos de seguridad (MSDS) de pinturas, solventes y materiales de recubrimiento, incluyendo sus propiedades físicas y químicas.</p><p>• Conocimiento de las normas de seguridad y salud ocupacional, aplicación del análisis de trabajo seguro (ATS) y prácticas para la prevención y control de la corrosión en el área de trabajo.</p><p><em>Competencias requeridas</em></p><ul><li>Orientación a la seguridad.</li><li>Atención al detalle.</li><li>Trabajo en equipo.</li><li>Responsabilidad.</li><li>Organización y orden en el trabajo.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li><p>Disponibilidad para trabajar en turnos rotativos.</p></li><li><p>&#xa0;Podrá ser asignado a trabajar en el Pacífico o el Atlántico.</p></li><li><p>El trabajo se realiza en interiores y exteriores, incluyendo espacios confinados, equipos flotantes, andamios y plataformas suspendidas.</p></li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li><em>Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</em></li><li><em>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</em></li><li><em>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</em></li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "other",
+    "label": "Other"
+   },
+   "experienceLevel": {
+    "id": "not_applicable",
+    "label": "Not Applicable"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "language": {
+    "code": "es",
+    "label": "Spanish",
+    "labelNative": "español"
+   }
+  },
+  {
+   "id": "3743990017585925",
+   "name": "REGISTRO ABIERTO DE PUESTOS DE APOYO ADMINISTRATIVO ",
+   "uuid": "da9a945d-0af4-4bee-b8f8-c9e6c994475f",
+   "jobId": "f1b00fb1-d100-4859-9ef8-679a58ad44cf",
+   "jobAdId": "b1486187-c940-4ed3-8b99-3d32006bbde0",
+   "defaultJobAd": true,
+   "refNumber": "REF17Y",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.00.04",
+     "valueLabel": "NM.00.04"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "1ed9c8d0-2ffe-42c4-91d9-656ed43e5bef",
+     "valueLabel": "Registros Abiertos y Continuos"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "4abaad25-4f09-4ed1-b712-f27c13968cca",
+     "valueLabel": "CHC"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "CH",
+     "valueLabel": "CH"
+    }
+   ],
+   "releasedDate": "2026-12-22T16:13:40.422Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017585925-registro-abierto-de-puestos-de-apoyo-administrativo-",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017585925-registro-abierto-de-puestos-de-apoyo-administrativo-?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/da9a945d-0af4-4bee-b8f8-c9e6c994475f?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El Oficinista brinda apoyo administrativo y de oficina realizando una gama completa de funciones de dificultad y responsabilidad moderada, resolviendo situaciones recurrentes y cumpliendo con prioridades, métodos y políticas establecidas en la unidad donde esté asignado.&#xa0;<br>\n<br>\nFunciones principales:</p><ul><li>Brindar asistencia administrativa conforme a prioridades, plazos y programas de trabajo establecidos.&#xa0;</li><li>Realizar registro de tiempo, operaciones, correspondencia y archivo de documentos.&#xa0;</li><li>Preparar informes, estadísticas y presentaciones sobre distintos temas.&#xa0;</li><li>Apoyar procesos básicos de compras e inventarios.&#xa0;</li><li>Coordinar actividades administrativas como minutas, reuniones, capacitaciones, viajes y atención telefónica.&#xa0;</li></ul><p>Nota: Este anuncio no corresponde a una vacante abierta en este momento. Cuando surja una oportunidad, será notificado para que pueda competir. El registro tendrá una vigencia de un (1) año.</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.&#xa0;</li><li>Licencia de conducir vigente.&#xa0;</li><li>Ingles básico (Hablar, leer y escribir)&#xa0;&#xa0;</li><li>Saber nadar&#xa0;</li><li>Requiere trabajar turnos rotativos.&#xa0;<br>\n<br>\n&#xa0;</li></ul><p><em>Educación&#xa0;(No&#xa0;excluyente)</em>&#xa0;</p><ul><li>Bachiller completo de educación media.</li><li>Cursando el cuarto (4to) año de su primera licenciatura.&#xa0;</li></ul><p>&#xa0;</p><p><em>Experiencia de&#xa0;dieciocho&#xa0;(18) meses o más en</em></p><ul><li>Brindando asistencia administrativa&#xa0;(gestión de documentos, archivo, atención telefónica y apoyo en tareas generales de oficina).&#xa0;</li><li>Realizando registro de tiempo, control básico de operaciones.&#xa0;</li><li>Elaborando presentaciones y apoyando procesos básicos de compras, control de inventarios y preparación de insumos administrativos.&#xa0;</li><li>Coordinando actividades administrativas como elaboración de minutas, organización de capacitaciones, coordinación de viajes, reuniones y apoyo logístico general.&#xa0;</li><li>En el&#xa0;manejo de aplicaciones de oficina: Windows y MS Office (Word, Excel, PowerPoint).&#xa0;</li></ul><p>&#xa0;<br>\n<em>Competencias&#xa0;requeridas:&#xa0;</em>&#xa0;</p><ul><li>Organización y manejo de múltiples tareas administrativas.&#xa0;&#xa0;</li><li>Capacidad para resolver situaciones recurrentes y seguir procedimientos establecidos.</li><li>Comunicación efectiva y trabajo colaborativo&#xa0;</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.&#xa0;</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.&#xa0;</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.&#xa0;</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 10.11,
+    "max": 10.11,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "administrative",
+    "label": "Administrative"
+   },
+   "experienceLevel": {
+    "id": "not_applicable",
+    "label": "Not Applicable"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
    }
   }
  ]
