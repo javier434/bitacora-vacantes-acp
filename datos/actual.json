@@ -1,6 +1,6 @@
 {
- "descargado": "2026-12-23T06:21:15-05:00",
- "totalFound": 14,
+ "descargado": "2026-12-23T13:55:18-05:00",
+ "totalFound": 15,
  "postings": [
   {
    "id": "3743990017419867",
@@ -1929,6 +1929,160 @@
    "typeOfEmployment": {
     "id": "permanent",
     "label": "Full-time"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017612026",
+   "name": "AYUDANTE DE CARPINTERO DE DIQUE SECO",
+   "uuid": "a198a3ce-e8a6-4d3b-a6c7-954bede2507e",
+   "jobId": "9691e50f-2c72-4fbe-a99e-1c62c6fed9d6",
+   "jobAdId": "f6c5969b-5f32-41dd-9cb0-9d91adea7018",
+   "defaultJobAd": true,
+   "refNumber": "AYUD DE CARPIN DE DIQUE SECO MG.00.05 INMF-AM 191526",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Colón",
+    "region": "Colón Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "9.359302",
+    "longitude": "-79.89986080000001",
+    "fullLocation": "Colón, Colón Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "460382.CPTZ, TRAB ENMAD MAR+DIQ SECO.52010.022.5",
+     "valueLabel": "460382.CPTZ, TRAB ENMAD MAR+DIQ SECO.52010.022.5"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "MG.00.05",
+     "valueLabel": "MG.00.05"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
+     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "3a77f7db-f320-4139-b4aa-934f66f6de77",
+     "valueLabel": "INMF-AM"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2328895",
+     "valueLabel": "2328895"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "191526"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "b7f1ca0d-f4d1-4f36-a238-ff5221eefadd",
+     "valueLabel": "RIVERA CAMPOS, JULIO"
+    }
+   ],
+   "releasedDate": "2026-12-23T18:22:25.663Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017612026-ayudante-de-carpintero-de-dique-seco",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017612026-ayudante-de-carpintero-de-dique-seco?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/a198a3ce-e8a6-4d3b-a6c7-954bede2507e?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El Ayudante de Carpintero de Dique Seco brinda apoyo en trabajos de carpintería, mantenimiento y reparación de estructuras de madera, así como en las operaciones de dique seco relacionadas con el mantenimiento de equipos flotantes del Canal de Panamá. También asiste a otros artesanos en las actividades necesarias para garantizar el desarrollo de las operaciones.</p><p>&#xa0;</p><p><em>Funciones principales:</em></p><ul><li>Asistir en la reparación, reemplazo, fabricación e instalación de estructuras y accesorios de madera, incluyendo puertas, divisiones, gabinetes, marcos de ventanas, vigas y molduras.</li><li>Apoyar en la fabricación, instalación y reparación de bloques de dique, así como en su colocación, nivelación y aseguramiento durante las operaciones de varado.</li><li>Colaborar en la instalación de vidrios, mosaicos de vinilo y cerraduras, así como en el bloqueo y apuntalamiento de maquinaria y equipos pesados.</li><li>Asistir en la colocación de plomadas, comelones, correderas y sogas, y apoyar en el control de estas durante el movimiento de equipos flotantes en diques, sincroelevadores y muelles.</li><li>Utilizar herramientas y equipos de carpintería, realizar labores de limpieza y apoyar en otras actividades asignadas a los artesanos.</li></ul><p>&#xa0;</p><p>Tipo de contratación: Temporal</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Disponibilidad para laborar jornadas especiales, fines de semana y días feriados.</li><li>Podrá ser asignado a trabajar en el Pacífico o el Atlántico.</li><li>Puede requerir trabajar turnos rotativos.</li></ul><p>&#xa0;</p><p><em>Educación (No excluyente):</em></p><ul><li><em>Bachiller Industrial en Ebasnistería o&#xa0;Carpintería;&#xa0;o</em></li><li><em>Capacitación laboral para adultos&#xa0;de 960&#xa0;horas o más en Ebasnistería o&#xa0;Carpintería.</em></li></ul><p>&#xa0;</p><p><em>Experiencia de seis (6) meses o más en:</em></p><ul><li>Reparación, reemplazo e instalación de estructuras y accesorios de madera, tales como puertas, divisiones, gabinetes, bancos, marcos de ventanas, vigas y molduras.</li><li>Construcción, ensamblaje, instalación y reparación de elementos de madera, madera terciada y paneles de materiales compuestos.</li><li>Utilización de sierras, taladros, trompos y otras herramientas manuales y mecánicas, incluyendo labores de limpieza, mantenimiento y ajustes rutinarios.</li><li>Apoyo en la fabricación, instalación, reparación, colocación y nivelación de bloques de dique, así como en el aseguramiento de estructuras de madera mediante pernos y clavos durante las operaciones de varado.</li><li>Apoyo en el bloqueo y apuntalamiento de maquinaria, manejo de cargas mediante carritos eléctricos y plataformas con rodillos, y asistencia en la movilización de equipos flotantes mediante el control de sogas.</li></ul><p>&#xa0;</p><p><em>Conocimientos:</em></p><ul><li>Operación, control y limpieza de equipos mecánicos, como sierras, taladros, trompos y comelones.</li><li>Manejo y utilización de herramientas manuales y motorizadas, como palas, motosierras y mazos.</li><li>Mantenimiento y ajustes rutinarios de equipos mecánicos y herramientas de trabajo.</li><li>Operación de equipos para el manejo y movilización de materiales y cargas pesadas, como carritos eléctricos y plataformas con rodillos.</li><li>Aplicación de medidas de seguridad y prevención de accidentes durante la manipulación de herramientas, equipos y materiales.</li></ul><p>&#xa0;</p><p><em>Competencias requeridas:</em></p><ul><li>Habilidad para manipular herramientas, materiales y equipos utilizados en trabajos de carpintería.</li><li>Capacidad para realizar tareas que requieren precisión y cuidado en el manejo de equipos y materiales.</li><li>Capacidad para colaborar con artesanos y otros trabajadores en actividades de mantenimiento y operaciones de dique seco.</li><li>Capacidad para ejecutar las actividades siguiendo las medidas de prevención de accidentes y utilizando los equipos de protección correspondientes.</li><li>Capacidad para desarrollar las tareas asignadas de acuerdo con los procedimientos y horarios establecidos.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<p><em>Condiciones de trabajo:</em></p><ul><li>Exposición a condiciones ambientales como sol, lluvia, polvo, lodo, grasa y superficies mojadas.</li><li>Posible exposición a humos tóxicos, vapores explosivos, pinturas y humos metálicos.</li><li>Uso obligatorio del equipo de protección personal correspondiente, incluyendo casco, lentes de seguridad, guantes, botas y protección auditiva y respiratoria.</li><li>Uso de dispositivos de flotación personal cuando se trabaje cerca de aguas navegables.</li><li>Posibilidad de operar montacargas, según las necesidades operativas, una vez completada la capacitación, calificación y certificación formal correspondiente.</li></ul><p>&#xa0;</p><p><em>Documentación:</em></p><ul><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya: • Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><p>&#xa0;</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 8.78,
+    "max": 8.78,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-30T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
    },
    "language": {
     "code": "es-MX",
