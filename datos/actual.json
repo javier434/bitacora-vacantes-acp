@@ -1,6 +1,6 @@
 {
- "descargado": "2026-12-24T06:20:19-05:00",
- "totalFound": 16,
+ "descargado": "2026-12-24T13:37:47-05:00",
+ "totalFound": 18,
  "postings": [
   {
    "id": "3743990017419867",
@@ -2222,6 +2222,312 @@
    "active": true,
    "visibility": "PUBLIC",
    "unpublishOn": "2026-12-28T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017621905",
+   "name": "AYUDANTE DE MECÁNICO TORNERO ",
+   "uuid": "b7b31b69-1b5a-4370-8311-39c0a4aa4d92",
+   "jobId": "e5fd3433-81c5-4a87-aaf0-6a83a73a56a3",
+   "jobAdId": "e1fce973-43b3-4760-8d67-7df7486402b1",
+   "defaultJobAd": true,
+   "refNumber": "AYUD DE MECÁNICO TORNERO MG.00.05 INMF-SE 191549",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Colón",
+    "region": "Colón",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "fullLocation": "Colón, Colón, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "c69b6d4a-b114-4eda-b18e-01729db63e09",
+     "valueLabel": "460088.CPTZ, MECÁNICO TORNERO.34140.039.5"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "MG.00.05",
+     "valueLabel": "MG.00.05"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "aab838ce-b431-47e5-86da-4e788e2b915c",
+     "valueLabel": "Servicios generales y apoyo"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "1833af00-e3a8-44e9-88de-511c9fa51830",
+     "valueLabel": "INMF-SE"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2349442",
+     "valueLabel": "2349442"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "191549"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "29695edf-7cc2-47e5-8f08-2031470c9277",
+     "valueLabel": "ANDERSON DEL VALLE, JAIME DAVID"
+    }
+   ],
+   "releasedDate": "2026-12-24T16:41:32.349Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017621905-ayudante-de-mecanico-tornero-",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017621905-ayudante-de-mecanico-tornero-?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/b7b31b69-1b5a-4370-8311-39c0a4aa4d92?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El ayudante de mecánico tornero brinda asistencia al mecánico tornero en la ejecución de trabajos propios del oficio, realizando tareas básicas de tornería, preparación de materiales y manejo de herramientas y equipos, conforme a los procedimientos de trabajo y las normas de seguridad establecidas.</p><p>Funciones principales:</p><ul><li>Asistir al mecánico tornero en las operaciones propias del oficio, realizando de manera independiente las tareas básicas asignadas.</li><li>Ejecutar ocasionalmente trabajos de mayor complejidad bajo supervisión y siguiendo las instrucciones recibidas.</li><li>Utilizar máquinas y herramientas propias del oficio para realizar tareas básicas de tornería.</li><li>Preparar y suministrar herramientas y materiales, así como transportar piezas de trabajo y equipos dentro y fuera del taller.</li><li>Apoyar en la organización de herramientas y materiales, manteniendo el área de trabajo limpia y cumpliendo con los procedimientos de seguridad establecidos.</li></ul><p>Tipo de contratación: temporal.&#xa0;</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li></ul><p><em>Educación (No excluyente)<strong>&#xa0;&#xa0;</strong></em></p><ul><li>Bachiller en Mecánica de Precisión o Metalmecánica; o</li><li>Capacitación laboral en Mecánica de Precisión o Metalmecánica (960 horas o más).</li></ul><p><em>Experiencia de seis (6) meses o más en:</em></p><ul><li>Asistencia en operaciones básicas de mecánica de tornería.</li><li>Manejo y utilización de máquinas y herramientas propias del oficio de mecánico tornero.</li><li>Ejecución de trabajos sencillos y preliminares relacionados con operaciones de tornería.</li><li>Preparación y manipulación de herramientas, materiales y piezas de trabajo utilizadas en talleres mecánicos.</li><li>Aplicación de procedimientos de trabajo y medidas de seguridad durante la ejecución de tareas de tornería.</li></ul><p><em>Conocimientos en:</em></p><ul><li>Principios básicos de mecánica aplicados al oficio de tornería.</li><li>Técnicas y métodos utilizados en los trabajos preliminares de mecanizado.</li><li>Características y aplicaciones de las herramientas y máquinas utilizadas en el oficio.</li><li>Interpretación de instrucciones técnicas y procedimientos de trabajo.</li><li>Medidas de prevención de riesgos y seguridad en talleres mecánicos.</li></ul><p><em>Competencias</em>:</p><ul><li>Trabajo en equipo.</li><li>&#xa0;Orientación a la seguridad.</li><li>&#xa0;Habilidad manual y técnica.</li><li>&#xa0;Resistencia física y tolerancia al esfuerzo.</li><li>Atención al detalle y precisión.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>Puede requerir trabajar turnos rotativos.&#xa0;</li><li>Podrá ser asignado a laborar en el Pacífico o en el Atlántico.</li><li>Podrá ser asignado a trabajar jornadas especiales, fines de semana o días feriados.</li><li>El trabajo se desarrolla tanto en el interior como en el exterior de los talleres.</li><li>Las funciones pueden implicar exposición a ruidos, suciedad, herramientas peligrosas y equipos en funcionamiento.</li><li>Se requiere utilizar el equipo de protección personal apropiado según las condiciones del trabajo.</li><li>&#xa0;Cuando se realicen labores cerca de aguas navegables, será necesario utilizar equipo de flotación personal.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>&#xa0;Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>&#xa0;Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</li><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 8.78,
+    "max": 8.78,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2027-01-01T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017622645",
+   "name": "PSICÓLOGO COMUNITARIO",
+   "uuid": "ed396171-e9be-417c-945a-e31ad2b2b2b9",
+   "jobId": "03638cc8-3401-472c-9d6b-3a86bb9334cc",
+   "jobAdId": "eb729242-0a75-4449-acb2-38eaef56e7b8",
+   "defaultJobAd": true,
+   "refNumber": "PSICÓLOGO COMUNITARIO NM.00.09 PH-SR 191157",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "080032.SUPV, ESPEC INTER (CIENC SOC).01010.007.1",
+     "valueLabel": "080032.SUPV, ESPEC INTER (CIENC SOC).01010.007.1"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.00.09",
+     "valueLabel": "NM.00.09"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "5ea6283b-fa11-4a61-91b3-f5ae56fff344",
+     "valueLabel": "Ciencias ambientales e investigación"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "PH-SR",
+     "valueLabel": "PH-SR"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2357224",
+     "valueLabel": "2357224"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "191157"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "PH",
+     "valueLabel": "PH"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "0afc2d89-83de-4b97-b9ca-f9529999d204",
+     "valueLabel": "MOJICA HERNANDEZ, ZULEIKA YARIELA"
+    }
+   ],
+   "releasedDate": "2026-12-24T18:12:44.738Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017622645-psicologo-comunitario",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017622645-psicologo-comunitario?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/ed396171-e9be-417c-945a-e31ad2b2b2b9?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.&#xa0;</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El Psicólogo Comunitario forma parte del equipo responsable del acompañamiento psicosocial de hogares sujetos a procesos de reasentamiento, identificando riesgos e impactos emocionales y sociales, implementando estrategias de intervención y fortaleciendo la participación comunitaria para contribuir al bienestar de las personas impactadas por proyectos del Programa Hídrico.&#xa0;</p><p>Funciones principales:&#xa0;</p><ul><li><p>Realizar acompañamiento psicosocial a familias sujetas a reasentamiento para identificar fortalezas, desafíos y necesidades de intervención.&#xa0;</p></li></ul><ul><li><p>Diseñar, apoyar e implementar programas y estrategias psicosociales, de participación comunitaria, divulgación y relacionamiento con grupos de interés.&#xa0;</p></li></ul><ul><li><p>Facilitar procesos de diálogo, mediación y adaptación de las familias durante las distintas fases del reasentamiento.&#xa0;</p></li></ul><ul><li><p>Elaborar informes técnicos, recomendaciones, documentos especializados y dar seguimiento a medidas e intervenciones psicosociales.&#xa0;</p></li></ul><ul><li><p>Coordinar acciones interdisciplinarias orientadas a la gestión social, cumplimiento de salvaguardas sociales y mitigación de impactos psicosociales.&#xa0;</p></li></ul><p>Tipo de contratación: Temporal&#xa0;</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li><p>Nacionalidad panameña.&#xa0;</p></li></ul><ul><li><p>Licencia de conducir vigente.&#xa0;</p></li></ul><ul><li><p>Saber nadar.&#xa0;</p></li></ul><p>Educación&#xa0;</p><ul><li><p>Licenciatura en Psicología.&#xa0;</p></li></ul><ul><li><p>Idoneidad emitida por el Consejo Técnico de Psicología de Panamá.&#xa0;</p></li></ul><p>Experiencia de dos (2) años o más en:&#xa0;</p><ul><li><p>Acompañamiento psicosocial a familias y comunidades.&#xa0;</p></li></ul><ul><li><p>Intervenciones individuales, familiares y grupales en contextos comunitarios.&#xa0;</p></li></ul><ul><li><p>Participación comunitaria, divulgación y relacionamiento con grupos de interés.&#xa0;</p></li></ul><ul><li><p>Gestión social en proyectos con impacto comunitario y procesos de reasentamiento.&#xa0;</p></li></ul><ul><li><p>Trabajo con comunidades rurales.&#xa0;</p></li></ul><p>Conocimientos en:&#xa0;</p><ul><li><p>Ciencias sociales, específicamente en psicología.&#xa0;</p></li></ul><ul><li><p>Leyes, reglamentos, estándares y procedimientos nacionales e internacionales aplicables a la gestión social.&#xa0;</p></li></ul><ul><li><p>Salud mental comunitaria y apoyo psicosocial en contextos de desplazamiento y reasentamiento.&#xa0;</p></li></ul><ul><li><p>Salvaguardas sociales y estándares internacionales aplicables a proyectos socioambientales.&#xa0;</p></li></ul><p>Competencias requeridas:&#xa0;</p><ul><li><p>Comunicación efectiva oral y escrita.&#xa0;</p></li><li><p>Toma de decisiones objetivas y bien informadas.&#xa0;</p></li><li><p>Negociación y resolución de conflictos.&#xa0;</p></li><li><p>Manejo de relaciones interpersonales y trabajo con comunidades.&#xa0;</p></li><li><p>Capacidad para trabajar bajo presión y orientarse a resultados.&#xa0;</p></li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li><p>Disponibilidad para ser asignado o reasignado en diferentes horarios y áreas geográficas de la Autoridad del Canal de Panamá, según las necesidades organizacionales.&#xa0;</p></li></ul><ul><li><p>Disponibilidad para trabajar fines de semana o fuera del horario regular cuando sea requerido.&#xa0;</p></li></ul><ul><li><p>Disponibilidad para jornadas especiales y extendidas en áreas remotas.&#xa0;</p></li></ul><ul><li><p>Disponibilidad para pernoctar en sitios remotos y realizar giras de campo frecuentes en áreas rurales.&#xa0;</p></li></ul><ul><li><p>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.&#xa0;</p></li></ul><ul><li><p>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.&#xa0;</p></li></ul><ul><li><p>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.&#xa0;</p></li></ul><ul><li><p>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:&#xa0;</p></li></ul><ul><li><p>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.&#xa0;</p></li></ul><ul><li><p>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).&#xa0;</p></li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 20.68,
+    "max": 20.68,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-31T05:00:00.000Z",
    "industry": {
     "id": "maritime",
     "label": "Maritime"
