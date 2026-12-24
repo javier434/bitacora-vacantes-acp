@@ -1,6 +1,6 @@
 {
- "descargado": "2026-12-23T13:55:18-05:00",
- "totalFound": 15,
+ "descargado": "2026-12-23T19:09:11-05:00",
+ "totalFound": 16,
  "postings": [
   {
    "id": "3743990017419867",
@@ -2068,6 +2068,160 @@
    "active": true,
    "visibility": "PUBLIC",
    "unpublishOn": "2026-12-30T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017615005",
+   "name": "INGENIERO CIVIL (GEOTÉCNICO)",
+   "uuid": "b95ed7ac-282b-44a2-80ce-ee919a094c31",
+   "jobId": "bd1a28af-6334-4be3-98fb-343a8832d8d4",
+   "jobAdId": "31a02aaf-292e-4d54-9df3-7ba96d51d21f",
+   "defaultJobAd": true,
+   "refNumber": "INGENIERO CIVIL NM.03.11 INIG-IG 184650",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "530408.SUPV, INGENIERO CIVIL.08100.004.6",
+     "valueLabel": "530408.SUPV, INGENIERO CIVIL.08100.004.6"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.03.11",
+     "valueLabel": "NM.03.11"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
+     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "b1f0a0f3-06fc-4b9c-9055-a666cb697919",
+     "valueLabel": "INIG-IG"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2747375",
+     "valueLabel": "2747375"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "184650"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "319d78af-be83-4725-8048-ce0748114720",
+     "valueLabel": "DE LEON CEREZO, GONZALO ALONSO"
+    }
+   ],
+   "releasedDate": "2026-12-23T21:12:27.365Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017615005-ingeniero-civil-geotecnico-",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017615005-ingeniero-civil-geotecnico-?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/b95ed7ac-282b-44a2-80ce-ee919a094c31?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El titular es responsable de diseñar, investigar y coordinar proyectos de ingeniería geotécnica para la Autoridad del Canal de Panamá, como excavaciones, terraplenes, diques, cimientos, estructuras de retención, sistemas de drenaje y de control de erosión, y vías de acceso. Su trabajo contribuye directamente a la eficiencia y a la seguridad ininterrumpida del Canal. Trabaja con amplia independencia, con orientación general de su supervisor, en situaciones a menudo únicas en las que debe aplicar criterio profesional para adaptar métodos existentes o crear soluciones nuevas.</p><p><strong>Funciones principales:</strong></p><ul><li>Preparar diseños definitivos y detallados para proyectos de carácter geotécnico, evaluando productos y alternativas para lograr la mejor solución en función del costo.</li><li>Planificar, ejecutar e interpretar investigaciones de campo, y elaborar modelos geológicos y análisis de ingeniería geotécnica.</li><li>Apoyar la implementación y actualización de la base de datos geotécnica de la sección. Recopilar, validar e integrar registros de sondeos, ensayos de laboratorio e instrumentación, identificando la ubicación, la fecha y la fuente de cada registro.</li><li>Participar en los programas de control de derrumbes, de mejoras a los cauces de navegación y de seguridad de represas mediante inspecciones, análisis de estabilidad de taludes, diseño de nuevas pendientes e interpretación de datos de instrumentación y vigilancia, identificar tendencias o lecturas anómalas y preparar informes de seguimiento.</li><li>Participar en programas de investigaciones geológicas y geotécnicas, laboratorio de suelos y materiales, y vulnerabilidad sísmica.</li><li>Mantener en operación las estaciones sísmicas y de referencia de la sección mediante monitoreo continuo de su estado, control de calidad y procesamiento de los datos con aplicaciones especializadas.</li><li>Planificar, programar y coordinar proyectos geotécnicos con ingenieros de otras áreas, y dirigir y revisar el trabajo técnico de técnicos y dibujantes.</li><li>Administrar la ejecución de proyectos y contratos: actas, cronogramas, revisión y aprobación de documentos técnicos, solicitudes de cambio, reportes de avance y de valor ganado, y cierre; apoyar a inspectores y contratistas en campo y, cuando se requiera, actuar como representante del oficial de contratos.</li></ul><p><em>Tipo de contratación: temporal.</em></p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<p><em>Requisitos</em></p><p>Para este puesto se requiere, sin excepción:</p><ul><li>Nacionalidad panameña.</li><li>Idoneidad profesional. Certificado de idoneidad vigente para ejercer como Ingeniero Civil, expedido por la Junta Técnica de Ingeniería y Arquitectura.</li><li>Licencia de conducir vigente.</li><li>Natación. Aprobar un examen de natación, porque las inspecciones de campo se realizan cerca del agua.</li><li>Idioma inglés. Hablar, leer y escribir inglés.&#xa0; Nivel avanzado.</li></ul><p>Su verificación se realiza por separado durante el proceso de selección.</p><p><em>Educación</em></p><ul><li>Requisito básico: título universitario en Ingeniería Civil que te permita contar con la idoneidad profesional indicada en requisitos.</li><li>Para este grado, los estudios no sustituyen la experiencia: se califica por experiencia profesional.</li></ul><p><em>Experiencia</em></p><p>Qué necesitas</p><p>Tres (3) años o más de experiencia profesional especializada en ingeniería civil. Además, necesitas conocimientos o experiencias en ingeniería geotécnica.</p><p>Cómo puedes completarla</p><ul><li>Cuenta la experiencia profesional que te haya permitido desarrollar los conocimientos y habilidades del puesto al ejercer funciones de ingeniería civil, como el diseño, la investigación o la coordinación de proyectos geotécnicos.</li><li>Puedes acreditar tus conocimientos o experiencia en geotecnia, por ejemplo, mediante estudios de especialización en el área o participación profesional en proyectos geotécnicos.</li><li>Para el cómputo de los tres años, solo cuenta la experiencia adquirida después de obtener tu título universitario.</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<p><em>Conocimientos y habilidades</em></p><ul><li>Principios, conceptos y teorías de la ingeniería civil, con conocimiento avanzado de ingeniería geotécnica para desarrollar modelos de análisis.</li><li>Conocimiento práctico de geología y conocimiento básico de sismología, incluido el uso de equipos para detectar movimientos sísmicos.</li><li>Cimientos, estructuras de retención, geosintéticos, sistemas de control de erosión y de drenaje, y su tecnología más actual.</li><li>Diseño asistido por computadora (CAD) y programas de análisis e ingeniería para elaborar diseños e informes de calidad.</li><li>Se valorarán conocimientos en una o más de las siguientes áreas: manejo de bases de datos geotécnicos, uso de sistemas de información geográfica (SIG), análisis de series de tiempo de instrumentación geotécnica o uso de aplicaciones para el monitoreo sísmico.</li><li>Evaluación de planos, especificaciones y criterios de factibilidad para administrar y monitorear contratos y proyectos.</li><li>Comunicación oral y escrita efectiva en español e inglés, incluidas presentaciones y reuniones de carácter profesional.</li><li>Creatividad, iniciativa y criterio para anticipar problemas y proponer soluciones bien fundamentadas, y capacidad para mantener relaciones de trabajo cooperativas con colegas, contratistas y otras partes interesadas.</li></ul><p><em>Competencias</em></p><ul><li>Creatividad</li><li>Iniciativa</li><li>Comunicación efectiva</li><li>Trabajo colaborativo</li><li>Adaptabilidad</li></ul><p><em>Otras condiciones</em></p><ul><li>Alrededor del 30 % del trabajo se realiza en el campo y el 70 % en la oficina.</li><li>En el campo debe caminar, subir y conducir vehículos de doble tracción sobre terreno accidentado, lo que requiere destreza, agilidad y buena condición física.</li><li>Exposición a las condiciones del clima y a terreno irregular, con estricto cumplimiento de las normas de seguridad.</li><li>Algunas estaciones sísmicas a su cargo se encuentran en áreas remotas y operan las 24 horas.</li><li>Trabajo de oficina en ambiente con aire acondicionado, con el ruido normal de computadoras e impresoras.</li></ul><p><em>Documentación</em></p><ul><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</li><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 24.63,
+    "max": 24.63,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2026-12-28T05:00:00.000Z",
    "industry": {
     "id": "maritime",
     "label": "Maritime"
