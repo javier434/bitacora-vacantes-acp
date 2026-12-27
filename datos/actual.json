@@ -1,6 +1,6 @@
 {
- "descargado": "2026-12-27T10:14:59-05:00",
- "totalFound": 13,
+ "descargado": "2026-12-27T15:31:28-05:00",
+ "totalFound": 14,
  "postings": [
   {
    "id": "3743990017419867",
@@ -1760,6 +1760,160 @@
    "active": true,
    "visibility": "PUBLIC",
    "unpublishOn": "2026-12-31T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017625855",
+   "name": "QUÍMICO",
+   "uuid": "588d6406-45f6-42a7-a815-9beed76a0b4e",
+   "jobId": "49069258-01a9-4e87-9943-89b6b0c013c8",
+   "jobAdId": "1a5070cb-9e34-43a7-b324-090fbead2073",
+   "defaultJobAd": true,
+   "refNumber": "QUÍMICO NM.03.09 INEG-GT 190067",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "3f862db3-3a9a-40aa-aecc-460df8f1a6c6",
+     "valueLabel": "551274.JEFE DE PLANTA TERMOELÉCTRICA.54070.033.7"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.03.09",
+     "valueLabel": "NM.03.09"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "5ea6283b-fa11-4a61-91b3-f5ae56fff344",
+     "valueLabel": "Ciencias ambientales e investigación"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
+     "valueLabel": "PACÍFICO"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "c62ba834-3992-4d5b-8c92-5ba6373be455",
+     "valueLabel": "INEG-GT"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2261065",
+     "valueLabel": "2261065"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "190067"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "IN",
+     "valueLabel": "IN"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "e9404fb5-c9f7-46b7-808a-7d6ded97f4fd",
+     "valueLabel": "VARGAS GONZALEZ, RODERICK"
+    }
+   ],
+   "releasedDate": "2026-12-27T20:10:02.908Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017625855-quimico",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017625855-quimico?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/588d6406-45f6-42a7-a815-9beed76a0b4e?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El químico es responsable de realizar análisis químicos y pruebas de laboratorio para evaluar la calidad del agua, combustibles, aceites y lubricantes utilizados en los sistemas de generación de energía. Su labor contribuye al funcionamiento seguro y eficiente de los equipos mediante la aplicación de tratamientos químicos, la interpretación de resultados y la identificación de soluciones a problemas relacionados con los procesos químicos industriales.</p><p><em>Funciones principales:</em></p><p>• Realizar análisis químicos y físicos de muestras de agua, combustibles, aceites y lubricantes utilizados en los sistemas de generación de energía.</p><p>• Analizar e interpretar los resultados de laboratorio para determinar y recomendar los tratamientos químicos adecuados.</p><p>• Desarrollar y ejecutar programas de pruebas para los sistemas de agua, enfriamiento, lubricación, combustibles y control de corrosión.</p><p>• Operar los sistemas de tratamiento de agua, incluyendo los procesos de regeneración de resinas de intercambio iónico.</p><p>• Evaluar problemas relacionados con los tratamientos químicos y recomendar acciones correctivas que contribuyan al funcionamiento seguro y eficiente de los equipos.</p><p><em>Tipo de contratación:&#xa0; Temporal</em></p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<p>• Nacionalidad panameña.</p><p>• Dominio del idioma inglés a nivel intermedio (hablar, leer y escribir).</p><p>• Disponibilidad para trabajar en turnos rotativos.</p><p>• Certificado de Idoneidad para ejercer la profesión de Químico expedido por la Junta Técnica Nacional de Química.</p><p><em>Educación</em></p><p>• Licenciatura en Química e idoneidad para ejercer la profesión de Quimico.&#xa0;</p><p>• Maestría en un área directamente relacionada con la carrera de Química.</p><p><em>Experiencia de 2 años o más en:</em></p><p>• Realización de análisis químicos y físicos de muestras de agua, combustibles, aceites y lubricantes, mediante la aplicación de métodos y procedimientos de laboratorio para evaluar su composición, propiedades y condiciones de uso en sistemas industriales.</p><p>• Evaluación e interpretación de resultados de pruebas químicas y físicas para identificar desviaciones en los parámetros establecidos, determinar las condiciones de los sistemas y recomendar tratamientos químicos o acciones correctivas.</p><p>• Aplicación y seguimiento de programas de tratamiento químico en sistemas de agua de alimentación de calderas, enfriamiento, lubricación, combustibles y control de corrosión, con el propósito de garantizar el funcionamiento seguro y eficiente de los equipos industriales.</p><p>• Operación y control de sistemas de tratamiento de agua, incluyendo procesos de regeneración de resinas de intercambio iónico (catiónicas, aniónicas y mixtas), preparación y manejo de soluciones químicas utilizadas en los procesos de tratamiento.</p><p>• Desarrollo, ejecución y modificación de procedimientos de análisis químico, así como investigación y solución de problemas relacionados con la calidad del agua, combustibles, lubricantes y procesos de tratamiento químico en instalaciones industriales.</p><p><em>Conocimientos</em></p><p>• Principios teóricos y prácticos de química analítica y métodos de análisis químicos y físicos.</p><p>• Tratamiento químico de agua y sistemas de control de corrosión.</p><p>• Análisis de combustibles y lubricantes utilizados en equipos industriales.</p><p>• Procesos de regeneración de resinas de intercambio iónico y operación de sistemas de tratamiento de agua.</p><p>• Principios de física e ingeniería relacionados con sistemas de generación de vapor y procesos industriales.</p><p><em>Competencias requeridas</em></p><p>• Capacidad de análisis e interpretación de resultados.</p><p>• Pensamiento crítico y resolución de problemas técnicos.</p><p>• Atención al detalle y precisión en los procedimientos de laboratorio.</p><p>• Planificación y organización del trabajo.</p><p>• Comunicación efectiva y trabajo en equipo.</p>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<p>• Disponibilidad para atender llamados al trabajo fuera del horario regular, según las necesidades operativas.</p><p>• Capacidad para desempeñar funciones en ambientes industriales con exposición a altas temperaturas, ruido y sustancias químicas.</p><p>• Disponibilidad para realizar inspecciones en espacios confinados y áreas de difícil acceso, utilizando los equipos de protección personal correspondientes.</p><p>• Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</p><p>• Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</p><p>• Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</p><p>• Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya: • Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer. • Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 20.58,
+    "max": 20.58,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2027-01-03T05:00:00.000Z",
    "industry": {
     "id": "maritime",
     "label": "Maritime"
