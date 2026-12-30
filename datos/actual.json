@@ -1,5 +1,5 @@
 {
- "descargado": "2026-12-29T17:07:21-05:00",
+ "descargado": "2026-12-30T00:58:32-05:00",
  "totalFound": 18,
  "postings": [
   {
@@ -885,160 +885,6 @@
    "typeOfEmployment": {
     "id": "permanent",
     "label": "Full-time"
-   },
-   "language": {
-    "code": "es-MX",
-    "label": "Spanish (LATAM)",
-    "labelNative": "español (LATAM)"
-   }
-  },
-  {
-   "id": "3743990017612026",
-   "name": "AYUDANTE DE CARPINTERO DE DIQUE SECO",
-   "uuid": "a198a3ce-e8a6-4d3b-a6c7-954bede2507e",
-   "jobId": "9691e50f-2c72-4fbe-a99e-1c62c6fed9d6",
-   "jobAdId": "f6c5969b-5f32-41dd-9cb0-9d91adea7018",
-   "defaultJobAd": true,
-   "refNumber": "AYUD DE CARPIN DE DIQUE SECO MG.00.05 INMF-AM 191526",
-   "company": {
-    "name": "Autoridad del Canal de Panamá",
-    "identifier": "AutoridadDelCanalDePanama1"
-   },
-   "location": {
-    "city": "Colón",
-    "region": "Colón Province",
-    "country": "pa",
-    "remote": false,
-    "hybrid": false,
-    "latitude": "9.359302",
-    "longitude": "-79.89986080000001",
-    "fullLocation": "Colón, Colón Province, Panama"
-   },
-   "customField": [
-    {
-     "fieldId": "69613cf3df7ab15dc6353885",
-     "fieldLabel": "Cargo del supervisor",
-     "valueId": "460382.CPTZ, TRAB ENMAD MAR+DIQ SECO.52010.022.5",
-     "valueLabel": "460382.CPTZ, TRAB ENMAD MAR+DIQ SECO.52010.022.5"
-    },
-    {
-     "fieldId": "696140a6ac313c4a8eb1c7ab",
-     "fieldLabel": "Grado",
-     "valueId": "MG.00.05",
-     "valueLabel": "MG.00.05"
-    },
-    {
-     "fieldId": "COUNTRY",
-     "fieldLabel": "Country/Region",
-     "valueId": "pa",
-     "valueLabel": "Panama"
-    },
-    {
-     "fieldId": "6961433107d1a3c0c8411e50",
-     "fieldLabel": "Tipo de Contratación del puesto",
-     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
-     "valueLabel": "Temporal"
-    },
-    {
-     "fieldId": "69613ba2ac313c4a8eb1c7a9",
-     "fieldLabel": "Categoría de trabajo",
-     "valueId": "fa1b26a9-7371-44a1-bfba-22c9385204fa",
-     "valueLabel": "Ingeniería, mantenimiento y técnicos industriales"
-    },
-    {
-     "fieldId": "6961436a07d1a3c0c8411e51",
-     "fieldLabel": "Área Geográfica",
-     "valueId": "AMBAS ÁREAS",
-     "valueLabel": "AMBAS ÁREAS"
-    },
-    {
-     "fieldId": "696138dddf7ab15dc6353883",
-     "fieldLabel": "Siglas de oficina",
-     "valueId": "3a77f7db-f320-4139-b4aa-934f66f6de77",
-     "valueLabel": "INMF-AM"
-    },
-    {
-     "fieldId": "69456ee8350d3426ea4feebb",
-     "fieldLabel": "Brands",
-     "valueId": "default",
-     "valueLabel": "Autoridad del Canal de Panamá"
-    },
-    {
-     "fieldId": "69613f65ac313c4a8eb1c7aa",
-     "fieldLabel": "IP del Supervisor",
-     "valueId": "2328895",
-     "valueLabel": "2328895"
-    },
-    {
-     "fieldId": "696142ec07d1a3c0c8411e4f",
-     "fieldLabel": "Número de Ticket de IVANTI",
-     "valueLabel": "191526"
-    },
-    {
-     "fieldId": "69613a6cdf7ab15dc6353884",
-     "fieldLabel": "Vicepresidencia",
-     "valueId": "IN",
-     "valueLabel": "IN"
-    },
-    {
-     "fieldId": "69613daf07d1a3c0c8411e4d",
-     "fieldLabel": "Nombre del supervisor",
-     "valueId": "b7f1ca0d-f4d1-4f36-a238-ff5221eefadd",
-     "valueLabel": "RIVERA CAMPOS, JULIO"
-    }
-   ],
-   "releasedDate": "2026-12-23T18:22:25.663Z",
-   "creator": {
-    "name": "",
-    "avatarUrl": ""
-   },
-   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017612026-ayudante-de-carpintero-de-dique-seco",
-   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017612026-ayudante-de-carpintero-de-dique-seco?oga=true",
-   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/a198a3ce-e8a6-4d3b-a6c7-954bede2507e?dcr_ci=AutoridadDelCanalDePanama1",
-   "jobAd": {
-    "sections": {
-     "companyDescription": {
-      "title": "Descripción de la empresa",
-      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
-     },
-     "jobDescription": {
-      "title": "Descripción del empleo",
-      "text": "<p>El Ayudante de Carpintero de Dique Seco brinda apoyo en trabajos de carpintería, mantenimiento y reparación de estructuras de madera, así como en las operaciones de dique seco relacionadas con el mantenimiento de equipos flotantes del Canal de Panamá. También asiste a otros artesanos en las actividades necesarias para garantizar el desarrollo de las operaciones.</p><p>&#xa0;</p><p><em>Funciones principales:</em></p><ul><li>Asistir en la reparación, reemplazo, fabricación e instalación de estructuras y accesorios de madera, incluyendo puertas, divisiones, gabinetes, marcos de ventanas, vigas y molduras.</li><li>Apoyar en la fabricación, instalación y reparación de bloques de dique, así como en su colocación, nivelación y aseguramiento durante las operaciones de varado.</li><li>Colaborar en la instalación de vidrios, mosaicos de vinilo y cerraduras, así como en el bloqueo y apuntalamiento de maquinaria y equipos pesados.</li><li>Asistir en la colocación de plomadas, comelones, correderas y sogas, y apoyar en el control de estas durante el movimiento de equipos flotantes en diques, sincroelevadores y muelles.</li><li>Utilizar herramientas y equipos de carpintería, realizar labores de limpieza y apoyar en otras actividades asignadas a los artesanos.</li></ul><p>&#xa0;</p><p>Tipo de contratación: Temporal</p>"
-     },
-     "qualifications": {
-      "title": "Requisitos",
-      "text": "<ul><li>Nacionalidad panameña.</li><li>Disponibilidad para laborar jornadas especiales, fines de semana y días feriados.</li><li>Podrá ser asignado a trabajar en el Pacífico o el Atlántico.</li><li>Puede requerir trabajar turnos rotativos.</li></ul><p>&#xa0;</p><p><em>Educación (No excluyente):</em></p><ul><li><em>Bachiller Industrial en Ebasnistería o&#xa0;Carpintería;&#xa0;o</em></li><li><em>Capacitación laboral para adultos&#xa0;de 960&#xa0;horas o más en Ebasnistería o&#xa0;Carpintería.</em></li></ul><p>&#xa0;</p><p><em>Experiencia de seis (6) meses o más en:</em></p><ul><li>Reparación, reemplazo e instalación de estructuras y accesorios de madera, tales como puertas, divisiones, gabinetes, bancos, marcos de ventanas, vigas y molduras.</li><li>Construcción, ensamblaje, instalación y reparación de elementos de madera, madera terciada y paneles de materiales compuestos.</li><li>Utilización de sierras, taladros, trompos y otras herramientas manuales y mecánicas, incluyendo labores de limpieza, mantenimiento y ajustes rutinarios.</li><li>Apoyo en la fabricación, instalación, reparación, colocación y nivelación de bloques de dique, así como en el aseguramiento de estructuras de madera mediante pernos y clavos durante las operaciones de varado.</li><li>Apoyo en el bloqueo y apuntalamiento de maquinaria, manejo de cargas mediante carritos eléctricos y plataformas con rodillos, y asistencia en la movilización de equipos flotantes mediante el control de sogas.</li></ul><p>&#xa0;</p><p><em>Conocimientos:</em></p><ul><li>Operación, control y limpieza de equipos mecánicos, como sierras, taladros, trompos y comelones.</li><li>Manejo y utilización de herramientas manuales y motorizadas, como palas, motosierras y mazos.</li><li>Mantenimiento y ajustes rutinarios de equipos mecánicos y herramientas de trabajo.</li><li>Operación de equipos para el manejo y movilización de materiales y cargas pesadas, como carritos eléctricos y plataformas con rodillos.</li><li>Aplicación de medidas de seguridad y prevención de accidentes durante la manipulación de herramientas, equipos y materiales.</li></ul><p>&#xa0;</p><p><em>Competencias requeridas:</em></p><ul><li>Habilidad para manipular herramientas, materiales y equipos utilizados en trabajos de carpintería.</li><li>Capacidad para realizar tareas que requieren precisión y cuidado en el manejo de equipos y materiales.</li><li>Capacidad para colaborar con artesanos y otros trabajadores en actividades de mantenimiento y operaciones de dique seco.</li><li>Capacidad para ejecutar las actividades siguiendo las medidas de prevención de accidentes y utilizando los equipos de protección correspondientes.</li><li>Capacidad para desarrollar las tareas asignadas de acuerdo con los procedimientos y horarios establecidos.</li></ul>"
-     },
-     "additionalInformation": {
-      "title": "Información adicional",
-      "text": "<p><em>Condiciones de trabajo:</em></p><ul><li>Exposición a condiciones ambientales como sol, lluvia, polvo, lodo, grasa y superficies mojadas.</li><li>Posible exposición a humos tóxicos, vapores explosivos, pinturas y humos metálicos.</li><li>Uso obligatorio del equipo de protección personal correspondiente, incluyendo casco, lentes de seguridad, guantes, botas y protección auditiva y respiratoria.</li><li>Uso de dispositivos de flotación personal cuando se trabaje cerca de aguas navegables.</li><li>Posibilidad de operar montacargas, según las necesidades operativas, una vez completada la capacitación, calificación y certificación formal correspondiente.</li></ul><p>&#xa0;</p><p><em>Documentación:</em></p><ul><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya: • Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><p>&#xa0;</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
-     }
-    }
-   },
-   "compensation": {
-    "min": 8.78,
-    "max": 8.78,
-    "currency": "PAB",
-    "period": "HOURLY"
-   },
-   "active": true,
-   "visibility": "PUBLIC",
-   "unpublishOn": "2026-12-30T05:00:00.000Z",
-   "industry": {
-    "id": "maritime",
-    "label": "Maritime"
-   },
-   "function": {
-    "id": "advertising",
-    "label": "Advertising"
-   },
-   "experienceLevel": {
-    "id": "director",
-    "label": "Director"
-   },
-   "typeOfEmployment": {
-    "id": "contract",
-    "label": "Contract"
    },
    "language": {
     "code": "es-MX",
@@ -2490,6 +2336,131 @@
     "code": "es",
     "label": "Spanish",
     "labelNative": "español"
+   }
+  },
+  {
+   "id": "3743990017658745",
+   "name": "REGISTROS ABIERTOS- ESPECIALISTA INTERDISCIPLINARIO EN CIENCIAS SOCIALES",
+   "uuid": "7332c813-e502-47ac-bbba-b6b438d246e0",
+   "jobId": "f733f9e8-8f1c-4bdc-9c15-7d774f431491",
+   "jobAdId": "cf0dc659-342d-42a8-803a-1c9493891736",
+   "defaultJobAd": true,
+   "refNumber": "REF108I",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.00.09",
+     "valueLabel": "NM.00.09"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "null",
+     "valueLabel": "null"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "1ed9c8d0-2ffe-42c4-91d9-656ed43e5bef",
+     "valueLabel": "Registros Abiertos y Continuos"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "AMBAS ÁREAS",
+     "valueLabel": "AMBAS ÁREAS"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "4abaad25-4f09-4ed1-b712-f27c13968cca",
+     "valueLabel": "CHC"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "CH",
+     "valueLabel": "CH"
+    }
+   ],
+   "releasedDate": "2026-12-29T22:31:56.030Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017658745-registros-abiertos-especialista-interdisciplinario-en-ciencias-sociales",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017658745-registros-abiertos-especialista-interdisciplinario-en-ciencias-sociales?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/7332c813-e502-47ac-bbba-b6b438d246e0?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El especialista interdisciplinario en ciencias sociales es responsable de desarrollar, coordinar y dar seguimiento a programas, proyectos e iniciativas de gestión social y ambiental vinculados al Programa Hídrico del Canal de Panamá. Su labor se enfoca en promover la participación comunitaria, evaluar impactos socioambientales y contribuir a la gestión sostenible de los recursos hídricos, mediante el relacionamiento con comunidades, instituciones y otros actores clave en las áreas de influencia de los proyectos.</p><p>Funciones principales:</p><p>• Desarrollar y coordinar programas de gestión socioambiental, participación ciudadana y relacionamiento comunitario en las áreas de influencia de los proyectos hídricos.</p><p>• Realizar estudios, investigaciones y evaluaciones sociales y ambientales para identificar impactos, riesgos y medidas de prevención, mitigación y seguimiento.</p><p>• Coordinar actividades con comunidades rurales, instituciones gubernamentales, organizaciones y otros actores involucrados en proyectos de desarrollo sostenible y manejo de cuencas hidrográficas.</p><p>• Evaluar y dar seguimiento al cumplimiento de planes de manejo ambiental, salvaguardas sociales, acuerdos comunitarios y normativa nacional e internacional aplicable.</p><p>• Elaborar informes técnicos, planes de divulgación, mecanismos de atención de quejas y estrategias de participación comunitaria para facilitar la ejecución de los proyectos.</p><p>&#xa0;</p><p><strong>Nota:&#xa0;Este anuncio no corresponde a una vacante abierta en este momento. Cuando surja una oportunidad, será notificado para que pueda competir. El registro tendrá una vigencia de un (1) año.</strong></p><p>&#xa0;</p><p>&#xa0;</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Poseer licencia de conducir vigente.</li><li>&#xa0;Saber nadar.</li><li>&#xa0; Certificado de idoneidad profesional expedido por el consejo técnico correspondiente a Sociología, Trabajo Social o Desarrollo Comunitario.</li></ul><p><em>Educación</em></p><p>• Título universitario en Sociología, Trabajo Social o Desarrollo Comunitario.</p><p>• Maestría en áreas afines a las disciplinas indicadas.</p><p>• Certificado de idoneidad profesional expedido por el consejo técnico correspondiente a Sociología, Trabajo Social o Desarrollo Comunitario.</p><p><em>Experiencia de 2 años o más en:</em></p><p>• Gestión social y ambiental de proyectos: Experiencia en la planificación, ejecución, seguimiento y evaluación de programas y proyectos socioambientales, incluyendo la identificación de impactos sociales y ambientales y la implementación de medidas de prevención y mitigación.</p><p>• Relacionamiento comunitario y participación ciudadana: Experiencia en el desarrollo e implementación de estrategias de comunicación, consulta, diálogo y participación con comunidades rurales, autoridades locales, organizaciones comunitarias y otros actores involucrados en proyectos de desarrollo.</p><p>• Desarrollo sostenible y manejo de cuencas hidrográficas: Experiencia en proyectos relacionados con la conservación de recursos naturales, protección de cuencas, gestión del recurso hídrico y promoción de iniciativas de desarrollo sostenible en comunidades rurales.</p><p>• Evaluación y seguimiento de impactos socioambientales: Experiencia en la elaboración, revisión y seguimiento de estudios sociales y ambientales, planes de manejo, programas de mitigación, salvaguardas sociales y cumplimiento de normativas aplicables a proyectos de infraestructura y desarrollo hídrico.</p><p>• Gestión de conflictos y atención comunitaria: Experiencia en la identificación y manejo de conflictos sociales, atención de quejas y solicitudes de información, negociación de acuerdos y coordinación con comunidades y actores clave en las áreas de influencia de proyectos.</p><p>• Elaboración de estudios e informes técnicos: Experiencia en investigaciones socioeconómicas, diagnósticos comunitarios, preparación de informes técnicos, términos de referencia, planes de divulgación y documentación de resultados de proyectos sociales y ambientales.</p><p>• Trabajo de campo en diferentes áreas geográficas: Experiencia en la ejecución y seguimiento de actividades con comunidades rurales, incluyendo zonas remotas y de difícil acceso, mediante visitas de campo, coordinación interinstitucional y participación directa con las poblaciones involucradas.</p><p>• Seguimiento de proyectos y contratistas: Experiencia en la supervisión y verificación del cumplimiento de compromisos sociales y ambientales, planes de trabajo, acuerdos comunitarios y medidas correctivas durante la ejecución de proyectos.</p><p><em>Conocimientos</em></p><ul><li>&#xa0;Legislación, reglamentos y estándares nacionales e internacionales relacionados con la gestión social y ambiental.</li><li>Evaluación de impactos sociales y ambientales, auditorías socioambientales y medidas de mitigación.</li><li>Gestión integrada de recursos hídricos, conservación de cuencas hidrográficas y desarrollo sostenible.</li><li>Metodologías de participación ciudadana, consulta comunitaria y resolución de conflictos sociales.</li><li>Normativas y salvaguardas ambientales y sociales aplicables a proyectos de infraestructura y desarrollo hídrico.</li></ul><p><em>Competencias requeridas</em></p><ul><li>&#xa0;Comunicación efectiva y habilidades de relacionamiento interpersonal.</li><li>Capacidad de negociación, diplomacia y resolución de conflictos.</li><li>Pensamiento analítico y criterio técnico para la toma de decisiones.</li><li>Planificación, organización y seguimiento de proyectos.</li><li>Adaptabilidad y capacidad para trabajar bajo presión en entornos multidisciplinarios.</li></ul><p>&#xa0;</p><p>&#xa0;</p><p>&#xa0;</p>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<p>&#xa0;</p><ul><li>Esta&#xa0;asignado a la Oficina de Proyectos Hídricos y contempla como estación de reporte el sector Atlántico y Pacifico&#xa0;o las áreas habilitadas para proyectos en la cuenca de río Indio.</li><li>&#xa0;Requiere disponibilidad para trabajar en diferentes áreas geográficas, incluyendo comunidades rurales y zonas remotas de difícil acceso.</li><li>&#xa0;Las funciones incluyen giras de campo, desplazamientos terrestres y acuáticos, y posibles pernoctaciones en comunidades rurales.</li><li>Debido a la naturaleza de los proyectos, podrán establecerse jornadas especiales o extendidas.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya: • Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 2 páginas. No se considerarán hojas de vida ilegibles o difíciles de leer. • Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><p>&#xa0;</p><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2027-01-06T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "other",
+    "label": "Other"
+   },
+   "experienceLevel": {
+    "id": "not_applicable",
+    "label": "Not Applicable"
+   },
+   "typeOfEmployment": {
+    "id": "permanent",
+    "label": "Full-time"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
    }
   }
  ]
