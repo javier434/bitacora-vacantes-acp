@@ -1,6 +1,6 @@
 {
- "descargado": "2026-12-31T11:15:37-05:00",
- "totalFound": 19,
+ "descargado": "2026-12-31T20:19:58-05:00",
+ "totalFound": 21,
  "postings": [
   {
    "id": "3743990017419867",
@@ -2585,6 +2585,312 @@
    "typeOfEmployment": {
     "id": "permanent",
     "label": "Full-time"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017677565",
+   "name": "ESPECIALISTA EN ASUNTOS LEGALES ",
+   "uuid": "24a13351-07e4-4260-9dd4-b36aa87e4fe0",
+   "jobId": "3270498f-3cec-486e-a2a6-2408d572ae9b",
+   "jobAdId": "9b726c0c-849a-4422-9e0f-b7bfaf65b7f5",
+   "defaultJobAd": true,
+   "refNumber": "ESPEC EN ASUNTOS LEGALES NM.00.07 AJ RC261230104350P",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panamá",
+    "region": "Panamá",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "fullLocation": "Panamá, Panamá, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "d8bb59b1-400e-4c6e-a658-1e8fb53b2234",
+     "valueLabel": "022004.ABOGADO.09050.001.7"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.00.07",
+     "valueLabel": "NM.00.07"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "19c3c6e3-dc57-40a5-9fd0-144435534101",
+     "valueLabel": "Legal, cumplimiento y asuntos corporativos"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
+     "valueLabel": "PACÍFICO"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "6b9dfb2a-53a5-4d13-98da-9b97fdebf31d",
+     "valueLabel": "AJ"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2264111",
+     "valueLabel": "2264111"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "RC261230104350P"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "AJ",
+     "valueLabel": "AJ"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "c44d13e0-958b-44a4-be3b-4e8ac4d7dd7e",
+     "valueLabel": "MELGAR BENITEZ, ICENIT HILKAY"
+    }
+   ],
+   "releasedDate": "2026-12-31T17:31:31.647Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017677565-especialista-en-asuntos-legales-",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017677565-especialista-en-asuntos-legales-?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/24a13351-07e4-4260-9dd4-b36aa87e4fe0?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El especialista en asuntos legales brinda apoyo a los abogados en la investigación, análisis, interpretación y aplicación de normas jurídicas, así como en el estudio y revisión de consultas, expedientes, resoluciones, sentencias, reglamentos y otras fuentes de información legal. Participa en la atención y seguimiento de procesos judiciales y administrativos, la preparación de documentos jurídicos, la realización de diligencias legales y la investigación de jurisprudencia y doctrina, contribuyendo a la adecuada gestión y defensa de los intereses de la organización.</p><p>Funciones principales:&#xa0;</p><ul><li>Realizar investigaciones jurídicas, doctrinales y jurisprudenciales para apoyar el análisis y la atención de asuntos legales.</li><li>Analizar expedientes, resoluciones, sentencias y disposiciones legales, y preparar proyectos de recursos, alegatos y otros documentos jurídicos.</li><li>Participar en procesos judiciales y administrativos, audiencias, investigaciones y otras diligencias legales.</li><li>&#xa0;Dar seguimiento a expedientes y procesos legales, preparar informes y mantener actualizada la información relacionada con los casos.</li><li>Atender consultas legales y administrativas, y apoyar la elaboración de resoluciones, informes y otros documentos jurídicos.</li></ul><p>Tipo de contratación: temporal.&#xa0;</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Idoneidad para ejercer la profesión de abogado en la República de Panamá&#xa0;(adjuntar copia).</li><li>Saber leer inglés (deseable hablar y escribir inglés).</li><li>Licencia de conducir vigente (deseable).&#xa0;</li></ul><p><em>Educación:&#xa0;</em></p><ul><li>Título universitario en Derecho y Ciencias Políticas (adjuntar copia&#xa0;del diploma universitario).</li><li>Un año de estudios de postgrado universitario en la carrera directamente relacionada (no excluyente).</li></ul><p><em>Al menos un (1) año de experiencia en:</em></p><ul><li>Ejercicio del derecho público o privado, incluyendo la investigación, análisis e interpretación de normas jurídicas.</li><li>Estudio y revisión de expedientes, resoluciones, sentencias, reglamentos y otros documentos legales.</li><li>Elaboración de documentos jurídicos, recursos, impugnaciones, alegatos y proyectos de resoluciones.</li><li>Participación y seguimiento de procesos judiciales, administrativos y otras diligencias legales.</li><li>Investigación doctrinal y jurisprudencial, preparación de informes jurídicos y atención de consultas legales.</li><li>Uso de aplicaciones informáticas comúnmente utilizadas en oficinas, como Word, Excel y PowerPoint, para la elaboración de correspondencia, reportes e informes.</li></ul><p><em>Conocimientos en:</em></p><ul><li>Legislación nacional, normas jurídicas y procedimientos judiciales y administrativos.</li><li>Técnicas de investigación jurídica y análisis de jurisprudencia y doctrina.</li><li>Técnicas de redacción de documentos legales, resoluciones, reglamentos y otros instrumentos jurídicos.</li><li>Sistemas informáticos de consulta de información jurídica y administrativa, como Registro Público, Tribunal Electoral, Ministerio de Economía y Finanzas y Gaceta Oficial.</li><li>Lectura de documentos en inglés.</li></ul><p><em>Competencias:&#xa0;</em></p><ul><li>Capacidad de análisis e interpretación jurídica.</li><li>Comunicación oral y escrita efectiva.</li><li>Organización, planificación y seguimiento de asignaciones.</li><li>Criterio profesional, integridad y confidencialidad.</li><li>Capacidad para trabajar bajo presión y cumplir plazos establecidos.</li><li>Capacidad para trabajar de forma independiente e influir en otros.</li></ul><p>&#xa0;</p>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>Disponibilidad para viajar al sector Atlántico.&#xa0;</li><li>Disponibilidad para trabajar fuera de horas laborables.</li><li>Disponibilidad para viajar.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>&#xa0;Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>&#xa0;Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya:</li><li>Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 3&#xa0;páginas. No se considerarán hojas de vida ilegibles o difíciles de leer.</li><li>&#xa0;Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 17.14,
+    "max": 17.14,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2027-01-08T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
+   },
+   "language": {
+    "code": "es-MX",
+    "label": "Spanish (LATAM)",
+    "labelNative": "español (LATAM)"
+   }
+  },
+  {
+   "id": "3743990017677716",
+   "name": "ESPECIALISTA EN PLANIFICACIÓN Y CONTROL DE PROYECTOS",
+   "uuid": "e6f8e254-d4f5-4ca3-94c1-eb9bb7b74c28",
+   "jobId": "2224cb29-c018-4c01-ba1d-3e77f8464854",
+   "jobAdId": "5d0f285e-a17e-4ea4-bb30-3a072cc5c3d0",
+   "defaultJobAd": true,
+   "refNumber": "ESP EN PLANIF Y CONTR DE PROY NM.00.09 AC-C RC261230101142P",
+   "company": {
+    "name": "Autoridad del Canal de Panamá",
+    "identifier": "AutoridadDelCanalDePanama1"
+   },
+   "location": {
+    "city": "Panama City",
+    "region": "Panamá Province",
+    "country": "pa",
+    "remote": false,
+    "hybrid": false,
+    "latitude": "8.9823792",
+    "longitude": "-79.51986959999999",
+    "fullLocation": "Panama City, Panamá Province, Panama"
+   },
+   "customField": [
+    {
+     "fieldId": "69613cf3df7ab15dc6353885",
+     "fieldLabel": "Cargo del supervisor",
+     "valueId": "e61f67ba-98e9-4bee-8e1b-8d853e37c40a",
+     "valueLabel": "170350.SUP ES EN CON Y SEG DE PROY.03010.552.5"
+    },
+    {
+     "fieldId": "696140a6ac313c4a8eb1c7ab",
+     "fieldLabel": "Grado",
+     "valueId": "NM.00.09",
+     "valueLabel": "NM.00.09"
+    },
+    {
+     "fieldId": "COUNTRY",
+     "fieldLabel": "Country/Region",
+     "valueId": "pa",
+     "valueLabel": "Panama"
+    },
+    {
+     "fieldId": "6961433107d1a3c0c8411e50",
+     "fieldLabel": "Tipo de Contratación del puesto",
+     "valueId": "3d3391d3-7158-477a-a010-e2a282cae28e",
+     "valueLabel": "Temporal"
+    },
+    {
+     "fieldId": "69613ba2ac313c4a8eb1c7a9",
+     "fieldLabel": "Categoría de trabajo",
+     "valueId": "f0abe381-bd2b-4932-b8a4-35a4a8a26601",
+     "valueLabel": "Administración y gestión de proyectos"
+    },
+    {
+     "fieldId": "6961436a07d1a3c0c8411e51",
+     "fieldLabel": "Área Geográfica",
+     "valueId": "e09b08a8-0f16-4277-a09b-da28257eff66",
+     "valueLabel": "PACÍFICO"
+    },
+    {
+     "fieldId": "696138dddf7ab15dc6353883",
+     "fieldLabel": "Siglas de oficina",
+     "valueId": "AC-C",
+     "valueLabel": "AC-C"
+    },
+    {
+     "fieldId": "69456ee8350d3426ea4feebb",
+     "fieldLabel": "Brands",
+     "valueId": "default",
+     "valueLabel": "Autoridad del Canal de Panamá"
+    },
+    {
+     "fieldId": "69613f65ac313c4a8eb1c7aa",
+     "fieldLabel": "IP del Supervisor",
+     "valueId": "2358522",
+     "valueLabel": "2358522"
+    },
+    {
+     "fieldId": "696142ec07d1a3c0c8411e4f",
+     "fieldLabel": "Número de Ticket de IVANTI",
+     "valueLabel": "RC261230101142P"
+    },
+    {
+     "fieldId": "69613a6cdf7ab15dc6353884",
+     "fieldLabel": "Vicepresidencia",
+     "valueId": "AC",
+     "valueLabel": "AC"
+    },
+    {
+     "fieldId": "69613daf07d1a3c0c8411e4d",
+     "fieldLabel": "Nombre del supervisor",
+     "valueId": "f5da1a2e-a03f-40c3-918b-20464bfa97bc",
+     "valueLabel": "MEDINA OLAYA, RUTH DEL CARMEN"
+    }
+   ],
+   "releasedDate": "2026-12-31T17:38:40.377Z",
+   "creator": {
+    "name": "",
+    "avatarUrl": ""
+   },
+   "postingUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017677716-especialista-en-planificacion-y-control-de-proyectos",
+   "applyUrl": "https://jobs.smartrecruiters.com/AutoridadDelCanalDePanama1/3743990017677716-especialista-en-planificacion-y-control-de-proyectos?oga=true",
+   "referralUrl": "https://jobs.smartrecruiters.com/external-referrals/company/AutoridadDelCanalDePanama1/publication/e6f8e254-d4f5-4ca3-94c1-eb9bb7b74c28?dcr_ci=AutoridadDelCanalDePanama1",
+   "jobAd": {
+    "sections": {
+     "companyDescription": {
+      "title": "Descripción de la empresa",
+      "text": "<p>El Canal de Panamá es una vía interoceánica clave al servicio del comercio mundial. Somos una organización líder en conectividad global, comprometida con la excelencia operativa, la innovación y la sostenibilidad, impulsada por su valioso equipo humano. Trabajar con nosotros significa contribuir de forma sostenible al progreso y la prosperidad de Panamá.</p>"
+     },
+     "jobDescription": {
+      "title": "Descripción del empleo",
+      "text": "<p>El Especialista en Planificación y Control de Proyectos es responsable de desarrollar, integrar y controlar los cronogramas de proyectos durante las distintas etapas del ciclo FEL, garantizando una planificación realista, el seguimiento oportuno de los avances y la identificación de riesgos que puedan afectar los plazos establecidos. Contribuye a la toma de decisiones mediante el análisis de cronogramas, la elaboración de informes y la propuesta de medidas correctivas que favorezcan el cumplimiento de los objetivos institucionales.</p><p><em>Funciones principales:</em></p><ul><li>Elaborar, integrar y actualizar los cronogramas maestros de proyectos, estableciendo líneas bases, secuencias de actividades, dependencias, restricciones y recursos necesarios para su ejecución.</li><li>Planificar y controlar los cronogramas durante las distintas etapas del ciclo FEL, desde la formulación inicial hasta la ejecución, puesta en marcha y cierre de los proyectos.</li><li>Monitorear el avance de los proyectos mediante el análisis de la ruta crítica, las variaciones respecto a los cronogramas aprobados y la identificación de riesgos de retraso, proponiendo medidas de mitigación y planes de recuperación.</li><li>Coordinar con equipos multidisciplinarios, contratistas y otras áreas involucradas para asegurar la integración de actividades, el cumplimiento de hitos y la consistencia de los cronogramas con el alcance, presupuesto y contratos.</li><li>Preparar, consolidar y presentar informes de avance, análisis de impacto en tiempo y reportes de desempeño mediante herramientas institucionales y tableros de seguimiento que faciliten la toma de decisiones.</li></ul><p><strong>Tipo de contratación:</strong>&#xa0;Temporal</p>"
+     },
+     "qualifications": {
+      "title": "Requisitos",
+      "text": "<ul><li>Nacionalidad panameña.</li><li>Licencia de conducir vigente.</li><li>Dominio intermedio del idioma inglés (hablar, leer y escribir).</li></ul><p>&#xa0;</p><p><em>Educación:</em></p><ul><li>Licenciatura completa en cualquier carrera.</li><li>Maestría completa en Análisis y Evaluación de Proyectos, Arquitectura, Banca y Finanzas, Economía, Ingeniería Civil, Ingeniería Eléctrica, Ingeniería Electromecánica, Ingeniería Industrial, Ingeniería Mecánica, Ingeniería Mecánica Industrial; o Maestría en Administración de Empresas (MBA) con énfasis en Calidad Total y Reingeniería, Gestión de Riesgo, Formulación y Evaluación de Proyectos o Gerencia Estratégica. (<em>No excluyente</em>)</li></ul><p>&#xa0;</p><p><em>Experiencia de dos (2) años o más en:</em></p><ul><li>Planificación, programación y control de proyectos en sus distintas etapas, incluyendo la definición de actividades, estimación de duraciones, secuencias de ejecución, identificación de hitos y establecimiento de cronogramas para el seguimiento de los plazos establecidos.</li><li>Elaboración, integración, actualización y control de cronogramas maestros de proyectos, incluyendo el establecimiento de líneas base, identificación de rutas críticas, análisis de holguras, dependencias entre actividades, restricciones y recursos necesarios para su ejecución.</li><li>Evaluación y seguimiento del avance físico de proyectos en comparación con los cronogramas aprobados, mediante la identificación de desviaciones, análisis de riesgos de retraso, evaluación del impacto de cambios en los plazos y formulación de medidas de mitigación y planes de recuperación.</li><li>Coordinación y seguimiento de actividades entre equipos multidisciplinarios, contratistas y áreas técnicas, administrativas y operativas, asegurando la integración de los cronogramas, la articulación de actividades interdependientes y el cumplimiento de los hitos establecidos.</li><li>Elaboración, consolidación y presentación de informes técnicos de avance, análisis de variaciones respecto a las líneas base, proyecciones de cumplimiento de plazos y reportes de desempeño mediante herramientas de planificación y tableros de seguimiento para apoyar la toma de decisiones.</li></ul><p>&#xa0;</p><p><em>Conocimientos</em></p><ul><li>Metodologías y buenas prácticas de planificación, programación y control de proyectos.</li><li>Manejo experto de herramientas de planificación y programación de proyectos, como Primavera P6 y Microsoft Project.</li><li>Aplicación de técnicas de planificación y control, incluyendo Estructura Desglosada del Trabajo (EDT), Método de Ruta Crítica (CPM) y Gestión del Valor Ganado (EVM).</li><li>Análisis de riesgos de cronograma, proyecciones de tiempo, simulaciones y evaluación del impacto de cambios en la planificación de proyectos.</li><li>Elaboración, revisión e interpretación de cronogramas, planes de trabajo y documentación técnica de proyectos.</li><li>Preparación de informes técnicos, reportes de avance y presentaciones ejecutivas.</li><li>Normas nacionales e internacionales aplicables a la contratación y gestión de proyectos.</li><li>Procedimientos institucionales relacionados con finanzas, contabilidad y presupuesto.</li></ul><p>&#xa0;</p><p><em>Competencias requeridas</em></p><ul><li>Planificación y organización</li><li>Pensamiento analítico</li><li>Resolución de problemas y toma de decisiones</li><li>Comunicación efectiva</li><li>Trabajo en equipo y coordinación multidisciplinaria</li></ul>"
+     },
+     "additionalInformation": {
+      "title": "Información adicional",
+      "text": "<ul><li>El puesto requiere disponibilidad para trabajar fuera del horario regular, incluidos fines de semana y días feriados, según las necesidades del puesto y el cumplimiento de las responsabilidades asignadas.</li><li>El puesto puede requerir trabajo bajo modalidad remota, virtual o híbrida, de acuerdo con las necesidades institucionales.</li><li>Se requiere disponibilidad para realizar visitas a instalaciones operativas y administrativas del Canal de Panamá, así como desplazamientos al sector Atlántico, según las necesidades del puesto.</li><li>Algunas actividades pueden requerir permanecer de pie, caminar, agacharse o subir escaleras durante períodos prolongados, así como estar expuesto a ruido y riesgos de resbalones o tropiezos. En estas situaciones, deberá utilizarse el equipo de seguridad apropiado.</li><li>Como parte del proceso de selección, los candidatos que cumplan con todos los requisitos del puesto serán convocados a realizar pruebas de evaluación en línea y/o presencial, de acuerdo con las etapas y plazos establecidos.</li></ul><p>&#xa0;</p><p><em>Documentación:</em></p><ul><li>Adjuntar documentación: Recuerde adjuntar los documentos requeridos, tales como títulos universitarios, licencia de conducir e idoneidad, en caso de que estos formen parte de los requisitos del puesto al que está aplicando.</li><li>Acceso y actualización de información: Puede ingresar a la plataforma a través del correo inicial enviado automáticamente por el sistema, el cual contiene el enlace para acceder y actualizar su información personal y profesional.</li><li>Contenido de la hoja de vida: Para aplicar a un puesto de trabajo, debe presentar una hoja de vida que incluya: • Experiencia relevante, cargo, funciones y logros. La hoja de vida debe tener un máximo de 3&#xa0;páginas. No se considerarán hojas de vida ilegibles o difíciles de leer. • Debe detallar cada experiencia laboral para respaldar los requisitos mínimos, incluyendo: nombre del empleador, fechas de inicio y fin (Mes/Año).</li></ul><div sr-tagline=\"\"></div><p>¡Reclutamos y promovemos a los mejores!</p><p>Los anuncios sobre nuestras oportunidades de empleo son publicados únicamente en nuestro sitio web oficial pancanal.com, en la sección empleos y a través de nuestra cuenta empresarial en&#xa0;la plataforma Linkedln.</p><p>El Canal de Panamá no cobra por el uso del Portal de Empleos, por lo que te invitamos a conocer los detalles de las oportunidades de empleo utilizando únicamente los sitios oficiales. Recomendamos&#xa0;que, al registrarte, no compartas tu información de acceso y contraseñas con terceros para evitar ser víctima de fraude.</p><p>Toda nuestra comunicación proviene de correos oficiales que finalizan en @pancanal.com</p>"
+     }
+    }
+   },
+   "compensation": {
+    "min": 20.68,
+    "max": 20.68,
+    "currency": "PAB",
+    "period": "HOURLY"
+   },
+   "active": true,
+   "visibility": "PUBLIC",
+   "unpublishOn": "2027-01-08T05:00:00.000Z",
+   "industry": {
+    "id": "maritime",
+    "label": "Maritime"
+   },
+   "function": {
+    "id": "advertising",
+    "label": "Advertising"
+   },
+   "experienceLevel": {
+    "id": "director",
+    "label": "Director"
+   },
+   "typeOfEmployment": {
+    "id": "contract",
+    "label": "Contract"
    },
    "language": {
     "code": "es-MX",
